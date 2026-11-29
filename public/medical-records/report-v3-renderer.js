@@ -9,34 +9,139 @@
     "visit_preparation", "travel_checklist", "references_boundary"
   ]);
   const OUTER_ORDER = Object.freeze(["language", "generated_at", "version", ...CHAPTER_ORDER, "chapter_status"]);
-  const CHAPTER_TITLES = Object.freeze({
-    patient_info: "患者基本信息",
-    chief_complaint: "主诉与核心临床问题",
-    timeline: "就诊时间线",
-    lab_trends: "检验趋势",
-    imaging: "影像所见",
-    treatment_phases: "治疗经过与病情起伏分析",
-    medications: "目前用药方案",
-    assessment: "目前病情评估",
-    local_doctor_conclusion: "当地医生结论",
-    subspecialty_analysis: "上海专家专科选择分析",
-    matched_doctors: "匹配专家",
-    selection_advice: "如何选择专家",
-    visit_preparation: "就诊前准备",
-    travel_checklist: "旅行与陪同注意事项",
-    references_boundary: "引用与事实边界"
-  });
-  const STATUS_LABELS = Object.freeze({
-    complete: "完整",
-    insufficient_data: "现有资料不足",
-    not_applicable: "不适用"
-  });
-  const OUTCOME_LABELS = Object.freeze({ improved: "好转", worsened: "恶化", stable: "稳定", adjusted: "调整" });
   const SOURCE_ID = /^(?:[a-z0-9][a-z0-9_:-]{0,127}|PMID_[0-9]+)$/;
   const ISO_DATE_TIME = /^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})(?::(\d{2})(?:\.(\d+))?)?(Z|[+-]\d{2}:?\d{2})$/;
   const HTTPS_WEBSITE = /^https:\/\/([A-Za-z0-9.-]+)(?::([0-9]+))?(?:[/?#]\S*)?$/;
   const HOST_LABEL = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?$/;
   const RESERVED_TLDS = Object.freeze(["example", "invalid", "localhost", "test"]);
+
+  // 双语文案层：与后端 lib/report_v3_i18n.py 的英译保持一致（医学准确、无机翻腔）。
+  const I18N = Object.freeze({
+    zh: Object.freeze({
+      chapterTitles: Object.freeze({
+        patient_info: "患者基本信息",
+        chief_complaint: "主诉与核心临床问题",
+        timeline: "就诊时间线",
+        lab_trends: "检验趋势",
+        imaging: "影像所见",
+        treatment_phases: "治疗经过与病情起伏分析",
+        medications: "目前用药方案",
+        assessment: "目前病情评估",
+        local_doctor_conclusion: "当地医生结论",
+        subspecialty_analysis: "上海专家专科选择分析",
+        matched_doctors: "匹配专家",
+        selection_advice: "如何选择专家",
+        visit_preparation: "就诊前准备",
+        travel_checklist: "旅行与陪同注意事项",
+        references_boundary: "引用与事实边界"
+      }),
+      statusLabels: Object.freeze({ complete: "完整", insufficient_data: "现有资料不足", not_applicable: "不适用" }),
+      outcomeLabels: Object.freeze({ improved: "好转", worsened: "恶化", stable: "稳定", adjusted: "调整" }),
+      insufficientNotice: "现有资料不足：仅展示已提供的信息，空缺内容不作推断。",
+      notApplicableNotice: "本章不适用：保留章节位置，不生成医疗内容。",
+      attentionHeading: "需关注的问题：",
+      evidenceNoteHeading: "循证注释：",
+      sourceIdLabel: "来源 ID：",
+      patientLabels: Object.freeze(["姓名", "性别 / 年龄", "职业", "居住地", "确诊疾病", "病程", "目前就诊医院"]),
+      tableItem: "项目",
+      tableContent: "内容",
+      chiefLabel: "主诉：",
+      coreProblemLabel: "核心临床问题：",
+      timelineHeaders: Object.freeze(["日期", "就诊类型", "主要发现", "处置"]),
+      labReferenceNote: "检验项目、参考范围与单位：",
+      labEmptyHeaders: Object.freeze(["检验项", "单位", "参考范围"]),
+      imagingHeaders: Object.freeze(["类型", "日期", "主要发现", "临床意义"]),
+      phaseFallback: "治疗阶段",
+      periodLabel: "时间：",
+      courseLabel: "经过：",
+      reasonLabel: "原因：",
+      medicationHeaders: Object.freeze(["药物", "剂量", "给药途径", "说明"]),
+      directionLabel: "推荐方向：",
+      recommendedPrefix: "推荐",
+      recommendedSeparator: "：",
+      specialtiesLabel: "擅长：",
+      fudanRankLabel: "复旦榜：",
+      fudanRankNone: "复旦榜：库内暂无排名信息",
+      websiteLabel: "医院官网：",
+      websiteNone: "请以医院官方渠道确认",
+      matchReasonLabel: "匹配理由：",
+      priorityLabel: "优先事项：",
+      dimensionsLabel: "选择维度：",
+      continuityLabel: "连续随访：",
+      materialsLabel: "需要携带的材料",
+      supplementLabel: "需要补充的资料",
+      documentsLabel: "证件与病历资料",
+      preTripLabel: "行前事项",
+      onSiteLabel: "到院事项",
+      disclaimerHeading: "免责声明与事实边界：",
+      openParen: "（",
+      closeParen: "）",
+      listSeparator: "；"
+    }),
+    en: Object.freeze({
+      chapterTitles: Object.freeze({
+        patient_info: "Patient Information",
+        chief_complaint: "Chief Complaint & Core Clinical Problem",
+        timeline: "Visit Timeline",
+        lab_trends: "Lab Trends",
+        imaging: "Imaging Findings",
+        treatment_phases: "Treatment Course & Fluctuation Analysis",
+        medications: "Current Medication Regimen",
+        assessment: "Current Condition Assessment",
+        local_doctor_conclusion: "Local Physician's Conclusion",
+        subspecialty_analysis: "Shanghai Specialist Selection Analysis",
+        matched_doctors: "Matched Specialists",
+        selection_advice: "How to Choose a Specialist",
+        visit_preparation: "Pre-visit Preparation",
+        travel_checklist: "Travel & Companion Notes",
+        references_boundary: "References & Factual Boundaries"
+      }),
+      statusLabels: Object.freeze({ complete: "Complete", insufficient_data: "Insufficient data", not_applicable: "Not applicable" }),
+      outcomeLabels: Object.freeze({ improved: "Improved", worsened: "Worsened", stable: "Stable", adjusted: "Adjusted" }),
+      insufficientNotice: "Insufficient data: only the information provided is shown; missing details are not inferred.",
+      notApplicableNotice: "Not applicable: this section is retained for structure and contains no medical content.",
+      attentionHeading: "Issues requiring attention:",
+      evidenceNoteHeading: "Evidence note:",
+      sourceIdLabel: "Source ID: ",
+      patientLabels: Object.freeze(["Name", "Gender / Age", "Occupation", "Residence", "Diagnosis", "Disease course", "Current hospital"]),
+      tableItem: "Item",
+      tableContent: "Value",
+      chiefLabel: "Chief complaint: ",
+      coreProblemLabel: "Core clinical problem: ",
+      timelineHeaders: Object.freeze(["Date", "Visit type", "Findings", "Treatment"]),
+      labReferenceNote: "Lab tests, reference ranges and units: ",
+      labEmptyHeaders: Object.freeze(["Test", "Unit", "Reference range"]),
+      imagingHeaders: Object.freeze(["Type", "Date", "Findings", "Clinical significance"]),
+      phaseFallback: "Treatment phase",
+      periodLabel: "Period: ",
+      courseLabel: "Course: ",
+      reasonLabel: "Reason: ",
+      medicationHeaders: Object.freeze(["Drug", "Dose", "Route", "Notes"]),
+      directionLabel: "Recommended direction: ",
+      recommendedPrefix: "Recommended",
+      recommendedSeparator: ": ",
+      specialtiesLabel: "Specialties: ",
+      fudanRankLabel: "Fudan ranking: ",
+      fudanRankNone: "Fudan ranking: no ranking information in database",
+      websiteLabel: "Hospital website: ",
+      websiteNone: "Please confirm through official hospital channels",
+      matchReasonLabel: "Match reason: ",
+      priorityLabel: "Priority: ",
+      dimensionsLabel: "Selection dimensions: ",
+      continuityLabel: "Continuity of care: ",
+      materialsLabel: "Materials to bring",
+      supplementLabel: "Information to supplement",
+      documentsLabel: "Documents & medical records",
+      preTripLabel: "Pre-trip items",
+      onSiteLabel: "On-site items",
+      disclaimerHeading: "Disclaimer & factual boundaries: ",
+      openParen: " (",
+      closeParen: ")",
+      listSeparator: "; "
+    })
+  });
+
+  let LANG = "zh";
   let styleRequested = false;
 
   function isV3PreviewRequested(search) {
@@ -134,7 +239,7 @@
 
   function validateReportV3(report) {
     objectWithKeys(report, OUTER_ORDER, "report", true);
-    if (report.language !== "zh") invalid("language: expected zh");
+    if (report.language !== "zh" && report.language !== "en") invalid("language: expected zh or en");
     if (report.version !== "v3") invalid("version: expected v3");
     const generatedAt = string(report.generated_at, "generated_at", true);
     if (!validGeneratedAt(generatedAt)) invalid("generated_at: expected ISO 8601 with timezone");
@@ -193,7 +298,7 @@
       const path = "treatment_phases[" + index + "]";
       const row = objectWithKeys(item, ["title", "period", "outcome", "description", "reason", "ebm_note"], path);
       ["title", "period", "description", "reason"].forEach((key) => string(row[key], path + "." + key));
-      if (typeof row.outcome !== "string" || !Object.prototype.hasOwnProperty.call(OUTCOME_LABELS, row.outcome)) invalid(path + ".outcome: invalid enum");
+      if (typeof row.outcome !== "string" || !Object.prototype.hasOwnProperty.call(I18N.zh.outcomeLabels, row.outcome)) invalid(path + ".outcome: invalid enum");
       ebm(row.ebm_note, path + ".ebm_note");
     });
 
@@ -248,7 +353,7 @@
     const statuses = objectWithKeys(report.chapter_status, CHAPTER_ORDER, "chapter_status", true);
     CHAPTER_ORDER.forEach((chapter) => {
       const status = statuses[chapter];
-      if (typeof status !== "string" || !Object.prototype.hasOwnProperty.call(STATUS_LABELS, status)) invalid("chapter_status." + chapter + ": invalid status");
+      if (typeof status !== "string" || !Object.prototype.hasOwnProperty.call(I18N.zh.statusLabels, status)) invalid("chapter_status." + chapter + ": invalid status");
       if (status === "complete" && empty(report[chapter])) invalid(chapter + ": empty payload cannot be complete");
       if (status === "not_applicable" && !empty(report[chapter])) invalid(chapter + ": not_applicable payload must be empty");
     });
@@ -263,6 +368,10 @@
     link.href = new URL("report-renderer.css", SCRIPT_URL).href;
     link.setAttribute("data-medimatch-renderer", "v3");
     document.head.appendChild(link);
+  }
+
+  function t() {
+    return I18N[LANG];
   }
 
   function el(tag, className, value) {
@@ -320,7 +429,7 @@
   function infoBox(parent, values, alert = false) {
     if (!values.length) return;
     const box = el("div", alert ? "mmr-alert-box" : "mmr-info-box");
-    if (alert) box.appendChild(el("strong", "", "需关注的问题："));
+    if (alert) box.appendChild(el("strong", "", t().attentionHeading));
     values.forEach((value) => paragraph(box, value, "mmr-paragraph"));
     parent.appendChild(box);
   }
@@ -338,8 +447,8 @@
   function ebmNote(parent, value) {
     if (value === null) return;
     const note = el("div", "mmr-ebm-note");
-    note.appendChild(el("strong", "", "循证注释："));
-    paragraph(note, "来源 ID：" + value.source_id, "mmr-table-note");
+    note.appendChild(el("strong", "", t().evidenceNoteHeading));
+    paragraph(note, t().sourceIdLabel + value.source_id, "mmr-table-note");
     paragraph(note, value.text, "mmr-paragraph");
     parent.appendChild(note);
   }
@@ -351,42 +460,45 @@
     const heading = el("div", "chapter-heading mmr-v3-heading");
     heading.append(
       el("span", "chapter-number", String(index + 1).padStart(2, "0")),
-      el("h3", "", CHAPTER_TITLES[id]),
-      el("span", "mmr-v3-status mmr-v3-status-" + status, STATUS_LABELS[status])
+      el("h3", "", t().chapterTitles[id]),
+      el("span", "mmr-v3-status mmr-v3-status-" + status, t().statusLabels[status])
     );
     article.appendChild(heading);
     if (status === "insufficient_data") {
-      paragraph(article, "现有资料不足：仅展示已提供的信息，空缺内容不作推断。", "mmr-table-note mmr-v3-state-notice");
+      paragraph(article, t().insufficientNotice, "mmr-table-note mmr-v3-state-notice");
     } else if (status === "not_applicable") {
-      paragraph(article, "本章不适用：保留章节位置，不生成医疗内容。", "mmr-table-note mmr-v3-state-notice");
+      paragraph(article, t().notApplicableNotice, "mmr-table-note mmr-v3-state-notice");
     }
     root.appendChild(article);
     return article;
   }
 
   function renderPatientInfo(parent, value) {
+    const labels = t().patientLabels;
     const rows = [
-      ["姓名", text(value.name)], ["性别 / 年龄", text(value.gender_age)], ["职业", text(value.occupation)],
-      ["居住地", text(value.residence)], ["确诊疾病", text(value.diagnosis)], ["病程", text(value.disease_course)],
-      ["目前就诊医院", text(value.current_hospital)]
+      [labels[0], text(value.name)], [labels[1], text(value.gender_age)], [labels[2], text(value.occupation)],
+      [labels[3], text(value.residence)], [labels[4], text(value.diagnosis)], [labels[5], text(value.disease_course)],
+      [labels[6], text(value.current_hospital)]
     ];
-    table(parent, ["项目", "内容"], rows);
+    table(parent, [t().tableItem, t().tableContent], rows);
   }
 
   function renderChiefComplaint(parent, value) {
-    labelledParagraph(parent, "主诉：", value.chief);
-    labelledParagraph(parent, "核心临床问题：", value.core_problem);
+    labelledParagraph(parent, t().chiefLabel, value.chief);
+    labelledParagraph(parent, t().coreProblemLabel, value.core_problem);
   }
 
   function renderTimeline(parent, value) {
-    table(parent, ["日期", "就诊类型", "主要发现", "处置"], value.map((item) => [
+    table(parent, t().timelineHeaders, value.map((item) => [
       text(item.date), text(item.visit_type), text(item.findings), text(item.treatment)
     ]));
   }
 
   function renderLabTrends(parent, value) {
+    const labels = t();
+    const unit = (u) => (present(u) ? labels.openParen + u + labels.closeParen : "");
     if (value.rows.length) {
-      table(parent, ["日期", ...value.tests.map((test) => test.name + (present(test.unit) ? "（" + test.unit + "）" : ""))], value.rows.map((row) => [
+      table(parent, [labels.timelineHeaders[0], ...value.tests.map((test) => test.name + unit(test.unit))], value.rows.map((row) => [
         text(row.date),
         ...value.tests.map((test) => {
           const raw = row.values[test.name];
@@ -398,38 +510,39 @@
         const details = [test.ref_range, test.unit].filter(present).join(" ");
         return details ? test.name + " " + details : "";
       }).filter(present);
-      if (definitions.length) paragraph(parent, "检验项目、参考范围与单位：" + definitions.join("；"), "mmr-table-note");
+      if (definitions.length) paragraph(parent, labels.labReferenceNote + definitions.join(labels.listSeparator), "mmr-table-note");
     } else {
-      table(parent, ["检验项", "单位", "参考范围"], value.tests.map((test) => [test.name, text(test.unit), text(test.ref_range)]));
+      table(parent, labels.labEmptyHeaders, value.tests.map((test) => [test.name, text(test.unit), text(test.ref_range)]));
     }
     paragraph(parent, value.note, "mmr-table-note");
   }
 
   function renderImaging(parent, value) {
-    table(parent, ["类型", "日期", "主要发现", "临床意义"], value.map((item) => [
+    table(parent, t().imagingHeaders, value.map((item) => [
       text(item.type), text(item.date), text(item.findings), text(item.clinical_significance)
     ]));
   }
 
   function renderTreatmentPhases(parent, value) {
+    const labels = t();
     value.forEach((phase) => {
       const card = el("section", "mmr-phase");
       const heading = el("div", "mmr-phase-heading");
       heading.append(
-        el("span", "mmr-phase-title", present(phase.title) ? phase.title : "治疗阶段"),
-        el("span", "mmr-phase-result " + phase.outcome, OUTCOME_LABELS[phase.outcome])
+        el("span", "mmr-phase-title", present(phase.title) ? phase.title : labels.phaseFallback),
+        el("span", "mmr-phase-result " + phase.outcome, labels.outcomeLabels[phase.outcome])
       );
       card.appendChild(heading);
-      labelledParagraph(card, "时间：", phase.period);
-      labelledParagraph(card, "经过：", phase.description);
-      labelledParagraph(card, "原因：", phase.reason);
+      labelledParagraph(card, labels.periodLabel, phase.period);
+      labelledParagraph(card, labels.courseLabel, phase.description);
+      labelledParagraph(card, labels.reasonLabel, phase.reason);
       ebmNote(card, phase.ebm_note);
       parent.appendChild(card);
     });
   }
 
   function renderMedications(parent, value) {
-    table(parent, ["药物", "剂量", "给药途径", "说明"], value.map((item) => [
+    table(parent, t().medicationHeaders, value.map((item) => [
       text(item.drug), text(item.dose), text(item.route), text(item.note)
     ]));
   }
@@ -440,7 +553,7 @@
   }
 
   function renderSubspecialty(parent, value) {
-    labelledParagraph(parent, "推荐方向：", value.direction);
+    labelledParagraph(parent, t().directionLabel, value.direction);
     value.points.forEach((point) => {
       const card = el("section", "mmr-phase mmr-v3-analysis-point");
       card.appendChild(el("h4", "mmr-subheading", point.title));
@@ -451,16 +564,17 @@
   }
 
   function renderDoctors(parent, value) {
+    const labels = t();
     value.forEach((doctor) => {
       const card = el("section", "mmr-doctor-card");
       const identity = [doctor.name, doctor.title].filter(present).join(" · ");
-      card.appendChild(el("div", "mmr-doctor-name", "推荐 " + doctor.rank + (identity ? "：" + identity : "")));
+      card.appendChild(el("div", "mmr-doctor-name", labels.recommendedPrefix + " " + doctor.rank + (identity ? labels.recommendedSeparator + identity : "")));
       const affiliation = [doctor.hospital, doctor.department].filter(present).join(" · ");
       if (affiliation) card.appendChild(el("div", "mmr-doctor-hospital", affiliation));
-      paragraph(card, present(doctor.specialties) ? "擅长：" + doctor.specialties : "", "mmr-doctor-detail");
-      paragraph(card, present(doctor.fudan_rank) ? "复旦榜：" + doctor.fudan_rank : "复旦榜：库内暂无排名信息", "mmr-doctor-detail");
+      paragraph(card, present(doctor.specialties) ? labels.specialtiesLabel + doctor.specialties : "", "mmr-doctor-detail");
+      paragraph(card, present(doctor.fudan_rank) ? labels.fudanRankLabel + doctor.fudan_rank : labels.fudanRankNone, "mmr-doctor-detail");
       const website = el("p", "mmr-doctor-detail mmr-url");
-      website.appendChild(el("strong", "", "医院官网："));
+      website.appendChild(el("strong", "", labels.websiteLabel));
       if (doctor.hospital_website !== null) {
         const link = el("a", "", doctor.hospital_website);
         link.href = doctor.hospital_website;
@@ -468,35 +582,38 @@
         link.rel = "noopener noreferrer";
         website.appendChild(link);
       } else {
-        website.appendChild(el("span", "", "请以医院官方渠道确认"));
+        website.appendChild(el("span", "", labels.websiteNone));
       }
       card.appendChild(website);
-      paragraph(card, present(doctor.match_reason) ? "匹配理由：" + doctor.match_reason : "", "mmr-doctor-detail");
+      paragraph(card, present(doctor.match_reason) ? labels.matchReasonLabel + doctor.match_reason : "", "mmr-doctor-detail");
       parent.appendChild(card);
     });
   }
 
   function renderSelectionAdvice(parent, value) {
-    labelledParagraph(parent, "优先事项：", value.priority);
-    labelledParagraph(parent, "选择维度：", value.dimensions);
-    labelledParagraph(parent, "连续随访：", value.continuity);
+    const labels = t();
+    labelledParagraph(parent, labels.priorityLabel, value.priority);
+    labelledParagraph(parent, labels.dimensionsLabel, value.dimensions);
+    labelledParagraph(parent, labels.continuityLabel, value.continuity);
   }
 
   function renderVisitPreparation(parent, value) {
-    listGroup(parent, "需要携带的材料", value.materials);
-    listGroup(parent, "需要补充的资料", value.to_supplement);
+    const labels = t();
+    listGroup(parent, labels.materialsLabel, value.materials);
+    listGroup(parent, labels.supplementLabel, value.to_supplement);
   }
 
   function renderTravelChecklist(parent, value) {
-    listGroup(parent, "证件与病历资料", value.documents);
-    listGroup(parent, "行前事项", value.pre_trip);
-    listGroup(parent, "到院事项", value.on_site);
+    const labels = t();
+    listGroup(parent, labels.documentsLabel, value.documents);
+    listGroup(parent, labels.preTripLabel, value.pre_trip);
+    listGroup(parent, labels.onSiteLabel, value.on_site);
   }
 
   function renderReferences(parent, value) {
     paragraph(parent, value.guideline_notes);
     const box = el("div", "mmr-alert-box mmr-disclaimer");
-    box.appendChild(el("strong", "", "免责声明与事实边界："));
+    box.appendChild(el("strong", "", t().disclaimerHeading));
     paragraph(box, value.disclaimer, "mmr-paragraph");
     parent.appendChild(box);
   }
@@ -527,11 +644,12 @@
       return false;
     }
     try {
+      LANG = report.language === "en" ? "en" : "zh";
       ensureStyles();
       const root = el("div", "mmr-report mmr-v3-report");
       root.setAttribute("data-renderer", "v3-strict");
       root.setAttribute("data-version", "v3");
-      root.setAttribute("data-language", "zh");
+      root.setAttribute("data-language", report.language);
       CHAPTER_ORDER.forEach((id, index) => {
         const status = report.chapter_status[id];
         const target = chapter(root, id, index, status);

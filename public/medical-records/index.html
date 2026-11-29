@@ -3077,6 +3077,7 @@
 <div class="multi-confirmation-actions">
 <button class="btn btn-secondary" id="multi-refresh-group" type="button">重新读取后端归属</button>
 <button class="btn btn-primary" data-anchor-id="medical-records-upload.confirm-multi-patient" disabled="" id="multi-confirm-group" type="button">确认并生成每人独立报告</button>
+<button class="btn btn-secondary" id="multi-force-single" type="button">这是同一人，直接出报告</button>
 </div>
 </div>
 <div hidden="" id="multi-results">
@@ -3512,6 +3513,7 @@
           multiValidation: document.getElementById("multi-validation"),
           multiRefreshGroup: document.getElementById("multi-refresh-group"),
           multiConfirmGroup: document.getElementById("multi-confirm-group"),
+          multiForceSingle: document.getElementById("multi-force-single"),
           multiResults: document.getElementById("multi-results"),
           multiRefreshReports: document.getElementById("multi-refresh-reports"),
           multiSelectAll: document.getElementById("multi-select-all"),
@@ -5815,6 +5817,64 @@
           }
         }
 
+        async function forceSinglePatientAnalysis() {
+          // 一人病历被误拆成多位患者时：保留提醒，但允许跳过逐页鉴别，
+          // 直接把整份病历按单患者重新分析（后端 force_single 跳过拆分）。
+          if (!multiGroup || !uploadedFileIds.length) return;
+          const fileIds = uploadedFileIds.slice();
+          const button = elements.multiForceSingle;
+          if (button) button.disabled = true;
+          if (elements.multiConfirmGroup) elements.multiConfirmGroup.disabled = true;
+          // 开启新分析代际、作废旧多患者轮询；clearMultiPatientState 保留 file_ids。
+          analysisGeneration += 1;
+          const generation = analysisGeneration;
+          clearMultiPatientState();
+          isProcessing = true;
+          showFileError("");
+          elements.progressSection.hidden = false;
+          elements.progressSection.dataset.state = "loading";
+          elements.startButtonText.textContent = "分析进行中";
+          elements.uploadSection.querySelector(".status-pill").textContent = "处理中";
+          setStepState(0, "complete");
+          setStepState(1, "active");
+          setProgress("analysis", 10);
+          elements.analysisNote.textContent = "正在进行 AI 分析，请耐心等待…";
+          updateActionState();
+          elements.progressSection.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "start" });
+          try {
+            const analyzeBody = {
+              file_ids: fileIds,
+              chief_complaint: getChiefComplaint(),
+              force_single: true,
+            };
+            const pendingEmail = emailEnabled ? elements.analysisEmail.value.trim() : '';
+            if (pendingEmail) analyzeBody.email = pendingEmail;
+            const accepted = await requestJson('/analyze?wait=false', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(analyzeBody),
+            });
+            if (generation !== analysisGeneration) return;
+            if (!accepted.task_id) throw new Error('分析受理响应缺少任务编号');
+            adoptReportData(accepted);
+            currentTaskId = String(accepted.task_id);
+            saveTask(currentTaskId);
+            showAccessCredentials(accepted);
+            loadReports();
+            elements.progressSection.scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
+            if (String(accepted.status || '').toLowerCase() === 'pending_payment') {
+              showPaymentRequired(accepted, { scroll: true });
+              return;
+            }
+            applyAnalysisProgress(accepted, false);
+            elements.analysisNote.textContent = analysisStageText(accepted.current_step);
+            await runAnalysisToCompletion(currentTaskId, generation, true);
+          } catch (error) {
+            if (generation !== analysisGeneration) return;
+            failAnalysis(error);
+          }
+        }
+
         function mergeMultiReport(reportId, incoming) {
           const current = multiReportById(reportId);
           if (!current || !incoming) return null;
@@ -6790,6 +6850,7 @@
         elements.logoutButton.addEventListener('click', logout);
         if (elements.multiConfirmGroup) {
           elements.multiConfirmGroup.addEventListener('click', confirmMultiPatientGroup);
+          if (elements.multiForceSingle) elements.multiForceSingle.addEventListener('click', forceSinglePatientAnalysis);
           elements.multiRefreshGroup.addEventListener('click', refreshMultiPatientGroup);
           elements.multiRefreshReports.addEventListener('click', refreshMultiPatientGroup);
           elements.multiSelectAll.addEventListener('click', selectAllMultiReportsForPayment);

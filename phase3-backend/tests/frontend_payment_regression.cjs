@@ -7,7 +7,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
 const { execFileSync } = require('node:child_process');
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..', '..');
 const HTML_PATH = path.join(ROOT, 'public/medical-records/index.html');
 const html = fs.readFileSync(HTML_PATH, 'utf8');
 const inlineMatch = html.match(/<script>([\s\S]*?)<\/script>/);
@@ -167,28 +167,33 @@ const IDS = [
   'progress-section', 'progress-pill', 'upload-progress', 'upload-fill', 'upload-percent',
   'upload-status', 'analysis-progress', 'analysis-fill', 'analysis-percent', 'analysis-note',
   'preview-section', 'locked-module', 'payment-status', 'full-report', 'print-report',
-  'report-date', 'report-id', 'access-credentials', 'accepted-report-id',
+  'report-date', 'report-id', 'print-report-label', 'report-download-feedback', 'access-credentials', 'accepted-report-id',
   'accepted-access-code', 'credentials-feedback', 'report-center', 'refresh-reports',
   'reports-state', 'report-list', 'report-center-feedback', 'claim-form', 'claim-report-id',
   'claim-access-code', 'claim-submit', 'auth-panel', 'auth-state', 'auth-email', 'auth-code',
   'request-code', 'verify-code', 'logout-button', 'auth-feedback', 'email-login-form',
   'email-unavailable', 'analysis-email-block', 'analysis-email', 'consent-modal',
   'consent-dialog', 'agree-consent', 'decline-consent', 'consent-declined', 'reopen-consent',
-  'chief-complaint-input', 'paypal-button-container', 'copy-report-id', 'copy-access-code',
+  'chief-complaint-input', 'personal-preferences-input', 'paypal-button-container', 'copy-report-id', 'copy-access-code', 'pdf-image-notice', 'analysis-retry',
+  'payment-section', 'payment-panel', 'payment-title', 'payment-description', 'payment-panel-title', 'payment-panel-description',
+  'multi-confirm-group', 'multi-confirmation', 'multi-group-feedback', 'multi-group-reference', 'multi-group-status',
+  'multi-page-list', 'multi-patient-count', 'multi-patient-list', 'multi-patient-section', 'multi-refresh-group',
+  'multi-refresh-reports', 'multi-report-list', 'multi-results', 'multi-select-all', 'multi-validation',
 ];
 
 function createPage(route, options = {}) {
   const byId = new Map();
+  const createdElements = [];
   const document = {
     activeElement: null,
     body: new MockElement('body', 'body'),
     head: new MockElement('head', 'head'),
     getElementById(id) { return byId.get(id) || null; },
-    createElement(tag) { const element = new MockElement(tag); element.ownerDocument = document; return element; },
+    createElement(tag) { const element = new MockElement(tag); element.ownerDocument = document; createdElements.push(element); return element; },
     execCommand() { return true; },
   };
   IDS.forEach((id) => {
-    const tag = id.includes('button') || ['clear-files', 'refresh-reports', 'claim-submit', 'request-code', 'verify-code', 'print-report', 'agree-consent', 'decline-consent', 'reopen-consent', 'copy-report-id', 'copy-access-code'].includes(id)
+    const tag = id.includes('button') || ['clear-files', 'refresh-reports', 'claim-submit', 'request-code', 'verify-code', 'print-report', 'analysis-retry', 'agree-consent', 'decline-consent', 'reopen-consent', 'copy-report-id', 'copy-access-code'].includes(id)
       ? 'button'
       : id.includes('form') ? 'form'
         : id.includes('input') || ['auth-email', 'auth-code', 'analysis-email', 'claim-report-id', 'claim-access-code', 'accepted-access-code', 'file-input'].includes(id) ? 'input'
@@ -203,7 +208,7 @@ function createPage(route, options = {}) {
     'file-panel', 'file-error', 'progress-section', 'preview-section', 'payment-status',
     'full-report', 'access-credentials', 'credentials-feedback', 'report-center-feedback',
     'auth-panel', 'logout-button', 'auth-feedback', 'email-unavailable', 'analysis-email-block',
-    'consent-modal', 'consent-declined', 'paypal-button-container',
+    'consent-modal', 'consent-declined', 'paypal-button-container', 'report-download-feedback', 'pdf-image-notice', 'payment-section', 'payment-panel', 'multi-patient-section',
   ].forEach((id) => { byId.get(id).hidden = true; });
 
   const uploadStatusPill = new MockElement('span');
@@ -243,6 +248,7 @@ function createPage(route, options = {}) {
     setInterval,
     clearInterval,
     isSecureContext: true,
+    confirm: () => true,
     print() {},
     paypal: options.paypal === false ? undefined : {
       Buttons(config) {
@@ -263,9 +269,10 @@ function createPage(route, options = {}) {
   const context = vm.createContext({
     window, document, navigator, fetch: fetchImpl, FormData, Event,
     console, setTimeout, clearTimeout, setInterval, clearInterval,
+    URL: options.urlClass || URL,
   });
   vm.runInContext(inlineScript, context, { filename: 'medical-records-inline.actual.js' });
-  return { byId, calls, paypalConfigs, window, document, store, reportChapters };
+  return { byId, calls, paypalConfigs, window, document, store, reportChapters, createdElements };
 }
 
 function baseRoute(state = {}) {
@@ -402,11 +409,12 @@ async function runCaptureCase(captured) {
     rejected = true;
   }
   await settle();
-  assert(rejected, 'capture onApprove unexpectedly resolved');
+  assert.equal(rejected, captured.payment_verified !== true, 'unverified capture must reject; verified capture may enter paid analysis');
   assert.equal(page.byId.get('full-report').hidden, true, 'full report unlocked');
   assert.equal(page.document.body.classList.contains('is-paid'), false, 'body gained is-paid');
   assert.equal(page.reportChapters.children.length, 0, 'full report chapters rendered');
-  assert(page.byId.get('payment-status').classList.contains('alert-error'));
+  if (rejected) assert(page.byId.get('payment-status').classList.contains('alert-error'));
+  else assert.equal(page.byId.get('payment-section').hidden, true, 'paid analysis did not hide payment panel');
   return `capture=${JSON.stringify(captured)}; full report remained locked`;
 }
 
@@ -710,7 +718,134 @@ async function assertSdkRejected(env) {
     return 'stale upload status/progress and file IDs were discarded; no analyze request or file row returned';
   });
 
+  await test('paid report button downloads PDF and unpaid report cannot request it', async () => {
+    const createdObjectUrls = [];
+    const revokedObjectUrls = [];
+    class PdfURL extends URL {
+      static createObjectURL(blob) {
+        const url = `blob:local-pdf-${createdObjectUrls.length + 1}`;
+        createdObjectUrls.push({ url, blob });
+        return url;
+      }
+      static revokeObjectURL(url) { revokedObjectUrls.push(url); }
+    }
+    let pdfRequests = 0;
+    const route = async (apiPath) => {
+      if (apiPath === '/auth/config') return response({ email_enabled: false });
+      if (apiPath === '/reports') return response({ reports: [{ report_id: 'R-PDF', status: 'completed' }] });
+      if (apiPath === '/reports/R-PDF') return response({
+        report_id: 'R-PDF', task_id: 'T-PDF', file_ids: ['F-PDF'], status: 'completed', paid: true,
+        preview: { summary: 'Free preview', specialty: 'Test specialty' },
+        full_report: { sections: [{ title: '完整报告', content: '已支付内容' }] },
+      });
+      if (apiPath === '/reports/R-PDF/pdf') {
+        pdfRequests += 1;
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({}),
+          blob: async () => ({ size: 8, type: 'application/pdf' }),
+        };
+      }
+      throw new Error(`Unexpected ${apiPath}`);
+    };
+    const page = createPage(route, { urlClass: PdfURL });
+    page.window.setTimeout = (callback, delay) => {
+      if (delay === 10000) { callback(); return 1; }
+      return setTimeout(callback, delay);
+    };
+    await settle();
+    reportButton(page).click();
+    await settle();
+    assert.equal(page.byId.get('full-report').hidden, false);
+    page.byId.get('print-report').click();
+    await settle();
+    assert.equal(pdfRequests, 1);
+    assert.equal(page.byId.get('print-report-label').textContent, '下载 PDF 报告');
+    assert.equal(page.byId.get('print-report').disabled, false);
+    assert.equal(createdObjectUrls.length, 1);
+    assert.equal(createdObjectUrls[0].blob.type, 'application/pdf');
+    const download = page.createdElements.find((element) => element.tagName === 'A' && element.download);
+    assert(download, 'PDF download anchor was not created');
+    assert.equal(download.download, 'MediMatch_R-PDF.pdf');
+    assert.equal(download.parentNode, null, 'temporary download anchor was not removed');
+    assert.deepEqual(revokedObjectUrls, [createdObjectUrls[0].url]);
+    assert(!inlineScript.includes('window.print()'), 'print button still calls window.print');
+
+    const unpaidRoute = async (apiPath) => {
+      if (apiPath === '/auth/config') return response({ email_enabled: false });
+      if (apiPath === '/reports') return response({ reports: [{ report_id: 'R-FREE', status: 'completed' }] });
+      if (apiPath === '/reports/R-FREE') return response({
+        report_id: 'R-FREE', status: 'completed', preview: { summary: 'Free preview only' },
+      });
+      if (apiPath === '/pay/config') return response({ enabled: false });
+      throw new Error(`Unexpected unpaid PDF request ${apiPath}`);
+    };
+    const unpaidPage = createPage(unpaidRoute, { urlClass: PdfURL });
+    await settle();
+    reportButton(unpaidPage).click();
+    await settle();
+    unpaidPage.byId.get('print-report').click();
+    await settle();
+    assert.equal(pdfRequests, 1, 'unpaid page issued a PDF request');
+    return 'paid page downloaded MediMatch_R-PDF.pdf; unpaid page issued no PDF request';
+  });
+
+  await test('late PDF response after account logout is discarded', async () => {
+    const pendingPdf = deferred();
+    const createdObjectUrls = [];
+    let blobReads = 0;
+    class PdfURL extends URL {
+      static createObjectURL(blob) {
+        createdObjectUrls.push(blob);
+        return 'blob:should-not-exist';
+      }
+      static revokeObjectURL() {}
+    }
+    const route = async (apiPath) => {
+      if (apiPath === '/auth/config') return response({ email_enabled: true });
+      if (apiPath === '/auth/me') return response({ user: { id: 'U-PDF', email: 'patient@example.invalid' } });
+      if (apiPath === '/auth/logout') return response({ ok: true });
+      if (apiPath === '/reports') return response({ reports: [{ report_id: 'R-LATE-PDF', status: 'completed' }] });
+      if (apiPath === '/reports/R-LATE-PDF') return response({
+        report_id: 'R-LATE-PDF', task_id: 'T-LATE-PDF', status: 'completed', paid: true,
+        preview: { summary: 'Preview' },
+        full_report: { sections: [{ title: 'Private report', content: 'Sensitive medical content' }] },
+      });
+      if (apiPath === '/reports/R-LATE-PDF/pdf') return pendingPdf.promise;
+      throw new Error(`Unexpected ${apiPath}`);
+    };
+    const page = createPage(route, { urlClass: PdfURL });
+    await settle();
+    reportButton(page).click();
+    await settle();
+    assert.equal(page.byId.get('full-report').hidden, false);
+    page.byId.get('print-report').click();
+    await settle();
+    page.byId.get('logout-button').click();
+    await settle();
+    assert(!page.store.user);
+    assert.equal(page.byId.get('print-report').disabled, false);
+    pendingPdf.resolve({
+      ok: true,
+      status: 200,
+      json: async () => ({}),
+      blob: async () => {
+        blobReads += 1;
+        return { size: 8, type: 'application/pdf' };
+      },
+    });
+    await settle();
+    assert.equal(blobReads, 0, 'late response body was consumed after logout');
+    assert.equal(createdObjectUrls.length, 0, 'late PDF triggered a download after logout');
+    assert(!page.createdElements.some((element) => element.tagName === 'A' && element.download));
+    assert.equal(page.byId.get('report-download-feedback').hidden, true);
+    assert.equal(page.byId.get('print-report').disabled, false);
+    return 'late paid PDF response was discarded after logout';
+  });
+
+
   const failed = results.filter((result) => !result.ok);
   console.log(`SUMMARY total=${results.length} pass=${results.length - failed.length} fail=${failed.length}`);
-  process.exitCode = failed.length ? 1 : 0;
+  process.exit(failed.length ? 1 : 0);
 })();

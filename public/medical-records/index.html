@@ -1750,6 +1750,36 @@
         font-size: 12px;
       }
 
+      .single-patient-shortcut {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        padding: 16px 18px;
+        margin-bottom: 18px;
+        border: 1.5px solid var(--color-primary);
+        border-radius: var(--radius-lg);
+        background: var(--color-primary-soft);
+      }
+
+      .single-patient-shortcut-text strong {
+        display: block;
+        font-size: 15px;
+        color: var(--color-title);
+      }
+
+      .single-patient-shortcut-text p {
+        margin: 4px 0 0;
+        font-size: 13px;
+        color: var(--color-muted-text);
+      }
+
+      .single-patient-shortcut .btn-primary {
+        flex: 0 0 auto;
+        white-space: nowrap;
+      }
+
       .modal-backdrop {
         position: fixed;
         inset: 0;
@@ -3042,6 +3072,13 @@
 </div>
 <div class="alert alert-error" hidden="" id="multi-group-feedback" role="alert"></div>
 <div id="multi-confirmation">
+<div class="single-patient-shortcut">
+<div class="single-patient-shortcut-text">
+<strong>这其实是同一位患者的病历？</strong>
+<p>若被误拆成了多人，无需逐页核对，直接生成一份完整报告：</p>
+</div>
+<button class="btn btn-primary" id="multi-force-single-top" type="button">这是同一人，直接出报告 →</button>
+</div>
 <div class="alert alert-warning" role="note">
 <svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
 <path d="M12 3 2.8 20h18.4L12 3Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path>
@@ -3527,6 +3564,7 @@
           multiRefreshGroup: document.getElementById("multi-refresh-group"),
           multiConfirmGroup: document.getElementById("multi-confirm-group"),
           multiForceSingle: document.getElementById("multi-force-single"),
+          multiForceSingleTop: document.getElementById("multi-force-single-top"),
           multiResults: document.getElementById("multi-results"),
           multiRefreshReports: document.getElementById("multi-refresh-reports"),
           multiSelectAll: document.getElementById("multi-select-all"),
@@ -6890,6 +6928,7 @@
         if (elements.multiConfirmGroup) {
           elements.multiConfirmGroup.addEventListener('click', confirmMultiPatientGroup);
           if (elements.multiForceSingle) elements.multiForceSingle.addEventListener('click', forceSinglePatientAnalysis);
+          if (elements.multiForceSingleTop) elements.multiForceSingleTop.addEventListener('click', forceSinglePatientAnalysis);
           elements.multiRefreshGroup.addEventListener('click', refreshMultiPatientGroup);
           elements.multiRefreshReports.addEventListener('click', refreshMultiPatientGroup);
           elements.multiSelectAll.addEventListener('click', selectAllMultiReportsForPayment);

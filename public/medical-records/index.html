@@ -663,13 +663,6 @@
         flex: 0 0 auto;
       }
 
-      .pdf-image-notice-en {
-        display: block;
-        margin-top: 6px;
-        font-size: 12px;
-        line-height: 1.55;
-      }
-
       .file-panel {
         margin-top: 20px;
         overflow: hidden;
@@ -724,6 +717,15 @@
         font-size: 12px;
         font-weight: 600;
         text-align: center;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .file-item > div {
+        min-width: 0;
+        max-width: 100%;
+        width: 100%;
       }
 
       .file-item .file-meta {
@@ -2870,16 +2872,6 @@
 </svg>
 <span id="file-error-text"></span>
 </div>
-<div aria-live="polite" class="alert alert-info" hidden="" id="pdf-image-notice" role="status">
-<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
-<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"></circle>
-<path d="M12 11v6M12 7h.01" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
-</svg>
-<div>
-<span lang="zh-CN">CT/MRI 影像照片无需上传，请上传文字报告，我们解读的是报告文字。PDF 中混入的纯影像页会自动跳过，不影响其他文字页分析。</span>
-<span class="pdf-image-notice-en" lang="en">You do not need to upload CT/MRI images. Please upload the written report; MediMatch reads the report text. Image-only pages in a PDF are skipped automatically and do not block analysis of the other text pages.</span>
-</div>
-</div>
 <div class="file-panel" hidden="" id="file-panel">
 <div class="file-panel-header">
 <span class="file-count" id="file-count">已选择 0 个文件</span>
@@ -3487,7 +3479,6 @@
           clearFiles: document.getElementById("clear-files"),
           fileError: document.getElementById("file-error"),
           fileErrorText: document.getElementById("file-error-text"),
-          pdfImageNotice: document.getElementById("pdf-image-notice"),
           startButton: document.getElementById("start-analysis"),
           startButtonText: document.getElementById("start-analysis-text"),
           progressSection: document.getElementById("progress-section"),
@@ -3820,9 +3811,6 @@
           elements.fileCount.textContent = selectedFiles.length
             ? `已选择 ${selectedFiles.length} 个文件 · 共 ${formatFileSize(totalSize)}`
             : "已选择 0 个文件";
-          elements.pdfImageNotice.hidden = !selectedFiles.some(
-            (item) => getExtension(item.file.name) === "pdf"
-          );
           updateActionState();
         }
 

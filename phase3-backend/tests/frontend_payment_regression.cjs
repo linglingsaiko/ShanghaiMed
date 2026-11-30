@@ -174,7 +174,7 @@ const IDS = [
   'request-code', 'verify-code', 'logout-button', 'auth-feedback', 'email-login-form',
   'email-unavailable', 'analysis-email-block', 'analysis-email', 'consent-modal',
   'consent-dialog', 'agree-consent', 'decline-consent', 'consent-declined', 'reopen-consent',
-  'chief-complaint-input', 'personal-preferences-input', 'paypal-button-container', 'copy-report-id', 'copy-access-code', 'pdf-image-notice', 'analysis-retry',
+  'chief-complaint-input', 'personal-preferences-input', 'paypal-button-container', 'copy-report-id', 'copy-access-code', 'analysis-retry',
   'payment-section', 'payment-panel', 'payment-title', 'payment-description', 'payment-panel-title', 'payment-panel-description',
   'multi-confirm-group', 'multi-confirmation', 'multi-group-feedback', 'multi-group-reference', 'multi-group-status',
   'multi-page-list', 'multi-patient-count', 'multi-patient-list', 'multi-patient-section', 'multi-refresh-group',
@@ -208,7 +208,7 @@ function createPage(route, options = {}) {
     'file-panel', 'file-error', 'progress-section', 'preview-section', 'payment-status',
     'full-report', 'access-credentials', 'credentials-feedback', 'report-center-feedback',
     'auth-panel', 'logout-button', 'auth-feedback', 'email-unavailable', 'analysis-email-block',
-    'consent-modal', 'consent-declined', 'paypal-button-container', 'report-download-feedback', 'pdf-image-notice', 'payment-section', 'payment-panel', 'multi-patient-section',
+    'consent-modal', 'consent-declined', 'paypal-button-container', 'report-download-feedback', 'payment-section', 'payment-panel', 'multi-patient-section',
   ].forEach((id) => { byId.get(id).hidden = true; });
 
   const uploadStatusPill = new MockElement('span');

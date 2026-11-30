@@ -3456,6 +3456,28 @@
 </div>
 </section>
 </div>
+<div class="modal-backdrop" hidden="" id="single-patient-modal">
+<section aria-describedby="single-patient-description" aria-labelledby="single-patient-title" aria-modal="true" class="modal" id="single-patient-dialog" role="dialog" tabindex="-1">
+<span aria-hidden="true" class="modal-icon">
+<svg fill="none" height="25" viewbox="0 0 24 24" width="25">
+<path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path>
+<path d="M4 20a8 8 0 0 1 16 0" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+</svg>
+</span>
+<h2 id="single-patient-title">请确认：同一人的病历</h2>
+<p class="modal-intro" id="single-patient-description">开始分析前，请确认本次上传的病历仅属于同一位患者。</p>
+<ul class="consent-list">
+<li><span aria-hidden="true" class="consent-check">✓</span><span>一次仅上传一个人的病历</span></li>
+<li><span aria-hidden="true" class="consent-check">✓</span><span>若混放两位及以上患者的病历，会严重影响 AI 分析的准确性</span></li>
+<li><span aria-hidden="true" class="consent-check">✓</span><span>若包含多人病历，请先按患者拆分后再上传</span></li>
+</ul>
+<p class="consent-privacy">点击「确认并开始」即表示本次为一人份病历，将开始 AI 分析；点击「返回整理」可重新调整上传文件。</p>
+<div class="modal-actions">
+<button class="btn btn-secondary" id="single-patient-cancel" type="button">返回整理</button>
+<button class="btn btn-primary" id="single-patient-confirm" type="button">确认并开始</button>
+</div>
+</section>
+</div>
 <script src="report-renderer.js"></script>
 <script src="report-v3-renderer.js"></script>
 <script>
@@ -3551,6 +3573,10 @@
           consentDialog: document.getElementById("consent-dialog"),
           agreeConsent: document.getElementById("agree-consent"),
           declineConsent: document.getElementById("decline-consent"),
+          singlePatientModal: document.getElementById("single-patient-modal"),
+          singlePatientDialog: document.getElementById("single-patient-dialog"),
+          singlePatientConfirm: document.getElementById("single-patient-confirm"),
+          singlePatientCancel: document.getElementById("single-patient-cancel"),
           consentDeclined: document.getElementById("consent-declined"),
           reopenConsent: document.getElementById("reopen-consent"),
         };
@@ -3647,6 +3673,33 @@
           elements.consentDeclined.hidden = false;
           updateActionState();
           window.requestAnimationFrame(() => elements.reopenConsent.focus());
+        }
+
+        function confirmSinglePatient() {
+          return new Promise((resolve) => {
+            const modal = elements.singlePatientModal;
+            if (!modal) { resolve(true); return; }
+            lastFocusedElement = document.activeElement;
+            modal.hidden = false;
+            document.body.classList.add("modal-open");
+            const cleanup = () => {
+              modal.hidden = true;
+              document.body.classList.remove("modal-open");
+              elements.singlePatientConfirm.removeEventListener("click", onOk);
+              elements.singlePatientCancel.removeEventListener("click", onCancel);
+              modal.removeEventListener("click", onBackdrop);
+              document.removeEventListener("keydown", onKey);
+            };
+            const onOk = () => { cleanup(); resolve(true); };
+            const onCancel = () => { cleanup(); resolve(false); };
+            const onBackdrop = (e) => { if (e.target === modal) onCancel(); };
+            const onKey = (e) => { if (e.key === "Escape") { e.preventDefault(); onCancel(); } };
+            elements.singlePatientConfirm.addEventListener("click", onOk);
+            elements.singlePatientCancel.addEventListener("click", onCancel);
+            modal.addEventListener("click", onBackdrop);
+            document.addEventListener("keydown", onKey);
+            window.requestAnimationFrame(() => elements.singlePatientConfirm.focus());
+          });
         }
 
         function formatFileSize(bytes) {
@@ -4285,9 +4338,7 @@
           }
 
           // 防呆：确认本次上传的病历仅属于同一位患者，避免多人病历影响分析准确性
-          const singlePatientConfirmed = window.confirm(
-            '请确认：本次上传的病历仅属于【同一位患者】。\n\n一次仅上传一个人的病历；若混放两位及以上患者的病历，会严重影响 AI 分析结果的准确性。\n\n点击"确定"确认为一人份病历并开始分析；点击"取消"返回重新整理。'
-          );
+          const singlePatientConfirmed = await confirmSinglePatient();
           if (!singlePatientConfirmed) {
             return;
           }

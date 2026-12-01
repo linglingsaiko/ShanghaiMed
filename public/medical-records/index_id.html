@@ -663,12 +663,6 @@
         flex: 0 0 auto;
       }
 
-      .pdf-image-notice-en {
-        display: block;
-        margin-top: 6px;
-        font-size: 12px;
-        line-height: 1.55;
-      }
 
       .file-panel {
         margin-top: 20px;
@@ -712,6 +706,8 @@
         border: 1px solid #e3e8ee;
         border-radius: 10px;
         background: #fff;
+        min-width: 0;
+        overflow: hidden;
       }
 
       .file-item + .file-item {
@@ -719,11 +715,22 @@
       }
 
       .file-item .file-name {
+        display: block;
+        width: 100%;
         margin: 0;
         max-width: 100%;
         font-size: 12px;
         font-weight: 600;
         text-align: center;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .file-item > div {
+        min-width: 0;
+        max-width: 100%;
+        width: 100%;
       }
 
       .file-item .file-meta {
@@ -1746,6 +1753,36 @@
         flex: 0 0 auto;
         gap: 18px;
         font-size: 12px;
+      }
+
+      .single-patient-shortcut {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        padding: 16px 18px;
+        margin-bottom: 18px;
+        border: 1.5px solid var(--color-primary);
+        border-radius: var(--radius-lg);
+        background: var(--color-primary-soft);
+      }
+
+      .single-patient-shortcut-text strong {
+        display: block;
+        font-size: 15px;
+        color: var(--color-title);
+      }
+
+      .single-patient-shortcut-text p {
+        margin: 4px 0 0;
+        font-size: 13px;
+        color: var(--color-muted-text);
+      }
+
+      .single-patient-shortcut .btn-primary {
+        flex: 0 0 auto;
+        white-space: nowrap;
       }
 
       .modal-backdrop {
@@ -2858,16 +2895,6 @@
 </svg>
 <span id="file-error-text"></span>
 </div>
-<div aria-live="polite" class="alert alert-info" hidden="" id="pdf-image-notice" role="status">
-<svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
-<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"></circle>
-<path d="M12 11v6M12 7h.01" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
-</svg>
-<div>
-<span lang="zh-CN">Foto-foto CT/MRI tidak perlu diunggah. Silakan unggah laporan teks. Kami akan menginterpretasikan teks dalam laporan tersebut. Halaman-halaman yang sepenuhnya berisi gambar dalam PDF akan otomatis dilewati, tanpa memengaruhi analisis halaman teks lainnya.</span>
-<span class="pdf-image-notice-en" lang="en">You do not need to upload CT/MRI images. Please upload the written report; MediMatch reads the report text. Image-only pages in a PDF are skipped automatically and do not block analysis of the other text pages.</span>
-</div>
-</div>
 <div class="file-panel" hidden="" id="file-panel">
 <div class="file-panel-header">
 <span class="file-count" id="file-count">0 file telah dipilih.</span>
@@ -3026,6 +3053,13 @@
 </div>
 <div class="alert alert-error" hidden="" id="multi-group-feedback" role="alert"></div>
 <div id="multi-confirmation">
+<div class="single-patient-shortcut">
+<div class="single-patient-shortcut-text">
+<strong>Are these records actually for one patient?</strong>
+<p>If they were split into multiple patients by mistake, skip page-by-page review and generate one complete report:</p>
+</div>
+<button class="btn btn-primary" id="multi-force-single-top" type="button">Same patient, generate report →</button>
+</div>
 <div class="alert alert-warning" role="note">
 <svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
 <path d="M12 3 2.8 20h18.4L12 3Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path>
@@ -3053,6 +3087,7 @@
 <div class="multi-confirmation-actions">
 <button class="btn btn-secondary" id="multi-refresh-group" type="button">Periksa kembali atribusi AI.</button>
 <button class="btn btn-primary" data-anchor-id="medical-records-upload.confirm-multi-patient" disabled="" id="multi-confirm-group" type="button">Konfirmasi & hasilkan laporan untuk setiap pasien.</button>
+<button class="btn btn-secondary" id="multi-force-single" type="button">Same patient, generate report</button>
 </div>
 </div>
 <div hidden="" id="multi-results">
@@ -3411,6 +3446,28 @@
 </div>
 </section>
 </div>
+<div class="modal-backdrop" hidden="" id="single-patient-modal">
+<section aria-describedby="single-patient-description" aria-labelledby="single-patient-title" aria-modal="true" class="modal" id="single-patient-dialog" role="dialog" tabindex="-1">
+<span aria-hidden="true" class="modal-icon">
+<svg fill="none" height="25" viewbox="0 0 24 24" width="25">
+<path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path>
+<path d="M4 20a8 8 0 0 1 16 0" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+</span>
+<h2 id="single-patient-title">Please confirm: records for one patient</h2>
+<p class="modal-intro" id="single-patient-description">Before starting the analysis, please confirm that the records uploaded this time belong to one patient only.</p>
+<ul class="consent-list">
+<li><span aria-hidden="true" class="consent-check">✓</span><span>Upload only one person's records at a time</span></li>
+<li><span aria-hidden="true" class="consent-check">✓</span><span>Mixing records of two or more patients seriously affects AI analysis accuracy</span></li>
+<li><span aria-hidden="true" class="consent-check">✓</span><span>If records include multiple patients, split them by patient before uploading</span></li>
+</ul>
+<p class="consent-privacy">Click "Confirm &amp; start" to confirm this is one person's records and begin AI analysis; click "Go back" to reorganize the files.</p>
+<div class="modal-actions">
+<button class="btn btn-secondary" id="single-patient-cancel" type="button">Go back</button>
+<button class="btn btn-primary" id="single-patient-confirm" type="button">Confirm &amp; start</button>
+</div>
+</section>
+</div>
 <script>
       (() => {
         "use strict";
@@ -3432,7 +3489,6 @@
           clearFiles: document.getElementById("clear-files"),
           fileError: document.getElementById("file-error"),
           fileErrorText: document.getElementById("file-error-text"),
-          pdfImageNotice: document.getElementById("pdf-image-notice"),
           startButton: document.getElementById("start-analysis"),
           startButtonText: document.getElementById("start-analysis-text"),
           progressSection: document.getElementById("progress-section"),
@@ -3458,6 +3514,8 @@
           multiValidation: document.getElementById("multi-validation"),
           multiRefreshGroup: document.getElementById("multi-refresh-group"),
           multiConfirmGroup: document.getElementById("multi-confirm-group"),
+          multiForceSingle: document.getElementById("multi-force-single"),
+          multiForceSingleTop: document.getElementById("multi-force-single-top"),
           multiResults: document.getElementById("multi-results"),
           multiRefreshReports: document.getElementById("multi-refresh-reports"),
           multiSelectAll: document.getElementById("multi-select-all"),
@@ -3504,6 +3562,10 @@
           consentDialog: document.getElementById("consent-dialog"),
           agreeConsent: document.getElementById("agree-consent"),
           declineConsent: document.getElementById("decline-consent"),
+          singlePatientModal: document.getElementById("single-patient-modal"),
+          singlePatientDialog: document.getElementById("single-patient-dialog"),
+          singlePatientConfirm: document.getElementById("single-patient-confirm"),
+          singlePatientCancel: document.getElementById("single-patient-cancel"),
           consentDeclined: document.getElementById("consent-declined"),
           reopenConsent: document.getElementById("reopen-consent"),
         };
@@ -3600,6 +3662,33 @@
           elements.consentDeclined.hidden = false;
           updateActionState();
           window.requestAnimationFrame(() => elements.reopenConsent.focus());
+        }
+
+        function confirmSinglePatient() {
+          return new Promise((resolve) => {
+            const modal = elements.singlePatientModal;
+            if (!modal) { resolve(true); return; }
+            lastFocusedElement = document.activeElement;
+            modal.hidden = false;
+            document.body.classList.add("modal-open");
+            const cleanup = () => {
+              modal.hidden = true;
+              document.body.classList.remove("modal-open");
+              elements.singlePatientConfirm.removeEventListener("click", onOk);
+              elements.singlePatientCancel.removeEventListener("click", onCancel);
+              modal.removeEventListener("click", onBackdrop);
+              document.removeEventListener("keydown", onKey);
+            };
+            const onOk = () => { cleanup(); resolve(true); };
+            const onCancel = () => { cleanup(); resolve(false); };
+            const onBackdrop = (e) => { if (e.target === modal) onCancel(); };
+            const onKey = (e) => { if (e.key === "Escape") { e.preventDefault(); onCancel(); } };
+            elements.singlePatientConfirm.addEventListener("click", onOk);
+            elements.singlePatientCancel.addEventListener("click", onCancel);
+            modal.addEventListener("click", onBackdrop);
+            document.addEventListener("keydown", onKey);
+            window.requestAnimationFrame(() => elements.singlePatientConfirm.focus());
+          });
         }
 
         function formatFileSize(bytes) {
@@ -3764,9 +3853,6 @@
           elements.fileCount.textContent = selectedFiles.length
             ? `\n${selectedFiles.length} file telah dipilih · Totalnya ${formatFileSize(totalSize)}`
             : "0 file dipilih.";
-          elements.pdfImageNotice.hidden = !selectedFiles.some(
-            (item) => getExtension(item.file.name) === "pdf"
-          );
           updateActionState();
         }
 
@@ -4241,9 +4327,7 @@
           }
 
           // 防呆：确认本次上传的病历仅属于同一位患者，避免多人病历影响分析准确性
-          const singlePatientConfirmed = window.confirm(
-            "Mohon konfirmasi: Riwayat medis yang diunggah kali ini hanya milik [pasien yang sama].  \n\n\nHanya unggah riwayat medis satu orang saja; jika mencampurkan riwayat medis dari dua pasien atau lebih, itu akan sangat memengaruhi akurasi hasil analisis AI.  \n\n\nKlik \"Konfirmasi\" untuk mengonfirmasi riwayat medis satu orang dan mulai analisis; klik \"Batal\" untuk kembali dan mengatur ulang."
-          );
+          const singlePatientConfirmed = await confirmSinglePatient();
           if (!singlePatientConfirmed) {
             return;
           }
@@ -5761,6 +5845,61 @@
           }
         }
 
+        async function forceSinglePatientAnalysis() {
+          if (!multiGroup || !uploadedFileIds.length) return;
+          const fileIds = uploadedFileIds.slice();
+          const button = elements.multiForceSingle;
+          if (button) button.disabled = true;
+          if (elements.multiConfirmGroup) elements.multiConfirmGroup.disabled = true;
+          analysisGeneration += 1;
+          const generation = analysisGeneration;
+          clearMultiPatientState();
+          isProcessing = true;
+          showFileError("");
+          elements.progressSection.hidden = false;
+          elements.progressSection.dataset.state = "loading";
+          elements.startButtonText.textContent = "Analyzing";
+          elements.uploadSection.querySelector(".status-pill").textContent = "Processing";
+          setStepState(0, "complete");
+          setStepState(1, "active");
+          setProgress("analysis", 10);
+          elements.analysisNote.textContent = "AI analysis in progress, please wait…";
+          updateActionState();
+          elements.progressSection.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "start" });
+          try {
+            const analyzeBody = {
+              file_ids: fileIds,
+              chief_complaint: getChiefComplaint(),
+              force_single: true,
+            };
+            const pendingEmail = emailEnabled ? elements.analysisEmail.value.trim() : '';
+            if (pendingEmail) analyzeBody.email = pendingEmail;
+            const accepted = await requestJson('/analyze?wait=false', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(analyzeBody),
+            });
+            if (generation !== analysisGeneration) return;
+            if (!accepted.task_id) throw new Error('Analysis response is missing a task id');
+            adoptReportData(accepted);
+            currentTaskId = String(accepted.task_id);
+            saveTask(currentTaskId);
+            showAccessCredentials(accepted);
+            loadReports();
+            elements.progressSection.scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
+            if (String(accepted.status || '').toLowerCase() === 'pending_payment') {
+              showPaymentRequired(accepted, { scroll: true });
+              return;
+            }
+            applyAnalysisProgress(accepted, false);
+            elements.analysisNote.textContent = analysisStageText(accepted.current_step);
+            await runAnalysisToCompletion(currentTaskId, generation, true);
+          } catch (error) {
+            if (generation !== analysisGeneration) return;
+            failAnalysis(error);
+          }
+        }
+
         function mergeMultiReport(reportId, incoming) {
           const current = multiReportById(reportId);
           if (!current || !incoming) return null;
@@ -6693,6 +6832,8 @@
         if (elements.multiConfirmGroup) {
           elements.multiConfirmGroup.addEventListener('click', confirmMultiPatientGroup);
           elements.multiRefreshGroup.addEventListener('click', refreshMultiPatientGroup);
+          if (elements.multiForceSingle) elements.multiForceSingle.addEventListener('click', forceSinglePatientAnalysis);
+          if (elements.multiForceSingleTop) elements.multiForceSingleTop.addEventListener('click', forceSinglePatientAnalysis);
           elements.multiRefreshReports.addEventListener('click', refreshMultiPatientGroup);
           elements.multiSelectAll.addEventListener('click', selectAllMultiReportsForPayment);
         }

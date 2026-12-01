@@ -5533,7 +5533,7 @@
           elements.multiConfirmation.hidden = false;
           elements.multiResults.hidden = true;
           elements.multiReportList.replaceChildren();
-          elements.multiPatientCount.textContent = "Detected " + nextGroup.patients.length + " The patient";
+          elements.multiPatientCount.textContent = "Detected " + nextGroup.patients.length + " patients";
           elements.multiGroupReference.textContent = "Split details:" + nextGroup.group_id;
           elements.multiGroupStatus.textContent = "Waiting for manual confirmation";
           elements.multiGroupStatus.className = 'status-pill demo';
@@ -5957,7 +5957,7 @@
           elements.multiSection.hidden = false;
           elements.multiConfirmation.hidden = true;
           elements.multiResults.hidden = false;
-          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " Each patient · One independent report per person";
+          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " patients · one independent report each";
           elements.multiGroupReference.textContent = "Split details:" + multiGroup.group_id;
           const signature = multiReportSignature();
           if (elements.multiReportList.dataset.signature !== signature) {

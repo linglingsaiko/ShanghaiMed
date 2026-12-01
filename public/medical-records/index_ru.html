@@ -5533,7 +5533,7 @@
           elements.multiConfirmation.hidden = false;
           elements.multiResults.hidden = true;
           elements.multiReportList.replaceChildren();
-          elements.multiPatientCount.textContent = "Обнаружено. " + nextGroup.patients.length + " 1 пациент";
+          elements.multiPatientCount.textContent = "Обнаружено пациентов: " + nextGroup.patients.length;
           elements.multiGroupReference.textContent = "Детали разделения:" + nextGroup.group_id;
           elements.multiGroupStatus.textContent = "Ожидаем подтверждения от оператора";
           elements.multiGroupStatus.className = 'status-pill demo';
@@ -5957,7 +5957,7 @@
           elements.multiSection.hidden = false;
           elements.multiConfirmation.hidden = true;
           elements.multiResults.hidden = false;
-          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " Один пациент — один отдельный отчет на каждого пациента.";
+          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " пациентов · отдельный отчёт на каждого";
           elements.multiGroupReference.textContent = "Детали разделения:" + multiGroup.group_id;
           const signature = multiReportSignature();
           if (elements.multiReportList.dataset.signature !== signature) {

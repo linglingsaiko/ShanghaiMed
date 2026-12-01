@@ -5533,7 +5533,7 @@
           elements.multiConfirmation.hidden = false;
           elements.multiResults.hidden = true;
           elements.multiReportList.replaceChildren();
-          elements.multiPatientCount.textContent = "Diidentifikasi. " + nextGroup.patients.length + " \nSeorang pasien";
+          elements.multiPatientCount.textContent = "Terdeteksi " + nextGroup.patients.length + " pasien";
           elements.multiGroupReference.textContent = "Rincian pembagian:" + nextGroup.group_id;
           elements.multiGroupStatus.textContent = "Menunggu konfirmasi manual.";
           elements.multiGroupStatus.className = 'status-pill demo';
@@ -5957,7 +5957,7 @@
           elements.multiSection.hidden = false;
           elements.multiConfirmation.hidden = true;
           elements.multiResults.hidden = false;
-          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " Setiap pasien · Satu laporan terpisah untuk setiap orang.";
+          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " pasien · satu laporan independen per pasien";
           elements.multiGroupReference.textContent = "Rincian pembagian:" + multiGroup.group_id;
           const signature = multiReportSignature();
           if (elements.multiReportList.dataset.signature !== signature) {

@@ -5533,7 +5533,7 @@
           elements.multiConfirmation.hidden = false;
           elements.multiResults.hidden = true;
           elements.multiReportList.replaceChildren();
-          elements.multiPatientCount.textContent = "تم اكتشاف ذلك. " + nextGroup.patients.length + " مريض واحد.";
+          elements.multiPatientCount.textContent = "تم اكتشاف " + nextGroup.patients.length + " مرضى";
           elements.multiGroupReference.textContent = "تفاصيل الانقسام:" + nextGroup.group_id;
           elements.multiGroupStatus.textContent = "في انتظار التأكيد اليدوي.";
           elements.multiGroupStatus.className = 'status-pill demo';
@@ -5957,7 +5957,7 @@
           elements.multiSection.hidden = false;
           elements.multiConfirmation.hidden = true;
           elements.multiResults.hidden = false;
-          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " مريض واحد - تقرير منفصل لكل مريض.";
+          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " مرضى · تقرير مستقل لكل مريض";
           elements.multiGroupReference.textContent = "تفاصيل الانقسام:" + multiGroup.group_id;
           const signature = multiReportSignature();
           if (elements.multiReportList.dataset.signature !== signature) {

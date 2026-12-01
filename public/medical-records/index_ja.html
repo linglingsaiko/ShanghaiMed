@@ -5533,7 +5533,7 @@
           elements.multiConfirmation.hidden = false;
           elements.multiResults.hidden = true;
           elements.multiReportList.replaceChildren();
-          elements.multiPatientCount.textContent = "検出されました。 " + nextGroup.patients.length + " 患者の位置";
+          elements.multiPatientCount.textContent = nextGroup.patients.length + " 人の患者が検出されました";
           elements.multiGroupReference.textContent = "分割の詳細：" + nextGroup.group_id;
           elements.multiGroupStatus.textContent = "人工確認を待っています";
           elements.multiGroupStatus.className = 'status-pill demo';
@@ -5957,7 +5957,7 @@
           elements.multiSection.hidden = false;
           elements.multiConfirmation.hidden = true;
           elements.multiResults.hidden = false;
-          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " 患者ごとに・1人につき1つの独立報告書";
+          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " 人の患者 · 1人につき独立したレポート1件";
           elements.multiGroupReference.textContent = "分割の詳細：" + multiGroup.group_id;
           const signature = multiReportSignature();
           if (elements.multiReportList.dataset.signature !== signature) {

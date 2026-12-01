@@ -5533,7 +5533,7 @@
           elements.multiConfirmation.hidden = false;
           elements.multiResults.hidden = true;
           elements.multiReportList.replaceChildren();
-          elements.multiPatientCount.textContent = "Илэрсэн " + nextGroup.patients.length + " өвчтнүүд";
+          elements.multiPatientCount.textContent = "Илэрсэн: " + nextGroup.patients.length + " өвчтөн";
           elements.multiGroupReference.textContent = "Хуваалтын дэлгэрэнгүй мэдээлэл:" + nextGroup.group_id;
           elements.multiGroupStatus.textContent = "Хүний баталгаажуулалтыг хүлээж байна";
           elements.multiGroupStatus.className = 'status-pill demo';
@@ -5957,7 +5957,7 @@
           elements.multiSection.hidden = false;
           elements.multiConfirmation.hidden = true;
           elements.multiResults.hidden = false;
-          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " Өвчтөн · хүн бүрд нэг бие даасан тайлан";
+          elements.multiPatientCount.textContent = (multiGroup.patients || []).length + " өвчтөн · хүн бүрт нэг бие даасан тайлан";
           elements.multiGroupReference.textContent = "Хуваалтын дэлгэрэнгүй мэдээлэл:" + multiGroup.group_id;
           const signature = multiReportSignature();
           if (elements.multiReportList.dataset.signature !== signature) {

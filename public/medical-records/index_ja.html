@@ -4376,6 +4376,7 @@
             const analyzeBody = {
               file_ids: uploadedFileIds,
               chief_complaint: getChiefComplaint(),
+              force_single: true,
             };
             if (pendingEmail) analyzeBody.email = pendingEmail;
             const accepted = await requestJson('/analyze?wait=false', {

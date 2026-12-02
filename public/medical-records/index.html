@@ -6718,17 +6718,22 @@
         }
 
         function renderSingleFullReport(report) {
-          const reportV3 = arguments[1] || null;
           const container = document.querySelector('#full-report .report-chapters');
-          if (container && reportV3 && tryV3ReportRender(container, reportV3)) {
-            elements.reportId.textContent = currentReportId || '—';
-            return;
-          }
-          if (container && tryStructuredReportRender(container, report)) {
-            elements.reportId.textContent = currentReportId || '—';
-            return;
-          }
-          renderFullReport(report);
+          elements.reportId.textContent = currentReportId || '—';
+          if (!container) return;
+          // 隐私保护：不在网页展示病历内容，仅提示下载 PDF 查看
+          container.replaceChildren();
+          const notice = document.createElement('div');
+          notice.className = 'report-download-notice';
+          notice.style.cssText = 'padding:48px 24px;text-align:center;background:#f0f7ff;border:1px dashed #93c5fd;border-radius:12px;grid-column:1/-1;';
+          const noticeTitle = document.createElement('p');
+          noticeTitle.style.cssText = 'font-size:19px;font-weight:600;color:#1d4ed8;margin:0 0 10px;';
+          noticeTitle.textContent = '✅ 分析完成，报告已生成';
+          const noticeDesc = document.createElement('p');
+          noticeDesc.style.cssText = 'font-size:15px;color:#4b5563;margin:0;line-height:1.6;';
+          noticeDesc.textContent = '为保护您的隐私，病历内容不在网页展示。请点击上方「下载 PDF 报告」按钮查看完整内容。';
+          notice.append(noticeTitle, noticeDesc);
+          container.appendChild(notice);
         }
 
         function renderFullReport(report) {

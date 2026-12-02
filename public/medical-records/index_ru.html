@@ -2877,7 +2877,7 @@
 </div>
 <div class="upload-body">
 <div aria-disabled="true" class="drop-zone" id="drop-zone">
-<input accept=".jpg,.jpeg,.png,.webp,.bmp,.gif,.tif,.tiff,.heic,.heif,.pdf,.zip,image/jpeg,image/png,image/webp,image/heic,image/heif,application/pdf,application/zip" aria-describedby="upload-limits file-error" aria-label="Выберите или перетащите файлы медицинской документации в форматах JPG, PNG, WEBP, HEIC, PDF или ZIP. Максимальный размер одного файла — 50 МБ." class="file-input" data-anchor-id="medical-records-upload.file-picker" disabled="" id="file-input" multiple="" type="file"/>
+<input accept=".jpg,.jpeg,.png,.webp,.bmp,.gif,.tif,.tiff,.heic,.heif,.pdf,.zip,image/jpeg,image/png,image/webp,image/heic,image/heif,application/pdf,application/zip" aria-describedby="upload-limits file-error" aria-label="Выберите или перетащите файлы медицинской документации в форматах JPG, PNG, WEBP, HEIC, PDF или ZIP. Максимальный размер одного файла — 20 МБ." class="file-input" data-anchor-id="medical-records-upload.file-picker" disabled="" id="file-input" multiple="" type="file"/>
 <div class="drop-content">
 <div aria-hidden="true" class="upload-icon">
 <svg fill="none" height="30" viewbox="0 0 24 24" width="30">
@@ -2887,7 +2887,7 @@
 <p class="drop-title">Перетащите файл сюда или<span>Нажмите, чтобы выбрать файл.</span></p>
 </div>
 </div>
-<p class="upload-limits" id="upload-limits">Поддерживаются такие распространённые форматы, как JPG, PNG, WEBP, HEIC, PDF, ZIP и др. · Максимальный размер одного файла — 50 МБ.</p>
+<p class="upload-limits" id="upload-limits">Поддерживаются такие распространённые форматы, как JPG, PNG, WEBP, HEIC, PDF, ZIP и др. · Максимальный размер одного файла — 20 МБ.</p>
 <div class="alert alert-error" hidden="" id="file-error" role="alert">
 <svg aria-hidden="true" fill="none" height="18" viewbox="0 0 24 24" width="18">
 <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"></circle>
@@ -3472,7 +3472,7 @@
       (() => {
         "use strict";
 
-        const MAX_FILE_SIZE = 50 * 1024 * 1024;
+        const MAX_FILE_SIZE = 20 * 1024 * 1024;
         const ALLOWED_EXTENSIONS = new Set(["jpg", "jpeg", "png", "webp", "bmp", "gif", "tif", "tiff", "heic", "heif", "pdf", "zip"]);
         const CONSENT_KEY = "shanghaimed-medical-records-consent";
         const TASK_KEY = "shanghaimed-medical-records-task";
@@ -3882,7 +3882,7 @@
             } else if (file.size === 0) {
               errors.push(`Файл „${file.name}“ пуст. Пожалуйста, выберите другой файл.`);
             } else if (file.size > MAX_FILE_SIZE) {
-              errors.push(`Файл „${file.name}“ размером более 50 МБ. Пожалуйста, скомпримируйте или разделите его на части перед загрузкой.`);
+              errors.push(`Файл „${file.name}“ размером более 20 МБ. Пожалуйста, скомпримируйте или разделите его на части перед загрузкой.`);
             } else if (existingKeys.has(key)) {
               errors.push(`„${file.name}“ уже находится в списке, поэтому дублирующие файлы были пропущены.`);
             } else {

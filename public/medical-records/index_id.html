@@ -6634,7 +6634,20 @@
         function renderFullReport(report) {
           const container = document.querySelector('.report-chapters');
           if (!container) return;
+          // 隐私保护：不在网页展示病历内容，仅提示下载 PDF 查看
           container.replaceChildren();
+          const notice = document.createElement('div');
+          notice.className = 'report-download-notice';
+          notice.style.cssText = 'padding:48px 24px;text-align:center;background:#f0f7ff;border:1px dashed #93c5fd;border-radius:12px;grid-column:1/-1;';
+          const noticeTitle = document.createElement('p');
+          noticeTitle.style.cssText = 'font-size:19px;font-weight:600;color:#1d4ed8;margin:0 0 10px;';
+          noticeTitle.textContent = '✅ Analisis selesai — laporan Anda siap';
+          const noticeDesc = document.createElement('p');
+          noticeDesc.style.cssText = 'font-size:15px;color:#4b5563;margin:0;line-height:1.6;';
+          noticeDesc.textContent = 'Untuk melindungi privasi Anda, konten rekam medis tidak ditampilkan di halaman ini. Silakan klik tombol "Unduh laporan PDF" di atas untuk melihat laporan lengkap.';
+          notice.append(noticeTitle, noticeDesc);
+          container.appendChild(notice);
+          return;
           const sections = report && Array.isArray(report.sections) ? report.sections : [];
           sections.forEach((section, index) => {
             const article = document.createElement('article');

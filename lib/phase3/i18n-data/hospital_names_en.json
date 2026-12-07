@@ -1,0 +1,249 @@
+{
+  "schema_version": "medimatch-hospital-names-en-v1",
+  "description": "46家医院官方英文名对照表，用于报告英文化。已核验的标注来源，未核验的为标准译法待终审。",
+  "verified_on": "2026-11-26",
+  "hospitals": {
+    "上海东方肝胆外科医院": {
+      "en": "Eastern Hepatobiliary Surgery Hospital",
+      "full_name": "The Third Affiliated Hospital of Naval Medical University (Eastern Hepatobiliary Surgery Hospital)",
+      "source": "ChiCTR + 中华医学期刊数据库",
+      "verified": true
+    },
+    "上海中医药大学附属岳阳中西医结合医院": {
+      "en": "Yueyang Hospital of Integrated Traditional Chinese and Western Medicine, Shanghai University of Traditional Chinese Medicine",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海中医药大学附属普陀医院": {
+      "en": "Putuo Hospital, Shanghai University of Traditional Chinese Medicine",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海中医药大学附属曙光医院东院": {
+      "en": "Shuguang Hospital, Shanghai University of Traditional Chinese Medicine (East Campus)",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海中医药大学附属曙光医院西院": {
+      "en": "Shuguang Hospital, Shanghai University of Traditional Chinese Medicine (West Campus)",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海中医药大学附属龙华医院": {
+      "en": "Longhua Hospital, Shanghai University of Traditional Chinese Medicine",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "上海交通大学医学院附属上海儿童医学中心": {
+      "en": "Shanghai Children's Medical Center, Shanghai Jiao Tong University School of Medicine",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "上海交通大学医学院附属仁济医院": {
+      "en": "Renji Hospital, Shanghai Jiao Tong University School of Medicine",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "上海交通大学医学院附属同仁医院": {
+      "en": "Shanghai Tongren Hospital, Shanghai Jiao Tong University School of Medicine",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海交通大学医学院附属新华医院": {
+      "en": "Xinhua Hospital, Shanghai Jiao Tong University School of Medicine",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "上海交通大学医学院附属瑞金医院": {
+      "en": "Ruijin Hospital, Shanghai Jiao Tong University School of Medicine",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "上海交通大学医学院附属第九人民医院": {
+      "en": "Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "上海市东方医院": {
+      "en": "Shanghai East Hospital",
+      "full_name": "Shanghai East Hospital, Tongji University School of Medicine",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市中医医院": {
+      "en": "Shanghai Municipal Hospital of Traditional Chinese Medicine",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市中西医结合医院": {
+      "en": "Shanghai TCM-Integrated Hospital",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市儿童医院": {
+      "en": "Children's Hospital of Shanghai",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市光华中西医结合医院": {
+      "en": "Shanghai Guanghua Hospital of Integrated Traditional Chinese and Western Medicine",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市公共卫生临床中心": {
+      "en": "Shanghai Public Health Clinical Center",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市同济医院": {
+      "en": "Shanghai Tongji Hospital",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市宝山区中西医结合医院": {
+      "en": "Shanghai Baoshan Hospital of Integrated Traditional Chinese and Western Medicine",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市第一人民医院": {
+      "en": "Shanghai General Hospital",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "上海市第一妇婴保健院": {
+      "en": "Shanghai First Maternity and Infant Hospital",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "上海市第七人民医院": {
+      "en": "Shanghai Seventh People's Hospital",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市第五人民医院": {
+      "en": "Shanghai Fifth People's Hospital",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市第六人民医院": {
+      "en": "Shanghai Sixth People's Hospital",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "上海市第十人民医院": {
+      "en": "Shanghai Tenth People's Hospital",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市第四人民医院": {
+      "en": "Shanghai Fourth People's Hospital",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市精神卫生中心": {
+      "en": "Shanghai Mental Health Center",
+      "source": "Mass General 合作论文 + SMHC 官网",
+      "verified": true
+    },
+    "上海市肺科医院": {
+      "en": "Shanghai Pulmonary Hospital",
+      "source": "官网国际患者服务 shanghaipulmonaryhospital.org",
+      "verified": true
+    },
+    "上海市胸科医院": {
+      "en": "Shanghai Chest Hospital",
+      "source": "院报英文名 SHANGHAI CHEST HOSPITAL NEWS",
+      "verified": true
+    },
+    "上海市静安区中心医院": {
+      "en": "Jing'an District Central Hospital of Shanghai",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海市香山中医医院": {
+      "en": "Shanghai Xiangshan Hospital of Traditional Chinese Medicine",
+      "source": "标准译法",
+      "verified": false
+    },
+    "上海长征医院": {
+      "en": "Shanghai Changzheng Hospital",
+      "full_name": "The Second Affiliated Hospital of Naval Medical University (Shanghai Changzheng Hospital)",
+      "source": "百科明确英文名",
+      "verified": true
+    },
+    "上海长海医院": {
+      "en": "Shanghai Changhai Hospital",
+      "full_name": "The First Affiliated Hospital of Naval Medical University (Shanghai Changhai Hospital)",
+      "source": "ChiCTR + 百科",
+      "verified": true
+    },
+    "中国福利会国际和平妇幼保健院": {
+      "en": "International Peace Maternity and Child Health Hospital",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "复旦大学附属中山医院": {
+      "en": "Zhongshan Hospital, Fudan University",
+      "source": "ChiCTR + 复旦官网",
+      "verified": true
+    },
+    "复旦大学附属儿科医院": {
+      "en": "Children's Hospital of Fudan University",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "复旦大学附属华东医院": {
+      "en": "Huadong Hospital, Fudan University",
+      "source": "hospital-international-contacts.md (2026-11-07)",
+      "verified": true
+    },
+    "复旦大学附属华山医院": {
+      "en": "Huashan Hospital, Fudan University",
+      "source": "复旦官网光华论坛",
+      "verified": true
+    },
+    "复旦大学附属妇产科医院": {
+      "en": "Obstetrics and Gynecology Hospital of Fudan University",
+      "source": "复旦官网光华论坛",
+      "verified": true
+    },
+    "复旦大学附属眼耳鼻喉科医院": {
+      "en": "Eye and ENT Hospital of Fudan University",
+      "source": "官网 fdeent.org + ChiCTR",
+      "verified": true
+    },
+    "复旦大学附属肿瘤医院": {
+      "en": "Fudan University Shanghai Cancer Center",
+      "source": "官网英文站 shca.org.cn/english + PCM 期刊",
+      "verified": true
+    },
+    "海军军医大学第一附属医院": {
+      "en": "First Affiliated Hospital of Naval Medical University",
+      "common_name": "Shanghai Changhai Hospital",
+      "source": "ChiCTR",
+      "verified": true
+    },
+    "海军军医大学第二附属医院": {
+      "en": "Second Affiliated Hospital of Naval Medical University",
+      "common_name": "Shanghai Changzheng Hospital",
+      "source": "ChiCTR",
+      "verified": true
+    },
+    "苏州市广济医院": {
+      "en": "Suzhou Guangji Hospital",
+      "source": "标准译法",
+      "verified": false
+    },
+    "铜陵市中医医院": {
+      "en": "Tongling Hospital of Traditional Chinese Medicine",
+      "source": "标准译法",
+      "verified": false
+    }
+  },
+  "summary": {
+    "total": 46,
+    "verified": 23,
+    "standard_translation": 23,
+    "note": "verified=官网/权威源已核验；standard_translation=标准译法待终审"
+  }
+}

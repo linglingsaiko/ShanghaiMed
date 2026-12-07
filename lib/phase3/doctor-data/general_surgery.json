@@ -1,0 +1,341 @@
+{
+  "metadata": {
+    "category": "general_surgery",
+    "category_label": "general_surgery",
+    "generated_at": "2026-11-13T10:59:18+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 17,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "31848",
+      "name": "赵中辛",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海市东方医院",
+      "hospital_website": "https://www.easthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": null,
+      "specialties": "腹痛、胃癌、肝炎、十二指肠溃疡、甲状腺瘤、淋巴结肿大、阑尾炎、肠梗阻等普外科疾病的诊断与治疗，特别是肝胆胰、甲状腺、胃肠外科手术。",
+      "consult_fee_text": 40,
+      "consult_fee_phone": 109,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31848/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "33419",
+      "name": "陈风",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "从事胃、肠，甲状腺、乳腺的基础与临床研究。擅长开腹及腔镜下的胃癌、结直肠癌、甲状腺癌、乳腺癌等肿瘤手术，如胃癌D2根治术、结肠癌根治术、直肠癌根治术、甲状腺叶切除术及颈部淋巴结清扫术、乳腺癌改良根治术等。",
+      "consult_fee_text": 30,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33419/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "33938",
+      "name": "吴海福",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "普外科各种疾病的诊断及治疗，如胃癌、胃间质瘤、结肠癌、直肠癌、胆囊结石、胆囊息肉、门脉高压症、脾肿瘤、脾肿大、血小板减少性紫癜等，尤其擅长肥胖和2型糖尿病的腹腔镜手术治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33938/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "34683",
+      "name": "伍波",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "甲状腺疾病、疝气的微创美容手术治疗；巨大切口疝、造口旁疝和食道裂孔疝，以及腹壁肿瘤切除与重建；严重复杂的甲状腺癌、巨大甲状腺肿、甲状腺瘤、原发性甲旁亢和肾性甲旁亢的诊治；肝胆胰脾和胃肠乳腺疾病的诊治。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34683/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "37019",
+      "name": "陈曦",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海交通\u0000\u0000大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "诊治内分泌外科疾病，甲状腺囊肿、甲状腺癌、甲状旁腺癌、胰腺癌、胰腺内分泌肿瘤。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37019/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "37065",
+      "name": "孙晶",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "胃癌、胃肿瘤、胃肠道间质瘤、肠癌、切口疝、胆囊结石、腹股沟\u0000\u0000疝、腹股沟斜疝、直肠恶性肿瘤等疾病的诊治。",
+      "consult_fee_text": 110,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37065/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "37755",
+      "name": "顾岩",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "复旦大学附属华东医院",
+      "hospital_website": "https://www.huadonghospital.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "糖尿病与肥胖减重外科、疝与腹壁外科的临床及基础研究、复杂疝的外科手术治疗、巨大腹壁缺损修复、肥胖与糖尿病的外科治疗、胃肠道肿瘤外科治疗。",
+      "consult_fee_text": 30,
+      "consult_fee_phone": 110,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37755/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "40749",
+      "name": "王健东",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "胰腺癌、肝肿瘤、胆道肿瘤、胰腺囊肿、腹膜间皮瘤、门静脉高压、肠肿瘤等疾病的诊治。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40749/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "40871",
+      "name": "陈立天",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "肝硬化、胃癌、肝癌、肝肿瘤、肝移植、腹膜后肿瘤、腹膜肿瘤、低位直肠癌等各种腹部外科疾病的手术治疗，以及人工血管移植术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40871/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "42717",
+      "name": "施宝民",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "肝胆胰脾外科及其微创外科的基础和临床研究，对肝胆胰肿瘤的根治性切除术、肿瘤的转移和侵袭性机制、复杂的肝内外胆管结石、门静脉高压症的外科治疗和微创外科技术有较深入研究。腹腔镜微创外科技术可熟练应用于各类肝胆胰脾及胃肠外科手术，包括腹腔镜下肝叶切除、胰腺肿瘤切除，腹腔镜下胆总管切开取石、腹腔镜下脾脏切除及脾段切除术等。",
+      "consult_fee_text": 70,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/42717/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "43612",
+      "name": "黄陈",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "胃癌、大肠癌等消化道肿瘤的微创外科治疗及综合治疗。国内率先开展AI追踪-4K高清-裸眼3D腹腔镜胃肠肿瘤手术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43612/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "46679",
+      "name": "贾户亮",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝胆系统良、恶性肿瘤诊治及其他常见疾病的综合治疗，如肝癌、转移性肝癌、胆管癌、肝血管瘤、胆囊结石，胆囊息肉，胆囊肿瘤等手术治疗，擅长肝肿瘤及胆囊腹腔镜微创手术治疗，肝肿瘤射频消融局部治疗等综合治疗。",
+      "consult_fee_text": 190,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46679/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "358774",
+      "name": "李幼生",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海交通大学医学院附属第九人民医院",
+      "hospital_website": "https://www.9hospital.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "短肠综合征、肠系膜血管缺血、放射性肠损伤（放射性肠炎）、炎性肠病、肠梗阻、严重及复杂的腹部创伤及复杂、疑难的胃肠道疾病同去手术治疗及术后并发症的外科治疗。",
+      "consult_fee_text": 310,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/358774/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "359272",
+      "name": "费健",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "普外科甲状腺疾病，以及胆道、胰腺、胃肠道肿瘤及体表肿瘤的临床诊治，特别在甲状腺肿瘤的手术治疗、重症急性胰腺炎的综合治疗、胆囊结石的微创治疗，以及胃肠道恶性肿瘤的根治性手术方面积累了丰富的临床经验。",
+      "consult_fee_text": 309,
+      "consult_fee_phone": 709,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/359272/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "377992",
+      "name": "李涛",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "微创或开放手术治疗各种肝脏疾病和胆道疾病，如各种肝脏肿瘤及胆道肿瘤、门静脉高压、脾脏疾病、胆囊疾病等；肝脏移植治疗各种终末期肝病，如各种肝硬化、肝衰竭、自身免疫性肝病、肝脏恶性肿瘤等；另外还开展甲状腺手术、疝、胃肠道良恶性肿瘤的手术治疗。",
+      "consult_fee_text": 210,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/377992/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "378057",
+      "name": "何国栋",
+      "title": "主任医师",
+      "department": "普外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "结肠癌、直肠癌的3D腹腔镜及机器人微创手术、全程康复管理，以及结直肠癌肝转移的综合治疗和多学科诊治。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/378057/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    },
+    {
+      "doctor_id": "787188",
+      "name": "唐彬",
+      "title": "主任医\u0000\u0000师",
+      "department": "普外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [],
+      "fudan_rank": null,
+      "specialties": "微创腹腔镜手术，胃肠外科、结直肠外科、肝胆脾胰外科、疝外科。",
+      "consult_fee_text": 30,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/787188/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_21_0.html"
+    }
+  ]
+}

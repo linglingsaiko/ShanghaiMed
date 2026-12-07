@@ -1,0 +1,379 @@
+{
+  "metadata": {
+    "category": "oncology_surgery",
+    "category_label": "oncology_surgery",
+    "generated_at": "2026-11-13T14:44:11+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 18,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "36130",
+      "name": "杨运海",
+      "title": "主任医师",
+      "department": "肿瘤外科",
+      "hospital": "上海市胸科医院",
+      "hospital_website": "https://www.shxkyy.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "肿瘤外科各种疾病的诊断与治疗，如皮肤肿瘤、甲状腺肿瘤、肺肿瘤、食道肿瘤、胃肿瘤、肝肿瘤、卵巢癌、子宫肿瘤等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36130/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_21.html"
+    },
+    {
+      "doctor_id": "33992",
+      "name": "樊嘉",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "院士",
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝脏肿瘤外科诊疗及肝脏移植，累计完成5000余例肝肿瘤手术，其中疑难、危重、复杂肝肿瘤手术2000余例次，对难切性肝癌包括巨大肝癌、肝门区肝癌、尾状叶肝癌、累及下腔静脉肝癌、合并门静脉主干癌栓、腔静脉癌栓肝癌及累及周围脏器肝癌的联合脏器切除等积累了丰富的经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33992/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "33993",
+      "name": "周俭",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "长江学者",
+        "博导",
+        "教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各种肝肿瘤疑难杂症的诊断与治疗、肝脏移植。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33993/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "33995",
+      "name": "叶青海",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦\u0000大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各种肝肿瘤，包括原发性肝癌、转移性肝癌、肝血管瘤、肝腺瘤、肝血管平滑肌脂肪瘤、肝脏局灶性结节性增生、肝囊肿等的诊断和外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33995/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "33996",
+      "name": "黄晓武",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "原发性肝\u0000\u0000癌、转移性肝癌、巨大肝血管瘤、肝局灶性增生、复杂肝囊肿等肝占位性病变的外科切除及肝脏移植治疗。在巨大肝癌、肝门区肝癌、肝癌合并门静脉癌栓及肝癌综合治疗后外科切除，以及肝癌肝移植术后复发预防、综合治疗方面拥有丰富的临床经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33996/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "33997",
+      "name": "邱双健",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝脏外科以及肝移植工作，胜任各类肝脏外科、肝脏移植手术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33997/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "33998",
+      "name": "史颖弘",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "高难度肝脏切除手术及微创肝脏外科，包括肝门区肝癌、肝尾叶肝癌、肝癌伴门静脉癌栓、肝门胆管癌、腹腔镜肝切除术等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33998/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "33999",
+      "name": "孙惠川",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各种高难度的肝脏外科手术与复杂的围手术期治疗，主要的临床研究方向是改进肝癌手术技术和提高手术安全性和长期疗效。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33999/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34000",
+      "name": "王征",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "原发性及继发性肝癌的外科及微创治疗，以及肝内胆管癌、肝动脉瘤、肝囊肿、肝总管囊肿、肝总管癌、肝母细胞瘤诊治，肝移植。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34000/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34001",
+      "name": "王晓颖",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝肿瘤诊断、外科治疗、肝移植。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34001/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34003",
+      "name": "马曾辰",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝脏肿瘤的诊断和外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34003/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34004",
+      "name": "杨欣荣",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各类高难度肝外科手术如难切性肝肿瘤切除、腹腔镜肝肿瘤切除、肝门部胆管癌切除、肝移植等，每年主刀肝外科手术约200余台、肝移植手术50台。专注于肝癌转移和复发的研究，特别是在循环肿瘤细胞、ctDNA及肝癌动物模型构建等领域。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34004/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34007",
+      "name": "黄成",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝癌的外科手术和综合治疗、术后转移复发的防治、肝移植外科、胆囊胆管系统肿瘤诊治等方面有丰富的临床经验，独立娴熟主刀完成肝胆外科各种疑难复杂手术及肝移植\u0000。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34007/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34008",
+      "name": "施国明",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝肿瘤外科临床及基础研究工作，每年完成300余例肝切除及30余例肝脏移植手术，包括高位肝门部胆管癌根治、巨大肝肿瘤切除、腹腔镜肝肿瘤切除等高难手术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34008/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34009",
+      "name": "任宁",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "博士",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝肿瘤外科临床工作，每年主持100余例肝切除手术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34009/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34011",
+      "name": "高强",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "长江学者",
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝癌、胆囊炎、胆管癌、胆囊癌、原发性肝癌、肝内胆管癌、肝门胆管癌、胆道肿瘤、肝恶性肿瘤、原发性硬化性胆管炎等疾病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34011/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34018",
+      "name": "汤钊猷",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝囊肿、肝肿瘤的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34018/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    },
+    {
+      "doctor_id": "34019",
+      "name": "余耀",
+      "title": "主任医师",
+      "department": "肝肿瘤外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝脏肿瘤的诊断、外科手术治疗和氩氦刀冷冻、微波等肿瘤外科局部治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34019/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_89_920.html"
+    }
+  ]
+}

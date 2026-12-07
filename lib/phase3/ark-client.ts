@@ -1,0 +1,271 @@
+// 火山方舟（Volcano Ark）OpenAI 兼容客户端 —— 从 Python AIPipeline._chat 迁移。
+// 密钥只从环境变量读取（ARK_API_KEY），禁止落盘。
+
+const ARK_BASE_URL = process.env.ARK_API_URL || "https://ark.cn-beijing.volces.com/api/v3";
+const ARK_API_KEY = process.env.ARK_API_KEY || "";
+
+export type ChatMessage = {
+  role: "system" | "user" | "assistant";
+  content: string | Array<{ type: string; text?: string; image_url?: { url: string } }>;
+};
+
+export type ThinkingLevel = "off" | "low" | "medium" | "high";
+
+export const MODELS = {
+  doubao: "doubao-seed-2-1-pro-260915",
+  glm: "glm-5-2-260617",
+  glmFlash: "glm-5-3-flash-260828",
+  deepseek: "deepseek-v4-1-flash-261017",
+  kimi: "kimi-k3-1-pro-261024",
+} as const;
+
+// 模型链（主力 + 备选），对齐 config.py MODEL_CHAINS
+const MODEL_CHAINS: Record<string, string[]> = {
+  ocr_kimi: [MODELS.doubao, MODELS.glmFlash],
+  ocr_doubao: [MODELS.doubao, MODELS.glmFlash],
+  ocr_integrate: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+  timeline_kimi: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+  timeline_doubao: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+  timeline_integrate: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+  report_generate: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+  report_v3_generate: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+  report_review: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+  doctor_search_extract: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+  doctor_precise_match: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+};
+
+// 深度思考档位，对齐 STAGE_THINKING
+const STAGE_THINKING: Record<string, ThinkingLevel> = {
+  ocr_kimi: "off",
+  ocr_doubao: "off",
+  ocr_integrate: "low",
+  timeline_integrate: "medium",
+  report_generate: "low",
+  report_v3_generate: "off",
+  report_review: "medium",
+  doctor_search_extract: "off",
+  doctor_precise_match: "medium",
+};
+
+// 确认支持 thinking 参数的模型白名单（对齐 THINKING_SUPPORTED_MODELS）
+const THINKING_SUPPORTED = new Set([MODELS.doubao, "doubao-seed-2-1-pro-260628", MODELS.glm]);
+
+const TEMPERATURE = 0.1;
+const MAX_TOKENS = 8192;
+const MAX_RETRIES = 2;
+const RETRY_BACKOFF_MS = 1000;
+const REQUEST_TIMEOUT_MS = 600_000;
+
+export class ArkError extends Error {
+  constructor(public stage: string, message: string) {
+    super(message);
+    this.name = "ArkError";
+  }
+}
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+// 按 stage 思考档位生成 thinking 参数；不支持的模型返回空（不加参数）。
+// 关思考用 thinking.type=disabled；浅/中/高用 enabled + reasoning_effort。
+function thinkingParam(model: string, stage: string): Record<string, unknown> {
+  if (!THINKING_SUPPORTED.has(model)) return {};
+  const level = STAGE_THINKING[stage] ?? "off";
+  if (level === "off") return { thinking: { type: "disabled" } };
+  return { thinking: { type: "enabled" }, reasoning_effort: level };
+}
+
+function extractDeltaText(value: unknown): string {
+  if (typeof value === "string") return value;
+  if (Array.isArray(value)) {
+    return value
+      .map((part) =>
+        part && typeof part === "object" && "text" in part ? String((part as { text?: unknown }).text ?? "") : ""
+      )
+      .join("");
+  }
+  return "";
+}
+
+// JSON 容错解析（含 markdown/前后杂文本），对齐 _parse_json_content
+export function parseJSONContent(content: string, stage: string): Record<string, unknown> {
+  let text = content.trim();
+  if (text.startsWith("```")) {
+    text = text.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, "").trim();
+  }
+  const tryParse = (s: string): Record<string, unknown> | null => {
+    try {
+      const parsed = JSON.parse(s);
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) return parsed;
+      return null;
+    } catch {
+      return null;
+    }
+  };
+  const direct = tryParse(text);
+  if (direct) return direct;
+  const start = text.indexOf("{");
+  if (start < 0) throw new ArkError(stage, "模型未返回有效 JSON");
+  const lastBrace = text.lastIndexOf("}");
+  if (lastBrace > start) {
+    const sliced = tryParse(text.slice(start, lastBrace + 1));
+    if (sliced) return sliced;
+  }
+  throw new ArkError(stage, "模型未返回有效 JSON");
+}
+
+export type ChatUsage = {
+  prompt_tokens: number;
+  completion_tokens: number;
+  total_tokens: number;
+};
+
+export type ChatResult = {
+  content: string;
+  reasoning: string;
+  model: string;
+  usage: ChatUsage | null;
+};
+
+// 流式 SSE 调用（对齐 _chat），带模型链 + 重试 + 可选 JSON 校验。
+export async function chat(
+  messages: ChatMessage[],
+  stage: string,
+  opts: { requireJSON?: boolean; model?: string } = {}
+): Promise<ChatResult> {
+  if (!ARK_API_KEY) throw new ArkError(stage, "ARK_API_KEY 未配置");
+  const chain = MODEL_CHAINS[stage] ?? [opts.model ?? MODELS.glm];
+
+  let lastError = "";
+  for (const modelName of chain) {
+    const temp = modelName.toLowerCase().includes("kimi") ? 1 : TEMPERATURE;
+    let maxTokens = MAX_TOKENS;
+    if (modelName.toLowerCase().includes("glm")) maxTokens = Math.max(maxTokens, 16384);
+
+    const payload: Record<string, unknown> = {
+      model: modelName,
+      messages,
+      temperature: temp,
+      max_tokens: maxTokens,
+      stream: true,
+      stream_options: { include_usage: true },
+      ...thinkingParam(modelName, stage),
+    };
+
+    for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
+      let resp: Response;
+      try {
+        resp = await fetch(`${ARK_BASE_URL}/chat/completions`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${ARK_API_KEY}`,
+          },
+          body: JSON.stringify(payload),
+          signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+        });
+      } catch {
+        lastError = `${modelName} 网络错误`;
+        if (attempt < MAX_RETRIES) {
+          await sleep(RETRY_BACKOFF_MS * (attempt + 1));
+          continue;
+        }
+        break;
+      }
+
+      if (resp.status >= 400) {
+        lastError = `${modelName} HTTP ${resp.status}`;
+        const retryable = [408, 409, 425, 429].includes(resp.status) || resp.status >= 500;
+        if (retryable && attempt < MAX_RETRIES) {
+          await sleep(RETRY_BACKOFF_MS * (attempt + 1));
+          continue;
+        }
+        break;
+      }
+
+      if (!resp.body) {
+        lastError = `${modelName} 响应无 body`;
+        break;
+      }
+
+      const contentParts: string[] = [];
+      const reasoningParts: string[] = [];
+      let usage: ChatUsage | null = null;
+      let receivedDelta = false;
+
+      const reader = resp.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = "";
+      try {
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+          const lines = buffer.split("\n");
+          buffer = lines.pop() ?? "";
+          for (const rawLine of lines) {
+            const line = rawLine.trim();
+            if (!line || line.startsWith(":") || !line.startsWith("data:")) continue;
+            const data = line.slice(5).trim();
+            if (!data || data === "[DONE]") continue;
+            try {
+              const chunk = JSON.parse(data);
+              const choices: Array<{ delta?: unknown }> = chunk.choices ?? [];
+              if (!choices.length) {
+                if (chunk.usage) usage = chunk.usage;
+                continue;
+              }
+              const delta = choices[0].delta;
+              if (!delta || typeof delta !== "object") continue;
+              receivedDelta = true;
+              const d = delta as Record<string, unknown>;
+              if (d.content !== undefined) contentParts.push(extractDeltaText(d.content));
+              if (d.reasoning_content !== undefined) reasoningParts.push(extractDeltaText(d.reasoning_content));
+            } catch {
+              // 忽略单个坏行
+            }
+          }
+        }
+      } catch {
+        lastError = `${modelName} 流读取中断`;
+        if (attempt < MAX_RETRIES) {
+          await sleep(RETRY_BACKOFF_MS * (attempt + 1));
+          continue;
+        }
+        break;
+      }
+
+      const content = contentParts.join("") || reasoningParts.join("");
+      if (!content.trim()) {
+        lastError = receivedDelta ? `${modelName} 返回空内容` : `${modelName} 响应格式无效`;
+        break;
+      }
+
+      if (opts.requireJSON) {
+        try {
+          parseJSONContent(content, stage);
+        } catch {
+          lastError = `${modelName} 返回内容非有效 JSON`;
+          if (attempt < MAX_RETRIES) {
+            await sleep(RETRY_BACKOFF_MS * (attempt + 1));
+            continue;
+          }
+          break;
+        }
+      }
+
+      return { content, reasoning: reasoningParts.join(""), model: modelName, usage };
+    }
+  }
+  throw new ArkError(stage, `所有 AI 模型均不可用（最后错误：${lastError}）`);
+}
+
+// JSON 输出调用（对齐 _chat_json）：调 chat(requireJSON) 后解析为对象。
+export async function chatJSON(
+  messages: ChatMessage[],
+  stage: string
+): Promise<Record<string, unknown>> {
+  const result = await chat(messages, stage, { requireJSON: true });
+  return parseJSONContent(result.content, stage);
+}

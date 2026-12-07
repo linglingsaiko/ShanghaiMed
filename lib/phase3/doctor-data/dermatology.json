@@ -1,0 +1,360 @@
+{
+  "metadata": {
+    "category": "dermatology",
+    "category_label": "dermatology",
+    "generated_at": "2026-11-13T10:59:46+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 18,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "41718",
+      "name": "吴建华",
+      "title": "主任医师",
+      "department": "皮肤科",
+      "hospital": "海军军医大学第一附属医院",
+      "hospital_website": "https://www.chhospital.com.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "各种真菌病、癣相关疾病（如手癣、头癣、体癣、足癣、甲癣、股癣等）及黄褐斑等色素性皮肤病的诊断和治疗。",
+      "consult_fee_text": 139,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/41718/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "42890",
+      "name": "赵敬军",
+      "title": "主任医师",
+      "department": "皮肤科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "脱发、腋臭，面部皱纹，面部色斑，白癜风，玫瑰痤疮，痤疮、湿疹、过敏性皮炎、银屑病、手足癣、股癣、甲癣、皮肤囊肿、皮肤肿瘤等疾病的诊治。",
+      "consult_fee_text": 168,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/42890/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "46853",
+      "name": "方栩",
+      "title": "主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 22,
+      "academic_titles": [
+        "教授",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "银屑病，白癜风，荨麻疹，带状疱疹，面部皮肤病，脱发，皮炎，湿疹，痤疮，以及寄生虫、病毒等感染皮肤病的诊治。对皮肤的常见病、疑难杂症有较为丰富的实践经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46853/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "46859",
+      "name": "杜荣昌",
+      "title": "主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 50,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "白癜风、复发型白癜风、男性白癜风、复杂型白癜风、脸部白癜风、婴幼儿及青少年白癜风的中西医结合治疗，对复发性白癜风的防治有深入研究及丰富临床经验；还擅长脱发、白斑、痤疮、银屑病、牛皮癣、疤痕、疤痕疙瘩、胎记、腋臭、荨麻疹、湿疹、皮炎、皮肤过敏、带状疱疹、斑秃、毛囊炎等常见皮肤疾病的治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46859/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "46884",
+      "name": "罗燕",
+      "title": "主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 180,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "白癜风、斑秃、牛皮癣、脱发、带状疱疹、结节性痒疹、银屑病、痤疮、雀斑、黄褐斑、荨麻疹、皮炎、湿疹、扁平疣、毛周角化病、毛囊炎、酒糟鼻，过敏性皮肤病等疑难性、顽固性皮肤病的治疗有独到经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46884/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "34284",
+      "name": "胡东艳",
+      "title": "副主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "红斑狼疮、血管炎、尖锐湿疣、生殖器疱疹、银屑病、湿疹、痤疮、荨麻疹、皮炎、动物性皮肤病、大疱性皮肤病、皮肤病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34284/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "36670",
+      "name": "戴君来",
+      "title": "副主任医师",
+      "department": "皮肤科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": 22,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "白癜风、寻常型白癜风、散发型白癜风、节段型白癜风、晕痣、外阴白斑；成人白癜风、面部白癜风、眼唇周部黏膜型白癜风、头面部白癜风、外伤型白癜风、晕痣型白癜风；尤其对黏膜型白癜风、成人白癜风、大面积白癜风等其它疑难性皮肤病有独特的诊断和诊疗技术，对其白癜风全生命周期健康管理强化技术尤为擅长。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36670/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "46866",
+      "name": "陈连军",
+      "title": "副主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "白斑、男女性白癜风、复杂性白癜风、儿童白癜风、婴幼儿白癜风疾病及结缔组织病等的诊治。熟悉病理并鉴别各类白癜风、白斑类型，精准找到病因！",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46866/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "46867",
+      "name": "黄桂琴",
+      "title": "副主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 22,
+      "academic_titles": [
+        "副教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "脱发、皮炎、湿疹、过敏性皮肤病、瘙痒性皮肤病、红斑丘疹鳞屑性疾病、痤疮、生理性脱发、斑秃、雄激素性\u0000脱发、荨麻疹、过敏性湿疹、银屑病、寻常痤疮、溢脂性皮炎、鱼鳞病、皮肤囊肿、疣、真菌性皮肤病、物理性皮肤病等疾病的治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46867/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "46868",
+      "name": "李锋",
+      "title": "副主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 150,
+      "academic_titles": [
+        "博士",
+        "副教授",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各种皮肤常见病的诊断治疗，如银屑病(牛皮癣)、白癜风(白斑)、胎记(血管瘤)、疤痕疙瘩增生（修复）、痤疮(青春痘)、脱发(斑秃)、痘印痘坑、腋臭(狐臭)、尖锐湿疣、HPV感染、\u0000\u0000皮炎、湿疹、荨麻疹、灰指甲、甲沟炎、痣、鲜红斑痣、太田痣、脱发、性病、手足癣，各类皮肤疾病、带状疱疹、过敏性皮肤病、疙瘩、瘙痒症、疣、疱疹、细菌真菌性皮肤病、鳞屑性色素障碍性疾病、脚气、脱毛、异味、汗疱疹、唇炎、紫癜、祛斑、雀斑、黄褐斑、疥疮、起皮脱皮、红点、水泡、过敏、毛囊炎、前胸后背长痘、鸡皮肤、毛周角化、红疹、睑黄疣、鸡眼、脂肪瘤、痒等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46868/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "46937",
+      "name": "李晓明",
+      "title": "副主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 22,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "白癜风、牛皮癣、带状疱疹、结节性痒疹、银屑病、痤疮、雀斑、黄褐斑、脱发、斑秃、荨麻疹、皮炎、湿疹、扁平疣、毛周角化病、毛囊炎、酒糟鼻，过敏性皮肤病等疑难性、顽固性皮肤病的治疗有独到经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46937/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "47373",
+      "name": "李惠亮",
+      "title": "副主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属华东医院",
+      "hospital_website": "https://www.huadonghospital.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": 22,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": null,
+      "specialties": "白癜风、寻常型白癜风、节段型白癜风、散发型白癜风、晕痣、老年性白斑、青少年白癜风、儿童白癜风、青少年白癜风、头面部白癜风、外伤型白癜风。寻常型白癜风、散发型白癜风、晕痣型白癜风；尤其擅长黏膜型、肢端型白癜风、儿童青少年大面积白癜风等其它疑难性皮肤病的全生命健康管理强化诊疗技术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/47373/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "373738",
+      "name": "吴杰",
+      "title": "副主任医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "诊治银屑病等免疫性皮肤病，以及过敏性（皮炎、湿疹、荨麻疹、药疹），感染性（带状疱疹、甲癣、手足癣、寻常疣），性病（淋病、梅毒、尖锐湿疣、生殖器疱疹、泌尿道感染），痤疮、脱发、良恶性皮肤肿瘤的手术治疗。",
+      "consult_fee_text": 90,
+      "consult_fee_phone": 110,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/373738/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "33154",
+      "name": "茅伟安",
+      "title": "主任医师",
+      "department": "皮肤科",
+      "hospital": "上海市第七人民医院",
+      "hospital_website": "https://www.hosno7.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "研究生导师",
+        "教授"
+      ],
+      "fudan_rank": null,
+      "specialties": "湿疹、特应性皮炎、荨麻疹、痤疮、疣、脓疱疮、银屑病等病证的诊疗和中西医调摄。",
+      "consult_fee_text": 90,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33154/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "35285",
+      "name": "李咏梅",
+      "title": "主任医师",
+      "department": "皮肤科",
+      "hospital": "上海中医药大学附属龙华医院",
+      "hospital_website": "https://www.longhua.net/",
+      "hospital_level": "三甲",
+      "registration_fee": 108,
+      "academic_titles": [
+        "研究生导师"
+      ],
+      "fudan_rank": null,
+      "specialties": "运用中西医方法系统治疗顽固难愈性皮肤病，如湿疹、异位性皮炎、银屑病、大疱性皮肤病、红斑狼疮、血管炎、脱发等疾病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35285/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "100520",
+      "name": "翟晓翔",
+      "title": "主任医师",
+      "department": "皮肤科",
+      "hospital": "上海市第七人民医院",
+      "hospital_website": "https://www.hosno7.com/",
+      "hospital_level": "三甲",
+      "registration_fee": 43,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "中西医结合治疗各种常见、多发性皮肤病，结合皮肤病理能对一些少见疑难皮肤病作出较正确的诊断。在辩证治疗各种面部皮炎、痤疮、慢性荨麻疹、慢性湿疹、白癜风、黄褐斑、银屑病、脱发及各种性传播疾病方面经验颇丰。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/100520/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "46891",
+      "name": "刘孟国",
+      "title": "主治医师",
+      "department": "皮肤科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "白癜风等色素性皮肤病；手术治疗常见皮肤肿瘤（色素痣、囊肿、纤维瘤等）；皮肤影像学技术诊治皮肤病；以及湿疹、荨麻疹、过敏性皮炎、痤疮、毛囊炎、带状疱疹、单纯疱疹、寻常疣、扁平疣、跖疣、传染性软疣、手癣、足癣、股癣、体癣等各种常见皮肤病的诊治。",
+      "consult_fee_text": 89,
+      "consult_fee_phone": 129,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46891/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    },
+    {
+      "doctor_id": "380494",
+      "name": "倪成",
+      "title": "主治医师",
+      "department": "皮肤科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "儿童湿疹、荨麻疹等过敏性疾病的诊治，还有痤疮、脂溢性皮炎、脂溢性脱发等毛囊性疾病诊治，以及遗传性皮肤病的基因诊断与咨询。",
+      "consult_fee_text": 128,
+      "consult_fee_phone": 240,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/380494/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_43_0.html"
+    }
+  ]
+}

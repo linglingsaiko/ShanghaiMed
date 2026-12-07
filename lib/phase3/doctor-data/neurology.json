@@ -1,0 +1,354 @@
+{
+  "metadata": {
+    "category": "neurology",
+    "category_label": "neurology",
+    "generated_at": "2026-11-13T10:59:15+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 18,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "30884",
+      "name": "郝勇",
+      "title": "主任医师",
+      "department": "神经内科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "神经免疫病、脑卒中即脑血管病、癫痫及脑炎（尤其自身免疫性脑炎）和神经系统疑难疾病的诊治与转化研究。",
+      "consult_fee_text": 310,
+      "consult_fee_phone": 410,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30884/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "38233",
+      "name": "彭华",
+      "title": "主任医师",
+      "department": "神经内科",
+      "hospital": "海军军医大学第二附属医院",
+      "hospital_website": "https://www.shcz.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "睡眠障碍、头痛、神经痛、多发性硬化、脱髓鞘疾病的诊断和治疗，尤其擅长头痛，如偏头痛、紧张性头痛、神经性头痛；睡眠障碍，如发作性睡病、失眠、睡眠期发作性运动障碍、睡瘫症等方面的疑难疾病、少见病的诊断和治疗。",
+      "consult_fee_text": 298,
+      "consult_fee_phone": 298,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38233/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "40660",
+      "name": "王根发",
+      "title": "主任医师",
+      "department": "神经内科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": 12,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "各年龄阶段癫痫及癫痫综合征的诊断及治疗研究，对儿童癫痫及儿童期各种癫痫及癫痫综合征、青少年癫痫、癫痫大发作、癫痫小发作、难治性癫痫、反复性癫痫、成人癫痫、老年癫痫、女性癫痫、原发性癫痫、继发性癫病、各种发作期间癫痫等各种类型癫痫的诊治等有较深的临床造诣。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40660/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "46342",
+      "name": "朱国行",
+      "title": "主任医师",
+      "department": "神经内科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 398,
+      "academic_titles": [
+        "教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "癫痫、头痛、睡眠障碍、脑炎（自免脑）、神经痛及脑血管病等神经系统常见病和疑难杂症的诊治，以及脑电图的判读与分析。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46342/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "46388",
+      "name": "唐宇平",
+      "title": "主任医师",
+      "department": "神经内科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "博士",
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "脑血管病和脊髓疾病诊治，如脑梗死、脑出血、静脉窦血栓形成、单基因脑血管病、脊髓炎、脊髓脱髓鞘病等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46388/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "381958",
+      "name": "桂雅星",
+      "title": "主任医师",
+      "department": "神经内科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "帕金森病、痴呆、记忆障碍、脑血管病、睡眠障碍、神经免疫病的诊治。",
+      "consult_fee_text": 310,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/381958/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "33849",
+      "name": "杜鹏",
+      "title": "副主任医师",
+      "department": "神经内科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "头（眩）晕头痛、癫痫、脑血管病评估和管理睡眠障碍、脱髓鞘疾病、神经内科危重症等诊治。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33849/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "44847",
+      "name": "陈文珍",
+      "title": "副主任医师",
+      "department": "神经内科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 12,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各种病因引起的神经系统疾病的临床诊断及治疗，尤其\u0000\u0000对于疑难型的三叉神经痛、面肌痉挛、面瘫、面瘫后遗症、眼睑痉挛、口眼联动、面部抽搐、带状疱疹后遗神经痛、梅杰综合征、儿童癫痫、难治性癫痫、癫痫大发作、癫痫小法做、面神经麻痹等神经系统常见病、多发病、疑难病的临床康复诊治都有着较深的医学造诣和独到见解。",
+      "consult_fee_text": 110,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/44847/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "46344",
+      "name": "赵桂宪",
+      "title": "副主任医师",
+      "department": "神经内科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "颅内单发/多发病变的诊断和鉴别诊断，专长中枢神经系统脱髓鞘疾病，如多发性硬化、视神经脊髓炎、中枢神经系统血管炎、自身免疫性脑炎等疾病，对周围神经病和神经系统遗传、变性病有丰富的经验。",
+      "consult_fee_text": 370,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46344/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "46350",
+      "name": "王玉霞",
+      "title": "副主任医师",
+      "department": "神经内科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 60,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "脑血管病、头痛、眩晕、脑梗塞、脑中风、癫痫、帕金森、脑血栓、震颤、麻痹、脑中风后遗症、老年病等神经内科疾病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46350/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "380387",
+      "name": "楼之茵",
+      "title": "副主任医师",
+      "department": "神经内科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "脑血栓、脑梗塞、脑血管畸形、脑梗塞后遗症、脑血管痉挛、腔隙性脑梗死、认知障碍、脑血管瘤等\u0000\u0000脑血管病的诊治。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/380387/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "382899",
+      "name": "褚鹤龄",
+      "title": "副主任医师",
+      "department": "神经内科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "各种不明原因的头晕、眩晕、各种类型头痛、脑梗死、脑出血、静脉窦血栓形成、各种少见脑血管病、肢体麻木、神经痛、面肌痉挛、眼睑痉挛、记忆障碍、神经官能症、面瘫等。",
+      "consult_fee_text": 119,
+      "consult_fee_phone": 159,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/382899/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "413835",
+      "name": "王子高",
+      "title": "副主任医师",
+      "department": "神经内科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "脑梗死、脑出血、记忆障碍、癫痫、脊髓病变、脱髓鞘疾病、周围神经病变、头晕、头痛、睡眠障碍等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/413835/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "421720",
+      "name": "丁一峰",
+      "title": "副主任医师",
+      "department": "神经内科",
+      "hospital": "复旦大学附属儿科医院",
+      "hospital_website": "https://ch.shmu.edu.cn/index",
+      "hospital_level": "三甲",
+      "registration_fee": 600,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "儿童神经系统感染性、遗传性、炎症性疾病的诊治，尤其是癫痫、病毒性脑（膜）炎、化脓性脑膜炎、结节性硬化症、抽动症、多动症等感染性及神经遗传性疾病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/421720/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "38235",
+      "name": "李澎",
+      "title": "主治医师",
+      "department": "神经内科",
+      "hospital": "海军军医大学第二附属医院",
+      "hospital_website": "https://www.shcz.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "老年痴呆，睡眠障碍，头晕头痛，焦虑抑郁障碍，帕金森，脑血管病。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38235/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "367115",
+      "name": "周勤明",
+      "title": "主治医师",
+      "department": "神经内科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "神经免疫相关性疾病的诊治，如癫痫、脑血管病、脑梗死等。",
+      "consult_fee_text": 40,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/367115/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "374717",
+      "name": "张力",
+      "title": "主治医师",
+      "department": "神经内科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": null,
+      "specialties": "肌张力障碍（面肌痉挛、眼睑痉挛、斜颈、肢体痉挛等的肉毒素注射治疗）、眩晕、头痛、脑梗死、脑出血、脑动脉硬化、脑供血不足、面瘫、周围神经病、震颤、脑炎、格林巴利综合征、帕金森病、肝豆状核变性、视神经脊髓炎、共济失调。",
+      "consult_fee_text": 59,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/374717/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    },
+    {
+      "doctor_id": "528234",
+      "name": "谢冲",
+      "title": "主治医师",
+      "department": "神经内科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "脑血管病、头痛、头晕以及睡眠障碍等疾病的诊疗。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/528234/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_14_0.html"
+    }
+  ]
+}

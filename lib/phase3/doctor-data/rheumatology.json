@@ -1,0 +1,339 @@
+{
+  "metadata": {
+    "category": "rheumatology",
+    "category_label": "rheumatology",
+    "generated_at": "2026-11-13T11:00:00+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 17,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "89754",
+      "name": "陈智勇",
+      "title": "主任医师",
+      "department": "风湿免疫科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "类风湿关节炎、直性脊柱炎、系统性红斑狼疮、干燥综合征、皮肌炎、多发性肌炎、系统性血管炎、结缔组织病相关性间质性肺炎等疾病的治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/89754/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "35220",
+      "name": "苏励",
+      "title": "主任医师",
+      "department": "风湿科",
+      "hospital": "上海中医药大学附属龙华医院",
+      "hospital_website": "https://www.longhua.net/",
+      "hospital_level": "三甲",
+      "registration_fee": 316,
+      "academic_titles": [
+        "博导"
+      ],
+      "fudan_rank": null,
+      "specialties": "以中医为主，中西结合治疗统性红斑狼疮、类风湿关节炎、强直性脊柱炎、皮肌炎、多肌炎、硬皮病、干燥综合征、白塞氏病、痛风、骨关节炎、血管炎等疾病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35220/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "35222",
+      "name": "茅建春",
+      "title": "主任医师",
+      "department": "风湿科",
+      "hospital": "上海中医药大学附属龙华医院",
+      "hospital_website": "https://www.longhua.net/",
+      "hospital_level": "三甲",
+      "registration_fee": 102,
+      "academic_titles": [
+        "教授",
+        "研究生导师"
+      ],
+      "fudan_rank": null,
+      "specialties": "痛风、骨关节病、骨质疏松、系统性红斑狼疮、干燥综合征、类风湿关节炎、强直性脊柱炎等疑难杂症以及体质虚弱等免疫失调性疾病的辨证调理。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35222/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "44290",
+      "name": "胡建东",
+      "title": "主任医师",
+      "department": "风湿免疫科",
+      "hospital": "上海中医药大学附属岳阳中西医结合医院",
+      "hospital_website": "https://www.shyueyanghospital.com/",
+      "hospital_level": "三甲",
+      "registration_fee": 12,
+      "academic_titles": [],
+      "fudan_rank": null,
+      "specialties": "中药调节免疫，中西医结合治疗免疫力低下及各种自身免疫病(包括干燥综合症、系统性红斑狼疮、皮肌炎、硬皮病、白塞病)，以及类风湿关节炎、退行性关节炎(骨关节炎)、强直性脊柱炎、痛风性关节炎等各种关节炎及复发性口腔溃疡、疲劳综合征等多种疑难杂病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/44290/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "45419",
+      "name": "苏晓",
+      "title": "主任医师",
+      "department": "风湿科",
+      "hospital": "上海市中医医院",
+      "hospital_website": "https://www.szy.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 190,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": null,
+      "specialties": "以中医或中西医结合方法治疗各种风湿、免疫性疾病、原因不明的关节疼痛、口腔溃疡、蛋白尿、类风湿关节炎、红斑狼疮、硬皮病、甲状腺疾病、糖尿病、原发性血小板紫癜、自身免疫性溶血性贫血、胃病、溃疡性结肠炎以及许多种皮肤病、消化道疾病、慢性病等疑难杂症。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/45419/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "44592",
+      "name": "蒋方建",
+      "title": "副主任医师",
+      "department": "风湿病科",
+      "hospital": "上海市中西医结合医院",
+      "hospital_website": "https://www.stcmih.com/",
+      "hospital_level": "三甲",
+      "registration_fee": 150,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": null,
+      "specialties": "重症肌无力的中医、中西医结合的系统治疗；重症肌无力危象的抢救；胸腺瘤的中西医结合治疗；风湿性疾病尤其是多发性肌炎、皮肌炎的中西医结合治疗；其他外周肌病和神经肌病如进行性肌营养不良、系统性血管炎等的治疗及内科杂病的治疗与调理。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/44592/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "509711",
+      "name": "林涛",
+      "title": "副主任医师",
+      "department": "风湿免疫科",
+      "hospital": "上海市第五人民医院",
+      "hospital_website": "https://5thhospital.com/",
+      "hospital_level": "",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": null,
+      "specialties": "各种类型关节炎、痛风，高尿酸血症，骨质疏松，红斑狼疮等风湿免疫病",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 60,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/509711/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "30821",
+      "name": "鲍春德",
+      "title": "主任医师",
+      "department": "风湿病科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "系统性红斑狼疮、类风湿关节炎、强直性脊柱炎、干燥综合征、血管炎、痛风、白塞病、硬皮病等疾病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30821/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "30822",
+      "name": "王元",
+      "title": "主任医师",
+      "department": "风湿病科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "强直性脊柱关节病、类风湿关节炎、系统性红斑狼疮、系统性硬化症、混合性结缔组织疾病、多肌炎、皮肌炎、多种系统性血管炎以及痛风性关节炎等多种风湿性疾病的诊断和治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30822/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "30823",
+      "name": "吕良敬",
+      "title": "主任医师",
+      "department": "风湿病科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "治疗系统性红斑狼疮、各类关节炎、强直性脊柱炎、干燥综合征、硬皮病、皮肌炎、白塞氏病、血管炎、痛风等疾病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30823/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "30824",
+      "name": "胡大伟",
+      "title": "主任医师",
+      "department": "风湿\u0000病科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "系统性红斑狼疮、类风湿关节炎、干燥综合征、强直性脊柱炎、血管炎、多肌炎、痛风、骨关节炎、骨质疏松及疑难风湿免疫性疾病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30824/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "30825",
+      "name": "叶霜",
+      "title": "主任医师",
+      "department": "风湿病科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "系统性红斑狼疮（各种靶器官损伤和复发防治），皮肌炎（如MDA5相关间质性肺炎）等疑难复杂风湿病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30825/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "30826",
+      "name": "郭强",
+      "title": "主任医师",
+      "department": "风湿病科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "治疗类风湿关节炎、强直性脊柱炎、银屑病性关节炎、红斑狼疮、干燥综合征、皮肌炎、痛风免疫相关肺病、肾病的综合诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30826/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "30827",
+      "name": "顾越英",
+      "title": "主任医师",
+      "department": "风湿病科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "对风湿病临床诊治，特别是红班狼疮、干燥综合征，硬皮病，强直性脊柱炎，类风关以及累及到肺、肾、脑等疑难重症病人的诊治有很深的造诣。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30827/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "30828",
+      "name": "陈顺乐",
+      "title": "主任医师",
+      "department": "风湿病科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "享受国务院特殊津贴专家",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "系统性红斑狼疮、骨关节炎、痛风的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30828/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "30833",
+      "name": "陈盛",
+      "title": "主任医师",
+      "department": "风湿病科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "系统性红斑狼疮、类风湿关节炎、强直性脊柱炎、干燥综合征、皮肌炎、硬皮病、反应性关节炎等疾病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/30833/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    },
+    {
+      "doctor_id": "735175",
+      "name": "林文军",
+      "title": "主治医师",
+      "department": "肾脏风湿科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "肾小球肾炎、糖尿病肾病、高血压肾病、痛风性肾病与常见风湿病诊治。",
+      "consult_fee_text": 40,
+      "consult_fee_phone": 50,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/735175/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_19_0.html"
+    }
+  ]
+}

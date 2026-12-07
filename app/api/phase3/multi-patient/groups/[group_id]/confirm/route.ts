@@ -1,17 +1,45 @@
-import { NextRequest } from 'next/server';
-import { proxyPhase3 } from '@/lib/phase3-proxy';
+import { NextRequest, NextResponse } from "next/server";
+import { confirmMultiPatientGroup } from "@/lib/phase3/multi-patient";
+import { SESSION_COOKIE_NAME } from "@/lib/phase3/orchestrator";
 
-export const dynamic = 'force-dynamic';
+// 多患者分组：本地 TS 逻辑（不再转发 Railway）。
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 export async function POST(
   request: NextRequest,
-  { params }: { params: Promise<{ group_id: string }> }
-) {
-  const { group_id } = await params
-  return proxyPhase3(
-    request,
-    `/api/multi-patient/groups/${encodeURIComponent(group_id)}/confirm`,
-    { method: 'POST' }
+  context: { params: { group_id: string } },
+): Promise<NextResponse> {
+  let body: Record<string, unknown>;
+  try {
+    body = await request.json();
+  } catch {
+    return NextResponse.json({ detail: "Invalid JSON body." }, { status: 400 });
+  }
+
+  const groupId = context.params.group_id;
+  const wait = request.nextUrl.searchParams.get("wait") !== "false";
+  const cookieToken = request.cookies.get(SESSION_COOKIE_NAME)?.value ?? null;
+
+  const outcome = await confirmMultiPatientGroup(
+    groupId,
+    {
+      patients: Array.isArray(body.patients)
+        ? (body.patients as {
+            patient_id: string;
+            patient_name?: string | null;
+            patient_mrn?: string | null;
+            page_numbers: number[];
+          }[])
+        : [],
+      excluded_pages: Array.isArray(body.excluded_pages)
+        ? (body.excluded_pages as number[])
+        : [],
+    },
+    cookieToken,
+    wait,
   );
+
+  return NextResponse.json(outcome.body, { status: outcome.status });
 }

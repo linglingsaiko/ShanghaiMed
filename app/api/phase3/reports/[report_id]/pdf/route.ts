@@ -1,17 +1,29 @@
-import { NextRequest } from 'next/server';
-import { proxyPhase3 } from '@/lib/phase3-proxy';
+import { NextRequest, NextResponse } from "next/server";
+import { SESSION_COOKIE_NAME, renderReportPdf } from "@/lib/phase3/orchestrator";
 
-export const dynamic = 'force-dynamic';
+// 核心报告链路：本地 TS 逻辑（不再转发 Railway）。
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
 export async function GET(
   request: NextRequest,
-  { params }: { params: Promise<{ report_id: string }> }
-) {
-  const { report_id } = await params;
-  return proxyPhase3(
-    request,
-    `/api/reports/${encodeURIComponent(report_id)}/pdf`,
-    { method: 'GET' }
-  );
+  context: { params: { report_id: string } },
+): Promise<NextResponse> {
+  const reportId = context.params.report_id;
+  const cookieToken = request.cookies.get(SESSION_COOKIE_NAME)?.value ?? null;
+  const outcome = renderReportPdf(reportId, cookieToken);
+
+  if (outcome.status === 200) {
+    return new NextResponse(outcome.body as string, {
+      status: 200,
+      headers: {
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "private, no-store",
+        "X-Content-Type-Options": "nosniff",
+      },
+    });
+  }
+
+  return NextResponse.json(outcome.body, { status: outcome.status });
 }

@@ -1,0 +1,371 @@
+{
+  "schema_version": "medimatch-evidence-v1",
+  "domain": "dental",
+  "entries": [
+    {
+      "source_id": "PMID_32383274",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "periodontitis_stage_i_iii"
+      ],
+      "diagnosis_keywords": [
+        "stage i periodontitis",
+        "stage ii periodontitis",
+        "stage iii periodontitis",
+        "I期牙周炎",
+        "II期牙周炎",
+        "III期牙周炎",
+        "牙周炎I-III期"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Treatment of stage I-III periodontitis-The EFP S3 level clinical practice guideline.",
+      "citation": "Sanz M, Herrera D, Kebschull M, et al.; EFP Workshop Participants and Methodological Consultants. Treatment of stage I-III periodontitis-The EFP S3 level clinical practice guideline. J Clin Periodontol. 2020 Jul;47 Suppl 22(Suppl 22):4-60. doi: 10.1111/jcpe.13290. PMID: 32383274; PMCID: PMC7891343.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32383274/",
+      "published": "2020 Jul",
+      "pmid": "32383274",
+      "source_locator": "PubMed abstract, RESULTS; selected_abstracts_1.txt record 1.",
+      "evidence_text": "The S3 CPG approaches the treatment of periodontitis (stages I, II and III) using a pre-established stepwise approach to therapy that, depending on the disease stage, should be incremental, each including different interventions. Consensus was achieved on recommendations covering different interventions, aimed at (a) behavioural changes, supragingival biofilm, gingival inflammation and risk factor control; (b) supra- and sub-gingival instrumentation, with and without adjunctive therapies; (c) different types of periodontal surgical interventions; and (d) the necessary supportive periodontal care to extend benefits over time.",
+      "applicability_note": "仅用于I–III期牙周炎的分阶段治疗与支持治疗框架；不能代替分期、分级和个体化诊断。IV期的跨学科修复需求应另查PMID_35688447。",
+      "evidence_sha256": "cd6d60255c4fb14cb10ba3c36ddf2e0be019651052263715681260a4630da242"
+    },
+    {
+      "source_id": "PMID_37772327",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "pulpitis",
+        "apical_periodontitis"
+      ],
+      "diagnosis_keywords": [
+        "pulpal disease",
+        "牙髓疾病",
+        "牙髓炎",
+        "pulpitis",
+        "apical periodontitis",
+        "根尖周炎",
+        "deep caries",
+        "深龋"
+      ],
+      "treatment_stages": [
+        "diagnosis",
+        "conservative",
+        "postoperative"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Treatment of pulpal and apical disease: The European Society of Endodontology (ESE) S3-level clinical practice guideline.",
+      "citation": "Duncan HF, Kirkevang LL, Peters OA, et al.; ESE Workshop Participants and Methodological Consultant. Treatment of pulpal and apical disease: The European Society of Endodontology (ESE) S3-level clinical practice guideline. Int Endod J. 2023 Oct;56 Suppl 3:238-295. doi: 10.1111/iej.13974. Epub 2023 Sep 29. PMID: 37772327.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37772327/",
+      "published": "2023 Oct; Epub 2023 Sep 29",
+      "pmid": "37772327",
+      "source_locator": "PubMed abstract, RESULTS; selected_abstracts_1.txt record 2.",
+      "evidence_text": "The S3-level CPG for the treatment of pulpal and apical disease describes in a series of clinical recommendations the effectiveness of diagnosing pulpitis and AP, prior to investigating the effectiveness of endodontic treatments in managing those diseases. Therapeutic strategies include the effectiveness of deep caries management in cases with, and without, spontaneous pain and pulp exposure, vital versus nonvital teeth, the effectiveness of root canal instrumentation, irrigation, dressing, root canal filling materials and adjunct intracanal procedures in the management of AP. Prior to treatment planning, the critical importance of history and case evaluation, aseptic techniques, appropriate training and re-evaluations during and after treatment is stressed.",
+      "applicability_note": "用于牙髓炎、根尖周炎及相关深龋的诊断和牙髓治疗框架；AP在原文中指apical periodontitis。具体用药、器械和操作须结合完整指南及牙髓活力、根尖状态判断。",
+      "evidence_sha256": "f2ce8a59d614ef8446a29c710b54b4e2a6d7d2efb172be1a95b8b6aaebc02112"
+    },
+    {
+      "source_id": "PMID_35688447",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "periodontitis_stage_iv"
+      ],
+      "diagnosis_keywords": [
+        "stage iv periodontitis",
+        "IV期牙周炎",
+        "牙周炎IV期",
+        "stage four periodontitis",
+        "牙周炎伴牙齿松动移位",
+        "periodontitis with tooth loss"
+      ],
+      "treatment_stages": [
+        "diagnosis",
+        "conservative",
+        "rehabilitation",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline.",
+      "citation": "Herrera D, Sanz M, Kebschull M, et al.; EFP Workshop Participants and Methodological Consultant. Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline. J Clin Periodontol. 2022 Jun;49 Suppl 24:4-71. doi: 10.1111/jcpe.13639. PMID: 35688447.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35688447/",
+      "published": "2022 Jun",
+      "pmid": "35688447",
+      "source_locator": "PubMed abstract, RESULTS; selected_abstracts_1.txt record 3.",
+      "evidence_text": "The S3 Level CPG for the treatment of stage IV periodontitis culminated in recommendations for different interventions, including orthodontic tooth movement, tooth splinting, occlusal adjustment, tooth- or implant-supported fixed or removable dental prostheses and supportive periodontal care. Prior to treatment planning, it is critically important to undertake a definitive and comprehensive diagnosis and case evaluation, obtain relevant patient information, and engage in frequent re-evaluations during and after treatment. The periodontal component of therapy should follow the CPG for the treatment of periodontitis in stages I-III.",
+      "applicability_note": "仅用于IV期牙周炎在活动性牙周治疗后的跨学科康复、缺牙修复和长期支持；不能将正畸、夹板或种植修复理解为所有患者都必须接受。",
+      "evidence_sha256": "2271ced90a3d9dfd4e30b9f0420fa8936eda314bc2c27b159fc6c29610277e68"
+    },
+    {
+      "source_id": "PMID_31668170",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "symptomatic_irreversible_pulpitis",
+        "pulp_necrosis",
+        "acute_apical_abscess"
+      ],
+      "diagnosis_keywords": [
+        "symptomatic irreversible pulpitis",
+        "症状性不可复性牙髓炎",
+        "pulp necrosis",
+        "牙髓坏死",
+        "symptomatic apical periodontitis",
+        "症状性根尖周炎",
+        "localized acute apical abscess",
+        "局限性急性根尖脓肿",
+        "dental pain with intraoral swelling",
+        "牙痛伴口内肿胀"
+      ],
+      "treatment_stages": [
+        "urgent"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: A report from the American Dental Association.",
+      "citation": "Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: A report from the American Dental Association. J Am Dent Assoc. 2019 Nov;150(11):906-921.e12. doi: 10.1016/j.adaj.2019.08.020. PMID: 31668170; PMCID: PMC8270006.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31668170/",
+      "published": "2019 Nov",
+      "pmid": "31668170",
+      "source_locator": "PubMed abstract, RESULTS; selected_abstracts_1.txt record 4.",
+      "evidence_text": "With likely negligible benefits and potentially large harms, the panel recommended against using antibiotics in most clinical scenarios, irrespective of DCDT availability. They recommended antibiotics in patients with systemic involvement (for example, malaise or fever) due to the dental conditions or when the risk of experiencing progression to systemic involvement is high.",
+      "applicability_note": "仅针对免疫功能正常成人的特定牙髓/根尖急症抗生素决策，不等于所有牙痛都不用抗生素。DCDT指明确的保守牙科治疗；原文另强调所有病例应优先安排即时DCDT，全身受累或进展高风险属于例外情形。",
+      "evidence_sha256": "dd3d69d7356927e0a47c36bab9f8f3eeb04b64fc34e4eaf3a82f41717666d619"
+    },
+    {
+      "source_id": "PMID_24766568",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "periodontal_endodontic_lesion"
+      ],
+      "diagnosis_keywords": [
+        "periodontal-endodontic lesion",
+        "periodontal endodontic lesion",
+        "牙周牙髓联合病变",
+        "牙周-牙髓联合病变",
+        "combined periodontal endodontic lesion"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "postoperative"
+      ],
+      "source_type": "systematic_review",
+      "title": "Treatment of periodontal-endodontic lesions--a systematic review.",
+      "citation": "Schmidt JC, Walter C, Amato M, Weiger R. Treatment of periodontal-endodontic lesions--a systematic review. J Clin Periodontol. 2014 Aug;41(8):779-90. doi: 10.1111/jcpe.12265. Epub 2014 Jul 2. PMID: 24766568.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24766568/",
+      "published": "2014 Aug; Epub 2014 Jul 2",
+      "pmid": "24766568",
+      "source_locator": "PubMed abstract, CONCLUSIONS; selected_abstracts_1.txt record 5.",
+      "evidence_text": "A sequential treatment with root canal treatment as a first treatment step appears to be reasonable. An adequate time for tissue healing is suggested prior to re-evaluation.",
+      "applicability_note": "只支持牙周-牙髓联合病变的初步顺序治疗与复评时机；原文仅纳入5项研究和18份病例报告且方案异质性明显，措辞为appears/suggested，不能写成强推荐或保证疗效。",
+      "evidence_sha256": "fb480d49cb20049f10b6f65f366d2abff7ec4b128900ddaf804616c6ba53d8a8"
+    },
+    {
+      "source_id": "PMID_17180780",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "endodontic_treatment_quality"
+      ],
+      "diagnosis_keywords": [
+        "endodontic treatment",
+        "牙髓治疗",
+        "root canal treatment quality",
+        "根管治疗质量",
+        "endodontic quality standard",
+        "牙髓治疗质量标准"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "postoperative"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology.",
+      "citation": "European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. Int Endod J. 2006 Dec;39(12):921-30. doi: 10.1111/j.1365-2591.2006.01180.x. PMID: 17180780.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17180780/",
+      "published": "2006 Dec",
+      "pmid": "17180780",
+      "source_locator": "PubMed abstract, unlabelled abstract; selected_abstracts_1.txt record 6.",
+      "evidence_text": "This document addresses two essential elements: (i) appropriateness of treatment modality and (ii) quality or level of treatment rendered. In revising these guidelines the European Society of Endodontology is responding to a public and professional need. In receiving care of a specialized nature such as endodontic treatment, patients need and deserve treatment that meets the standard of care generally given by competent practitioners.",
+      "applicability_note": "仅作牙髓治疗适宜性和质量框架的历史指南证据；2006年文献不提供当前具体技术选择，具体临床决策优先核对2023年ESE S3指南（PMID_37772327）。",
+      "evidence_sha256": "e6de4778db3ea7e1731435a6f7f3311561e6f7429416d1fee9c0c60513c5c0fb"
+    },
+    {
+      "source_id": "PMID_41121563",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "deep_caries_with_vital_pulp",
+        "reversible_pulpitis",
+        "traumatic_pulp_exposure"
+      ],
+      "diagnosis_keywords": [
+        "deep caries",
+        "深龋",
+        "extremely deep caries",
+        "极深龋",
+        "reversible pulpitis",
+        "可复性牙髓炎",
+        "normal pulp",
+        "正常牙髓",
+        "traumatic pulp exposure",
+        "外伤性露髓",
+        "vital pulp therapy",
+        "活髓保存治疗"
+      ],
+      "treatment_stages": [
+        "diagnosis",
+        "conservative"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Guideline for Use of Vital Pulp Therapy in Permanent Teeth.",
+      "citation": "Coll JA, Dhar V, Guelmann M, et al. Guideline for Use of Vital Pulp Therapy in Permanent Teeth. Pediatr Dent. 2025 Sep 15;47(5):299-311. PMID: 41121563.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41121563/",
+      "published": "2025 Sep 15",
+      "pmid": "41121563",
+      "source_locator": "PubMed abstract, Conclusions; verified_sources_2.txt PMID_41121563.",
+      "evidence_text": "Selective caries removal is recommended for teeth having deep caries with NP/RP. CS utilization is recommended for DPC, PP, and FP using NaOCl for hemostasis. Complete caries removal and assessment of pulp status is recommended for teeth exhibiting spontaneous, nocturnal, or lingering pain; if pulp is diagnosed as vital and bleeding is controlled, FP is recommended.",
+      "applicability_note": "适用于恒牙活髓治疗，不可外推至已确诊不可复性牙髓炎或牙髓坏死。NP/RP为正常牙髓/可复性牙髓炎；CS为硅酸钙水门汀；DPC/PP/FP分别为直接盖髓/部分牙髓切断/全牙髓切断；NaOCl为次氯酸钠。推荐强度和证据确定性在摘要各条不同。",
+      "evidence_sha256": "0d2cd574d2af8887b07aced5e3af640c1f3f549821a57fbf2d5a0166786b2e2e"
+    },
+    {
+      "source_id": "PMID_36494241",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "composite_restoration_longevity"
+      ],
+      "diagnosis_keywords": [
+        "composite restoration",
+        "复合树脂修复",
+        "resin composite restoration",
+        "树脂充填修复",
+        "failed composite restoration",
+        "复合树脂修复失败",
+        "secondary caries after composite restoration",
+        "复合树脂修复后继发龋"
+      ],
+      "treatment_stages": [
+        "postoperative",
+        "long_term"
+      ],
+      "source_type": "systematic_review",
+      "title": "Longevity of composite restorations is definitely not only about materials.",
+      "citation": "Demarco FF, Cenci MS, Montagner AF, de Lima VP, Correa MB, Moraes RR, Opdam NJM. Longevity of composite restorations is definitely not only about materials. Dent Mater. 2023 Jan;39(1):1-12. doi: 10.1016/j.dental.2022.11.009. Epub 2022 Dec 7. PMID: 36494241.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36494241/",
+      "published": "2023 Jan; Epub 2022 Dec 7",
+      "pmid": "36494241",
+      "source_locator": "PubMed abstract, Results; verified_sources_2.txt PMID_36494241.",
+      "evidence_text": "Annual failure rates of restorations ranged from 0.08% to 6.3%. Survival rates varied between 23% and 97.7%, success rates varied between 43.4% and 98.7%. Secondary caries, fractures, and esthetic compromise were main reasons for failures. Risk factors for reduced restoration durability included patient-level factors (e.g., caries risk, parafunctional habits, number of check-ups per year, socioeconomic status), dentist factors (different operators, operator's experience), and tooth/restoration factors (endodontic treatment, type of tooth, number of restored surfaces).",
+      "applicability_note": "用于恒牙直接复合树脂修复的长期风险沟通与随访，不用于将汇总范围当作个体预后。纳入研究设计、场景和样本异质性大；材料差异较小的结论以材料和操作技术被正确应用为前提。",
+      "evidence_sha256": "aad898643516dd871faf91ea35efe872570ff3aa5ff031b4c300db26e4c6ae56"
+    },
+    {
+      "source_id": "PMID_38218598",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "tooth_wear",
+        "erosive_tooth_wear",
+        "dental_abrasion",
+        "dental_attrition"
+      ],
+      "diagnosis_keywords": [
+        "tooth wear",
+        "牙齿磨损",
+        "牙体磨损",
+        "erosive tooth wear",
+        "酸蚀性牙齿磨损",
+        "dental erosion",
+        "牙酸蚀症",
+        "dental abrasion",
+        "牙齿机械性磨损",
+        "dental attrition",
+        "牙齿磨耗"
+      ],
+      "treatment_stages": [
+        "diagnosis",
+        "conservative",
+        "rehabilitation",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Tooth Wear.",
+      "citation": "FDI World Dental Federation. Tooth Wear. Int Dent J. 2024 Feb;74(1):163-164. doi: 10.1016/j.identj.2023.10.007. PMID: 38218598; PMCID: PMC10829352.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38218598/",
+      "published": "2024 Feb; policy adopted 2023 Sep",
+      "pmid": "38218598",
+      "source_locator": "FDI Policy Statement, PRINCIPLES; official PDF in verified_sources_2.txt PMID_38218598.",
+      "evidence_text": "Progression of tooth wear can be controlled or prevented if the aetiology is recognized and relevant measures are undertaken. Such preventive measures include focusing on the local situation in the oral cavity, changing behaviours (e.g., pattern of eating, drinking and toothbrushing habits) and cooperating with other medical specialists for treatment in cases of GERD or eating disorders that include frequent vomiting (e.g., bulimia nervosa). Eventually, after the underlying aetiology has been addressed, proper restorative intervention may be critical to the long-term preservation of tooth structure.",
+      "applicability_note": "用于非龋性牙齿磨损的病因识别、行为/病因管理及修复前边界；胃酸反流或进食障碍相关病例需相应专科协作。先处理病因，再评估修复，不表示所有磨损都需修复。",
+      "evidence_sha256": "49db2ccd25a5d878e21f0c6120ec93f8c2f97f5af5c864afe3b9da6777651a10"
+    },
+    {
+      "source_id": "PMID_30290130",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "noncavitated_caries",
+        "cavitated_caries",
+        "root_caries"
+      ],
+      "diagnosis_keywords": [
+        "noncavitated carious lesion",
+        "非洞性龋损",
+        "noncavitated caries",
+        "非洞性龋",
+        "cavitated carious lesion",
+        "洞性龋损",
+        "root caries",
+        "根面龋",
+        "nonrestorative caries treatment",
+        "龋齿非修复治疗"
+      ],
+      "treatment_stages": [
+        "conservative"
+      ],
+      "source_type": "systematic_review",
+      "title": "Nonrestorative Treatments for Caries: Systematic Review and Network Meta-analysis.",
+      "citation": "Urquhart O, Tampi MP, Pilcher L, et al. Nonrestorative Treatments for Caries: Systematic Review and Network Meta-analysis. J Dent Res. 2019 Jan;98(1):14-26. doi: 10.1177/0022034518800014. Epub 2018 Oct 5. PMID: 30290130; PMCID: PMC6304695.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30290130/",
+      "published": "2019 Jan; Epub 2018 Oct 5",
+      "pmid": "30290130",
+      "source_locator": "SAGE publisher abstract, results sentences; verified_sources_2.txt PMID_30290130.",
+      "evidence_text": "Four network meta-analyses suggested that sealants + 5% sodium fluoride (NaF) varnish, resin infiltration + 5% NaF varnish, and 5,000-ppm F (1.1% NaF) toothpaste or gel were the most effective for arresting or reversing noncavitated occlusal, approximal, and noncavitated and cavitated root carious lesions on primary and/or permanent teeth, respectively (low- to moderate-certainty evidence). Study-level data indicated that 5% NaF varnish was the most effective for arresting or reversing noncavitated facial/lingual carious lesions (low certainty) and that 38% silver diamine fluoride solution applied biannually was the most effective for arresting advanced cavitated carious lesions on any coronal surface (moderate to high certainty).",
+      "applicability_note": "用于既有龋损的非修复/微创治疗证据，不是一般人群一级预防结论。不同牙面、牙列和龋损状态对应不同干预，不能互换；证据确定性从低到高不等，38%氟化二氨银结论来自研究级数据且原文限定为每半年应用。",
+      "evidence_sha256": "d48362c9f13f0ee0f0021430cb06735f46c379f8130917146d19a2d73c7a663f"
+    },
+    {
+      "source_id": "PMID_39286910",
+      "domain": "dental",
+      "diagnosis_groups": [
+        "dental_caries_direct_restoration",
+        "tooth_structure_defect"
+      ],
+      "diagnosis_keywords": [
+        "class i cavity",
+        "I类洞",
+        "class ii cavity",
+        "II类洞",
+        "class iii cavity",
+        "III类洞",
+        "class iv cavity",
+        "IV类洞",
+        "class v cavity",
+        "V类洞",
+        "cusp replacement",
+        "牙尖覆盖修复",
+        "tooth shape correction",
+        "牙体形态修复",
+        "direct composite restoration",
+        "直接复合树脂修复"
+      ],
+      "treatment_stages": [
+        "conservative"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Direct Composite Restorations on Permanent Teeth in the Anterior and Posterior Region - An Evidence-Based Clinical Practice Guideline - Part 1: Indications for Composite Restorations.",
+      "citation": "Wolff D, Frese C, Frankenberger R, et al. Direct Composite Restorations on Permanent Teeth in the Anterior and Posterior Region - An Evidence-Based Clinical Practice Guideline - Part 1: Indications for Composite Restorations. J Adhes Dent. 2024 Sep 17;26:185-200. doi: 10.3290/j.jad.b5748881. PMID: 39286910; PMCID: PMC11748041.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39286910/",
+      "published": "2024 Sep 17",
+      "pmid": "39286910",
+      "source_locator": "Quintessence official publisher abstract, Results; verified_sources_2.txt PMID_39286910.",
+      "evidence_text": "Composite materials are a viable option for the direct restoration of cavity Classes I–V and may also be used for restorations with cusp replacement, and tooth shape corrections. In the posterior region, direct composite restorations should be preferred over indirect composite inlays. For Class V restorations, composite materials can be used if adequate contamination control and adhesive technique are ensured.",
+      "applicability_note": "德国S3指南第一部分，仅覆盖恒牙直接复合树脂修复的适应证，不是完整操作技术指南。V类洞结论以保持污染控制和粘接技术为前提；原文指出仍需与（改良）玻璃离子水门汀等对照的长期临床研究。",
+      "evidence_sha256": "199d3e38d0203857172f137c780f06778342daa9a83da528ca3c709fccffa777"
+    }
+  ]
+}

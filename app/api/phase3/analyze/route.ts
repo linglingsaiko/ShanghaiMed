@@ -1,6 +1,46 @@
-import { NextRequest } from 'next/server';
-import { proxyPhase3 } from '@/lib/phase3-proxy';
+import { NextRequest, NextResponse } from "next/server";
+import {
+  SESSION_COOKIE_NAME,
+  startAnalysis,
+  sessionCookieOptions,
+} from "@/lib/phase3/orchestrator";
 
-export async function POST(request: NextRequest) {
-  return proxyPhase3(request, '/api/analyze', { method: 'POST' });
+// 核心报告链路：本地 TS 逻辑（不再转发 Railway）。
+export const runtime = "nodejs";
+
+function isSecureRequest(request: NextRequest): boolean {
+  const proto = request.headers.get("x-forwarded-proto");
+  if (proto) return proto === "https";
+  return request.nextUrl.protocol === "https:";
+}
+
+export async function POST(request: NextRequest): Promise<NextResponse> {
+  let body: Record<string, unknown>;
+  try {
+    body = await request.json();
+  } catch {
+    return NextResponse.json({ detail: "Invalid JSON body." }, { status: 400 });
+  }
+
+  const wait = request.nextUrl.searchParams.get("wait") !== "false";
+  const cookieToken = request.cookies.get(SESSION_COOKIE_NAME)?.value ?? null;
+
+  const outcome = await startAnalysis({
+    file_ids: Array.isArray(body.file_ids) ? (body.file_ids as string[]) : [],
+    chief_complaint: typeof body.chief_complaint === "string" ? body.chief_complaint : "",
+    language: typeof body.language === "string" ? body.language : undefined,
+    email: typeof body.email === "string" ? body.email : null,
+    wait,
+    cookieToken,
+  });
+
+  const response = NextResponse.json(outcome.body, { status: outcome.status });
+  if (outcome.sessionToken) {
+    response.cookies.set(
+      SESSION_COOKIE_NAME,
+      outcome.sessionToken,
+      sessionCookieOptions(isSecureRequest(request)),
+    );
+  }
+  return response;
 }

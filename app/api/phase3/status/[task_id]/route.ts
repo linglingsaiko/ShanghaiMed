@@ -1,17 +1,15 @@
-import { NextRequest } from 'next/server';
-import { proxyPhase3 } from '@/lib/phase3-proxy';
+import { NextRequest, NextResponse } from "next/server";
+import { SESSION_COOKIE_NAME, getTaskStatus } from "@/lib/phase3/orchestrator";
 
-export const dynamic = 'force-dynamic';
-export const revalidate = 0;
+// 核心报告链路：本地 TS 逻辑（不再转发 Railway）。
+export const runtime = "nodejs";
 
 export async function GET(
   request: NextRequest,
-  { params }: { params: Promise<{ task_id: string }> }
-) {
-  const { task_id } = await params
-  return proxyPhase3(
-    request,
-    `/api/status/${encodeURIComponent(task_id)}`,
-    { method: 'GET' }
-  );
+  context: { params: { task_id: string } },
+): Promise<NextResponse> {
+  const taskId = context.params.task_id;
+  const cookieToken = request.cookies.get(SESSION_COOKIE_NAME)?.value ?? null;
+  const outcome = getTaskStatus(taskId, cookieToken);
+  return NextResponse.json(outcome.body, { status: outcome.status });
 }

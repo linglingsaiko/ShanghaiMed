@@ -1,26 +1,7 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { NextResponse } from 'next/server';
 
-const RAILWAY_API_URL = process.env.PHASE3_API_URL || 'http://localhost:8000';
-
-export async function POST(request: NextRequest) {
-  try {
-    const body = await request.json();
-    
-    const response = await fetch(`${RAILWAY_API_URL}/api/report`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify(body),
-    });
-    
-    const data = await response.json();
-    return NextResponse.json(data, { status: response.status });
-  } catch (error) {
-    console.error('Report proxy error:', error);
-    return NextResponse.json(
-      { error: 'Failed to get report' },
-      { status: 500 }
-    );
-  }
+// 历史死代码：后端 main.py 无 POST /api/report（单数）路由，前端也未调用。
+// 已彻底脱离 Railway 转发，保留此 route 仅为返回明确的 404，避免误调用得到 500。
+export async function POST() {
+  return NextResponse.json({ detail: 'Not found' }, { status: 404 });
 }

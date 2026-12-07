@@ -1,0 +1,403 @@
+{
+  "metadata": {
+    "category": "infectious",
+    "category_label": "infectious",
+    "generated_at": "2026-11-13T10:59:57+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 20,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "46919",
+      "name": "蒋卫民",
+      "title": "主任医师",
+      "department": "感染病科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "水痘、脑寄生虫病、急性丙型肝炎、急性甲型肝炎、急性戊型肝炎、寄生虫病、慢性丙型肝炎、慢性病毒性肝炎、乙型肝炎等疾病的诊断和治疗。",
+      "consult_fee_text": 190,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46919/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "48331",
+      "name": "朱翠云",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海市公共卫生临床中心",
+      "hospital_website": "https://www.shaphc.org/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "华东专科声誉感染科第5名",
+      "specialties": "慢性乙型、丙型肝炎，脂肪肝、自身免疫性肝病、妊娠合并乙肝母婴阻断和肝硬化、早期肝癌的诊治，对中枢神经系统感染、梅毒、艾滋病暴露后预防，有丰富的临床经验。",
+      "consult_fee_text": 210,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/48331/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "452158",
+      "name": "包玉洁",
+      "title": "副主任医师",
+      "department": "感染科",
+      "hospital": "上海交通大学医学院附属第九人民医院",
+      "hospital_website": "https://www.9hospital.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "病毒性肝炎、肝炎、肝硬化、肝癌、各种不明原因肝损伤、脂肪肝、不明原因发热等感染性疾病的诊治。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/452158/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "44530",
+      "name": "陈建华",
+      "title": "主任医师",
+      "department": "感染性疾病科",
+      "hospital": "上海市中西医结合医院",
+      "hospital_website": "https://www.stcmih.com/",
+      "hospital_level": "三甲",
+      "registration_fee": 12,
+      "academic_titles": [
+        "研究生导师"
+      ],
+      "fudan_rank": null,
+      "specialties": "中医全科治疗疑难杂症，尤其是高血压、头晕、晕厥、高血脂、尿蛋白、心慌、胸闷、头痛、失眠、抑郁、焦虑、等心脑血管疾病以及乏力、难治性咳嗽、腹胀、胃痛、恶心、便秘、腹泻、关节疼痛、夜尿多、尿痛和亚健康调理，并擅长湿重症即口苦、口甜黏腻、口臭、身体困重、头重、大便黏腻不化等，尤擅长膏方的治疗，另外对各种肿瘤术后调理和新冠后遗症颇多研究。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/44530/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "42957",
+      "name": "薛冬英",
+      "title": "主任医师",
+      "department": "感染疾病科",
+      "hospital": "上海中医药大学附属普陀医院",
+      "hospital_website": null,
+      "hospital_level": "",
+      "registration_fee": 42,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "中西医结合治疗各种急、慢性肝病（急、慢性肝衰竭、病毒性肝病、药物性肝病、脂肪肝、酒精性肝病、自身免疫性肝病等）、肝硬化及其并发症（腹水、肝性脑病、上消化道出血）等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/42957/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "31171",
+      "name": "陈小松",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "重肝肝移植围手术期处理，肾移植后感染以及肝脏损害的诊治；在重型肝炎肝移植手术前后的处理，在术前人工肝的应用，手术后肺部感染，急性肾功能衰竭，移植后脑病等方面有丰富的治疗经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31171/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "31736",
+      "name": "屈莉红",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海市东方医院",
+      "hospital_website": "https://www.easthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": null,
+      "specialties": "诊治各型肝病，包括甲肝、乙肝、丙肝、戊肝、脂肪肝、酒精肝、药物性肝损、自身免疫性肝病和各种肝硬化及其并发症。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31736/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "31737",
+      "name": "尹燕铭",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海市东方医院",
+      "hospital_website": "https://www.easthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": null,
+      "specialties": "传染病的诊断治疗，尤其是病毒性肝炎、肝纤维化、肝硬化的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31737/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "32030",
+      "name": "张友祥",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海市东方医院",
+      "hospital_website": "https://www.easthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "中西医结合治疗慢性肝炎、肝硬化并发症与肝病残余黄疸以及脂肪肝的治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32030/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "33887",
+      "name": "胡必杰",
+      "title": "主任医师",
+      "department": "感染病科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "享受国务院特殊津贴专家",
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肺炎、肺真菌病、结核、肺寄生虫病、支气管扩张或其他病合并的肺部感染；肺结节或其他肺部阴影、肺部疑难病、罕见病的诊断与鉴别诊断；抗菌药物的使用咨询和治疗方案制定，以及耐药菌感染、重症肺部感染和败血症的诊治；肺癌诊断与支气管镜检查术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33887/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "33888",
+      "name": "潘珏",
+      "title": "主任医师",
+      "department": "感染病科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "教授",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦\u0000榜A++++",
+      "specialties": "肺炎，肺结节，肺真菌病（隐球菌、曲霉菌），肺部病灶诊断不明，发热待查，败血症和心内膜炎，肺结核和肺外结核，肿瘤或手术继发的感染，疑似细菌或真菌引起的各种感染等疾病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33888/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "34215",
+      "name": "张巨波",
+      "title": "主任医师",
+      "department": "感染病科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肝脏肿瘤的诊新和综合治疗，如介入治疗、局部微创治疗、靶向治疗、生物免治疗，尤其是的频消胆、介入栓塞、妇科治疗等在内的脏原发或转移性肿瘤的统合治疗，以及各种类型肝、胆、胰、脾疾病的开腹手术和机器人、腹腔镜微创治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34215/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "34535",
+      "name": "臧国庆",
+      "title": "主任医师",
+      "department": "感染病科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "各型病毒性肝炎、流行性出血热、流行性乙型脑炎、流行性脑脊髓膜炎；寄生虫病如绦虫病、囊虫病、伤寒、霍乱、出血性肠炎；不明原因发热、感染性休克、化脓性脑膜炎、霉菌性脑膜炎；各类病毒性肝炎诊断治疗方面及危重感染病诊断治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34535/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "34536",
+      "name": "余永胜",
+      "title": "主任医师",
+      "department": "感染病科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "研究生导师",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "病毒性肝炎、肝炎、肝硬化，及其它有关肝脏疾病；肠道感染性疾病；中枢神经系统感染等有关感染性疾病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34536/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "34537",
+      "name": "汤正好",
+      "title": "主任医师",
+      "department": "感染病科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "博导",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "各种病毒性肝炎、肝硬化、脂肪肝及中枢神经系统感染、败血症、感染性休克、麻疹、细菌性痢疾、伤寒等各种感染和传染性疾病、不明原因发热的诊断、鉴别诊断和治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34537/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "36916",
+      "name": "谢青",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "常见传染病的疑难杂症，特别是慢性病毒性肝炎、肝硬化、脂肪肝、重型肝炎和非酒精性脂肪性肝炎的诊断和治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36916/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "36917",
+      "name": "王晖",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "病毒性肝炎（乙型和丙型）的抗病毒治疗和免疫调节治疗、肝硬变病人的抗纤维化治疗、各型重型肝炎的治疗，以及脂肪肝、肝硬化、酒精肝及自身免疫性肝病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36917/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "36919",
+      "name": "林之莓",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "慢性乙型和丙型病毒性肝炎的抗病毒治疗和免疫调节治疗；重型肝炎、脂肪肝、肝硬化失代偿等危重病人的抢救治疗；其他肝病如自身免疫性肝病、药物性肝病和非酒精性脂肪性肝炎的诊治；其他感染性疾病如肠道、中枢神经系统感染的诊治等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36919/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "36920",
+      "name": "龚启明",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海交通大学\u0000医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "慢性病毒性肝炎、肝硬化、重型肝炎，以及其他感染性疾病、不明原因的肝病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36920/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    },
+    {
+      "doctor_id": "36921",
+      "name": "许蓓",
+      "title": "主任医师",
+      "department": "感染科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "病毒性肝炎抗病毒、肝硬化抗纤维、黄疸、各型重型肝炎的诊治、中枢神经系统感染、呼吸道及肠道传染病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36921/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_20_0.html"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "schema_version": "medimatch-evidence-v1",
+  "domain": "orthopedics",
+  "entries": [
+    {
+      "source_id": "PMID_32643252",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "hip_osteoarthritis",
+        "knee_osteoarthritis"
+      ],
+      "diagnosis_keywords": [
+        "hip osteoarthritis",
+        "髋关节骨关节炎",
+        "knee osteoarthritis",
+        "膝关节骨关节炎"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "preoperative",
+        "postoperative",
+        "rehabilitation",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "A clinical practice guideline for physical therapy in patients with hip or knee osteoarthritis.",
+      "citation": "van Doormaal MCM, Meerhoff GA, Vliet Vlieland TPM, Peter WF. Musculoskeletal Care. 2020 Dec;18(4):575-595. doi: 10.1002/msc.1492.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32643252/",
+      "published": "2020 Dec",
+      "pmid": "32643252",
+      "source_locator": "Abstract > Results",
+      "evidence_text": "Based on the assessment, four treatment profiles were distinguished: (1) education and instructions for unsupervised exercises, (2) education and short-term supervised exercise therapy, (3) education and longer term supervised exercise therapy, and (4) education and exercise therapy before and/or after total hip or knee surgery. Education included individualized information, advice, instructions, and self-management support. Exercise programs were tailored to individual OA-related issues, were adequately dosed, and were in line with public health recommendations for physical activity.",
+      "applicability_note": "适用于髋/膝骨关节炎物理治疗分层与运动教育；具体处方须先评估，围手术期须遵循手术团队方案，不能据此处理红旗或替代诊断。",
+      "evidence_sha256": "b7a16d9a3bc3965c3bfcd4b0617692151c8a9f0fc6b512ee8d73e1b9076afc74"
+    },
+    {
+      "source_id": "PMID_37845798",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "glucocorticoid_induced_osteoporosis"
+      ],
+      "diagnosis_keywords": [
+        "glucocorticoid-induced osteoporosis",
+        "糖皮质激素性骨质疏松",
+        "glucocorticoid-induced bone loss",
+        "糖皮质激素性骨丢失"
+      ],
+      "treatment_stages": [
+        "diagnosis",
+        "screening",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "2022 American College of Rheumatology Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis.",
+      "citation": "Humphrey MB, Russell L, Danila MI, et al. Arthritis Rheumatol. 2023 Dec;75(12):2088-2102. doi: 10.1002/art.42646.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37845798/",
+      "published": "2023 Dec",
+      "pmid": "37845798",
+      "source_locator": "Abstract > Results",
+      "evidence_text": "For adults beginning or continuing >3 months of GC treatment, we strongly recommend as soon as possible after initiation of GCs, initial assessment of fracture risks with clinical fracture assessment, bone mineral density with vertebral fracture assessment or spinal x-ray, and Fracture Risk Assessment Tool if ≥40 years old. For adults at medium, high, or very high fracture risk, we strongly recommend pharmacologic treatment. Choice of oral or intravenous bisphosphonates, denosumab, or parathyroid hormone analogs should be made by shared decision-making.",
+      "applicability_note": "仅适用于风湿或非风湿疾病患者每日糖皮质激素≥2.5 mg且疗程>3个月的GIOP管理；药物选择需结合骨折风险、禁忌证和共同决策，不能外推至未用糖皮质激素者。",
+      "evidence_sha256": "030238b7563976d052e9c62d77f2f6be5cd101d27f8a6bfdb961582176a177b0"
+    },
+    {
+      "source_id": "PMID_40921943",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "osteoporosis",
+        "fragility_fracture"
+      ],
+      "diagnosis_keywords": [
+        "osteoporosis",
+        "骨质疏松",
+        "postmenopausal osteoporosis",
+        "绝经后骨质疏松",
+        "fragility fracture",
+        "脆性骨折"
+      ],
+      "treatment_stages": [
+        "diagnosis",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "The 2024 UK clinical guideline for the prevention and treatment of osteoporosis.",
+      "citation": "Gregson CL, Armstrong DJ, Avgerinou C, et al.; National Osteoporosis Guideline Group (NOGG). Arch Osteoporos. 2025 Sep;20(1):119. doi: 10.1007/s11657-025-01588-3.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40921943/",
+      "published": "2025 Sep 8",
+      "pmid": "40921943",
+      "source_locator": "Abstract > Results",
+      "evidence_text": "Hormone replacement therapy (HRT) is now recommended as a first-line treatment option in younger postmenopausal women with high fracture risk and low baseline risk for adverse events; recommendations regarding abaloparatide are included; additional training resources have been added.",
+      "applicability_note": "适用于2024 UK NOGG所述绝经后女性及≥50岁男性骨质疏松管理；HRT表述同时受较年轻绝经后、高骨折风险和低不良事件基线风险限制，不可外推为所有患者的一线用药。",
+      "evidence_sha256": "d3a2e65a2eac208c76067b723c04275f4b29f87c3e412fc8ab29c6c98fda063f"
+    },
+    {
+      "source_id": "PMID_39213418",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "distal_radius_fracture"
+      ],
+      "diagnosis_keywords": [
+        "distal radius fracture",
+        "桡骨远端骨折",
+        "distal radial fracture",
+        "桡骨远端骨折康复"
+      ],
+      "treatment_stages": [
+        "rehabilitation"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Distal Radius Fracture Rehabilitation.",
+      "citation": "Mehta SP, Karagiannopoulos C, Pepin ME, et al. J Orthop Sports Phys Ther. 2024 Sep;54(9):CPG1-CPG78. doi: 10.2519/jospt.2024.0301.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39213418/",
+      "published": "2024 Sep",
+      "pmid": "39213418",
+      "source_locator": "Abstract (unstructured)",
+      "evidence_text": "These clinical practice guidelines (CPG) were developed to guide all aspects of the management of DRF by physical therapists and other rehabilitation practitioners, such as certified hand therapists. This CPG employed a systematic review methodology to locate, appraise, and synthesize contemporary evidence while developing practice recommendations for determining the prognosis of outcomes, examination, and interventions while managing individuals with DRF. The quality of the primary studies found in the literature search was appraised using standardized tools.",
+      "applicability_note": "仅作为桡骨远端骨折康复指南的范围与方法学证据；摘要未给出具体运动剂量或固定/手术分层，具体康复处方须查完整CPG并结合医嘱。",
+      "evidence_sha256": "009eb6aa6a5171a85b12f1409cbaa1c98bbc00ccd3e60abe75ba8ed214d48c64"
+    },
+    {
+      "source_id": "PMID_35718887",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "rheumatoid_arthritis",
+        "spondyloarthritis",
+        "juvenile_idiopathic_arthritis",
+        "systemic_lupus_erythematosus"
+      ],
+      "diagnosis_keywords": [
+        "rheumatoid arthritis",
+        "类风湿关节炎",
+        "spondyloarthritis",
+        "脊柱关节炎",
+        "juvenile idiopathic arthritis",
+        "幼年特发性关节炎",
+        "systemic lupus erythematosus",
+        "系统性红斑狼疮"
+      ],
+      "treatment_stages": [
+        "preoperative",
+        "postoperative"
+      ],
+      "source_type": "practice_guideline",
+      "title": "2022 American College of Rheumatology/American Association of Hip and Knee Surgeons Guideline for the Perioperative Management of Antirheumatic Medication in Patients With Rheumatic Diseases Undergoing Elective Total Hip or Total Knee Arthroplasty.",
+      "citation": "Goodman SM, Springer BD, Chen AF, et al. Arthritis Care Res (Hoboken). 2022 Sep;74(9):1399-1408. doi: 10.1002/acr.24893.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35718887/",
+      "published": "2022 Sep",
+      "pmid": "35718887",
+      "source_locator": "Abstract > Results",
+      "evidence_text": "This guideline updates the 2017 recommendations for perioperative use of disease-modifying antirheumatic therapy, including traditional disease-modifying antirheumatic drugs, biologic agents, targeted synthetic small-molecule drugs, and glucocorticoids used for adults with rheumatic diseases, specifically for the treatment of patients with IA, including rheumatoid arthritis and spondyloarthritis, those with juvenile idiopathic arthritis, or those with SLE who are undergoing elective THA or TKA. It updates recommendations regarding when to continue, when to withhold, and when to restart these medications and the optimal perioperative dosing of glucocorticoids.",
+      "applicability_note": "仅适用于炎症性关节炎、幼年特发性关节炎或SLE成人择期全髋/全膝置换的抗风湿药围手术期管理；不适用于急诊手术或其他骨科手术，具体停药/恢复时间须查完整指南。",
+      "evidence_sha256": "b3228512a2ad099aed3bb00ae7fc898ddbd781cf3fa0dea26fc8bc1534175d53"
+    },
+    {
+      "source_id": "PMID_32438853",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "serious_spinal_pathology"
+      ],
+      "diagnosis_keywords": [
+        "serious spinal pathology",
+        "严重脊柱病变",
+        "spinal red flags",
+        "脊柱红旗征",
+        "cauda equina syndrome",
+        "马尾综合征",
+        "spinal malignancy",
+        "脊柱恶性肿瘤",
+        "spinal infection",
+        "脊柱感染"
+      ],
+      "treatment_stages": [
+        "diagnosis",
+        "urgent"
+      ],
+      "source_type": "practice_guideline",
+      "title": "International Framework for Red Flags for Potential Serious Spinal Pathologies.",
+      "citation": "Finucane LM, Downie A, Mercer C, et al. J Orthop Sports Phys Ther. 2020 Jul;50(7):350-372. doi: 10.2519/jospt.2020.9971.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32438853/",
+      "published": "2020 Jul",
+      "pmid": "32438853",
+      "source_locator": "Abstract > Synopsis",
+      "evidence_text": "The International Federation of Orthopaedic Manipulative Physical Therapists (IFOMPT) led the development of a framework to help clinicians assess and manage people who may have serious spinal pathology. While rare, serious spinal pathology can have devastating and life-changing or life-limiting consequences, and must be identified early and managed appropriately. Red flags (signs and symptoms that might raise suspicion of serious spinal pathology) have historically been used by clinicians to identify serious spinal pathology. Currently, there is an absence of high-quality evidence for the diagnostic accuracy of most red flags. This framework is intended to provide a clinical-reasoning pathway to clarify the role of red flags.",
+      "applicability_note": "用于脊柱疼痛评估中识别潜在严重病变的临床推理；多数单个红旗缺乏高质量诊断准确性证据，不能凭任一红旗自行确诊或排除急症，疑似严重病变应及时专业评估。",
+      "evidence_sha256": "1f1673d853e72577a773e5d68d3e9faedfa5b829d348748f386eaa9f9326bad0"
+    },
+    {
+      "source_id": "PMID_39316095",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "osteoporosis"
+      ],
+      "diagnosis_keywords": [
+        "osteoporosis",
+        "骨质疏松",
+        "dual-energy X-ray absorptiometry",
+        "双能X线吸收测定",
+        "bone mineral density",
+        "骨密度",
+        "vertebral fracture assessment",
+        "椎体骨折评估"
+      ],
+      "treatment_stages": [
+        "diagnosis",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Updated practice guideline for dual-energy X-ray absorptiometry (DXA).",
+      "citation": "Slart RHJA, Punda M, Ali DS, et al.; International Working Group on DXA Best Practices. Eur J Nucl Med Mol Imaging. 2025 Jan;52(2):539-563. doi: 10.1007/s00259-024-06912-6.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39316095/",
+      "published": "2025 Jan",
+      "pmid": "39316095",
+      "source_locator": "Abstract (unstructured)",
+      "evidence_text": "However, DXA measurements are influenced by many technical factors, including the quality control procedures for the instrument, positioning of the patient, and approach to analysis. Reporting of DXA results may be confounded by factors such as selection of reference ranges for T-scores and Z-scores, as well as inadequate knowledge of current standards for interpretation. These points are addressed at length in many international guidelines but are not always easily assimilated by practising clinicians and technicians.",
+      "applicability_note": "用于骨质疏松DXA检查、报告和随访质量把控；技术因素可影响结果，不能脱离原始图像、质控和临床背景解读T/Z值，也不等同于筛查适应证。",
+      "evidence_sha256": "184775f9a0ab9674d7d91dca1112f21f7ec0c8e1d5dacbfe4da381805556d9e5"
+    },
+    {
+      "source_id": "PMID_24239490",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "lumbar_disc_herniation_with_radiculopathy"
+      ],
+      "diagnosis_keywords": [
+        "lumbar disc herniation with radiculopathy",
+        "腰椎间盘突出伴神经根病",
+        "lumbar disc herniation with radicular pain",
+        "腰椎间盘突出伴神经根性疼痛"
+      ],
+      "treatment_stages": [
+        "diagnosis",
+        "conservative",
+        "preoperative"
+      ],
+      "source_type": "practice_guideline",
+      "title": "An evidence-based clinical guideline for the diagnosis and treatment of lumbar disc herniation with radiculopathy.",
+      "citation": "Kreiner DS, Hwang SW, Easa JE, et al.; North American Spine Society. Spine J. 2014 Jan;14(1):180-191. doi: 10.1016/j.spinee.2013.08.003.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24239490/",
+      "published": "2014 Jan",
+      "pmid": "24239490",
+      "source_locator": "Abstract > Background context",
+      "evidence_text": "The objective of the North American Spine Society's (NASS) Evidence-Based Clinical Guideline for the Diagnosis and Treatment of Lumbar Disc Herniation with Radiculopathy is to provide evidence-based recommendations to address key clinical questions surrounding the diagnosis and treatment of lumbar disc herniation with radiculopathy. The guideline is intended to reflect contemporary treatment concepts for symptomatic lumbar disc herniation with radiculopathy as reflected in the highest quality clinical literature available on this subject as of July 2011. The goals of the guideline recommendations are to assist in delivering optimum efficacious treatment and functional recovery from this spinal disorder.",
+      "applicability_note": "仅用于腰椎间盘突出伴神经根病的诊疗决策参考；摘要反映截至2011年7月文献且未列出具体推荐，不能作为当前手术、注射或用药选择的唯一依据。",
+      "evidence_sha256": "5c62bfbc72a9dd0ada6a8852f3f0585812b62e57846043c8628b1787d9cebecf"
+    },
+    {
+      "source_id": "PMID_36592456",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "primary_osteoporosis"
+      ],
+      "diagnosis_keywords": [
+        "primary osteoporosis",
+        "原发性骨质疏松",
+        "postmenopausal primary osteoporosis",
+        "绝经后原发性骨质疏松"
+      ],
+      "treatment_stages": [
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Pharmacologic Treatment of Primary Osteoporosis or Low Bone Mass to Prevent Fractures in Adults: A Living Clinical Guideline From the American College of Physicians.",
+      "citation": "Qaseem A, Hicks LA, Etxeandia-Ikobaltzeta I, et al.; Clinical Guidelines Committee of the American College of Physicians. Ann Intern Med. 2023 Feb;176(2):224-238. doi: 10.7326/M22-1034.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36592456/",
+      "published": "2023 Feb",
+      "pmid": "36592456",
+      "source_locator": "Abstract > Recommendation 1a",
+      "evidence_text": "ACP recommends that clinicians use bisphosphonates for initial pharmacologic treatment to reduce the risk of fractures in postmenopausal females diagnosed with primary osteoporosis (strong recommendation; high-certainty evidence).",
+      "applicability_note": "仅限绝经后女性原发性骨质疏松的初始药物治疗推荐；不外推至男性、低骨量、继发性或糖皮质激素性骨质疏松，须评估双膦酸盐禁忌证。",
+      "evidence_sha256": "4f700a42ee9f940034bfbf2911adce274be1b987dcf31d1d92a5c55ed30530ee"
+    },
+    {
+      "source_id": "PMID_39808425",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "osteoporosis"
+      ],
+      "diagnosis_keywords": [
+        "osteoporosis screening",
+        "骨质疏松筛查",
+        "osteoporosis",
+        "骨质疏松"
+      ],
+      "treatment_stages": [
+        "screening"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Screening for Osteoporosis to Prevent Fractures: US Preventive Services Task Force Recommendation Statement.",
+      "citation": "US Preventive Services Task Force. JAMA. 2025 Feb 11;333(6):498-508. doi: 10.1001/jama.2024.27154.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39808425/",
+      "published": "2025 Feb 11",
+      "pmid": "39808425",
+      "source_locator": "Abstract > Recommendation",
+      "evidence_text": "The USPSTF recommends screening for osteoporosis to prevent osteoporotic fractures in women 65 years or older. (B recommendation) The USPSTF recommends screening for osteoporosis to prevent osteoporotic fractures in postmenopausal women younger than 65 years who are at increased risk for an osteoporotic fracture as estimated by clinical risk assessment. (B recommendation) The USPSTF concludes that the current evidence is insufficient to assess the balance of benefits and harms of screening for osteoporosis to prevent osteoporotic fractures in men. (I statement).",
+      "applicability_note": "适用于无已知骨质疏松或脆性骨折史成人的筛查建议；男性为证据不足而非不推荐，<65岁限于绝经后且临床评估骨折风险增加者。",
+      "evidence_sha256": "12c089815e26eb1da67688416cd68c8faa6cf0acc423c545817205487267fabc"
+    },
+    {
+      "source_id": "PMID_33289066",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "hip_fracture"
+      ],
+      "diagnosis_keywords": [
+        "hip fracture",
+        "髋部骨折"
+      ],
+      "treatment_stages": [
+        "preoperative",
+        "postoperative"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Guideline for the management of hip fractures 2020: Guideline by the Association of Anaesthetists.",
+      "citation": "Griffiths R, Babu S, Dixon P, et al. Anaesthesia. 2021 Feb;76(2):225-237. doi: 10.1111/anae.15291.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33289066/",
+      "published": "2021 Feb",
+      "pmid": "33289066",
+      "source_locator": "Abstract (unstructured)",
+      "evidence_text": "Importantly, these guidelines describe the core aims and principles of peri-operative management, recommending greater standardisation of anaesthetic practice as a component of multidisciplinary care. Although much of the 2011 guidance remains applicable to contemporary practice, new evidence and consensus inform the additional recommendations made in this document. Specific changes to the 2011 guidance relate to analgesia, medicolegal practice, risk assessment, bone cement implantation syndrome and regional review networks.",
+      "applicability_note": "用于髋部骨折围手术期多学科与麻醉管理；摘要未提供具体麻醉方式、停药或输血阈值，不能替代完整指南和当地团队方案。",
+      "evidence_sha256": "b2083c2d63298c8d30a799886f4388e4b7d731cb92559d3814cdd4b45d8e7f70"
+    },
+    {
+      "source_id": "PMID_24462672",
+      "domain": "orthopedics",
+      "diagnosis_groups": [
+        "knee_osteoarthritis"
+      ],
+      "diagnosis_keywords": [
+        "knee osteoarthritis",
+        "膝骨关节炎",
+        "knee OA",
+        "膝关节骨关节炎"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "OARSI guidelines for the non-surgical management of knee osteoarthritis.",
+      "citation": "McAlindon TE, Bannuru RR, Sullivan MC, et al. Osteoarthritis Cartilage. 2014 Mar;22(3):363-388. doi: 10.1016/j.joca.2014.01.003.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24462672/",
+      "published": "2014 Mar",
+      "pmid": "24462672",
+      "source_locator": "Abstract > Results",
+      "evidence_text": "Appropriate treatment modalities for all individuals with knee OA included biomechanical interventions, intra-articular corticosteroids, exercise (land-based and water-based), self-management and education, strength training, and weight management. Treatments appropriate for specific clinical sub-phenotypes included acetaminophen (paracetamol), balneotherapy, capsaicin, cane (walking stick), duloxetine, oral non-steroidal anti-inflammatory drugs (NSAIDs; COX-2 selective and non-selective), and topical NSAIDs.",
+      "applicability_note": "2014年OARSI非手术管理共识，供膝骨关节炎治疗讨论参考；其中关节腔激素、NSAIDs等需结合合并症、禁忌证及更新指南，不应视为所有患者固定方案。",
+      "evidence_sha256": "cc25435b05634170845890e8f7adfe8e62f439ccbba5ccae2a69731c3ae79002"
+    }
+  ]
+}

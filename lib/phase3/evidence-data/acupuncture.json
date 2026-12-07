@@ -1,0 +1,572 @@
+{
+  "schema_version": "medimatch-evidence-v1",
+  "domain": "acupuncture",
+  "entries": [
+    {
+      "source_id": "PMID_31908149",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "osteoarthritis"
+      ],
+      "diagnosis_keywords": [
+        "osteoarthritis",
+        "hand osteoarthritis",
+        "hip osteoarthritis",
+        "knee osteoarthritis",
+        "hand OA",
+        "hip OA",
+        "knee OA",
+        "骨关节炎",
+        "手骨关节炎",
+        "髋骨关节炎",
+        "膝骨关节炎"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee.",
+      "citation": "Kolasinski SL, et al. Arthritis Care Res (Hoboken). 2020;72(2):149-162. doi: 10.1002/acr.24131.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31908149/",
+      "published": "2020 Feb",
+      "pmid": "31908149",
+      "source_locator": "PubMed abstract, RESULTS (conditional recommendations).",
+      "evidence_text": "Conditional recommendations were made for balance exercises, yoga, cognitive behavioral therapy, kinesiotaping for first CMC OA, orthoses for hand joints other than the first CMC joint, patellofemoral bracing for patellofemoral knee OA, acupuncture, thermal modalities, radiofrequency ablation for knee OA, topical NSAIDs, intraarticular steroid injections and chondroitin sulfate for hand OA, topical capsaicin for knee OA, acetaminophen, duloxetine, and tramadol.",
+      "applicability_note": "适用于手、髋、膝骨关节炎指南语境。摘要将针灸列为条件推荐，而非强推荐；该连续摘录未拆分针灸对应的关节部位、对照措施或效应量，因此不得扩写为所有骨关节炎均应针灸或承诺疗效。",
+      "evidence_sha256": "3ec919b60af783e7d4929a345a5e5c89aecffac549d66aa0067720cff79fcab3"
+    },
+    {
+      "source_id": "PMID_28192789",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "chronic_low_back_pain"
+      ],
+      "diagnosis_keywords": [
+        "chronic low back pain",
+        "chronic nonspecific low back pain",
+        "慢性腰痛",
+        "慢性下腰痛",
+        "慢性非特异性腰痛"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians.",
+      "citation": "Qaseem A, et al. Ann Intern Med. 2017;166(7):514-530. doi: 10.7326/M16-2367.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28192789/",
+      "published": "2017 Apr 4",
+      "pmid": "28192789",
+      "source_locator": "PubMed abstract, RECOMMENDATION 2.",
+      "evidence_text": "RECOMMENDATION 2: For patients with chronic low back pain, clinicians and patients should initially select nonpharmacologic treatment with exercise, multidisciplinary rehabilitation, acupuncture, mindfulness-based stress reduction (moderate-quality evidence), tai chi, yoga, motor control exercise, progressive relaxation, electromyography biofeedback, low-level laser therapy, operant therapy, cognitive behavioral therapy, or spinal manipulation (low-quality evidence). (Grade: strong recommendation).",
+      "applicability_note": "本条目仅编码慢性腰痛初始非药物治疗的推荐2。针灸与多种干预同列，原文明确标为低质量证据；强推荐指该非药物治疗策略的推荐等级，不能解释为针灸单独具有高质量疗效证据，也不能替代病因评估和危险信号处理。",
+      "evidence_sha256": "40212408abe8f968e62363ae43de8bd40049f5a9d228990778c22e8051c630b3"
+    },
+    {
+      "source_id": "PMID_38101929",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "temporomandibular_disorder_chronic_pain"
+      ],
+      "diagnosis_keywords": [
+        "temporomandibular disorder chronic pain",
+        "chronic TMD pain",
+        "TMD pain at least 3 months",
+        "颞下颌关节紊乱病慢性疼痛",
+        "颞下颌关节紊乱慢性疼痛",
+        "慢性颞下颌关节疼痛"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline.",
+      "citation": "Busse JW, et al. BMJ. 2023;383:e076227. doi: 10.1136/bmj-2023-076227.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+      "published": "2023 Dec 15",
+      "pmid": "38101929",
+      "source_locator": "PubMed abstract, RECOMMENDATIONS, population/comparator through item (2).",
+      "evidence_text": "For patients living with chronic pain (≥3 months) associated with TMD, and compared with placebo or sham procedures, the guideline panel issued: (1) strong recommendations in favour of cognitive behavioural therapy (CBT) with or without biofeedback or relaxation therapy, therapist-assisted mobilisation, manual trigger point therapy, supervised postural exercise, supervised jaw exercise and stretching with or without manual trigger point therapy, and usual care (such as home exercises, stretching, reassurance, and education); (2) conditional recommendations in favour of manipulation, supervised jaw exercise with mobilisation, CBT with non-steroidal anti-inflammatory drugs (NSAIDS), manipulation with postural exercise, and acupuncture;",
+      "applicability_note": "仅适用于颞下颌关节紊乱相关、持续至少3个月的慢性疼痛，比较语境为安慰剂或假操作；针灸为条件推荐支持，不是强推荐。摘要另明确不适用于急性TMD疼痛，临床使用还需共同决策并优先考虑强推荐干预。",
+      "evidence_sha256": "bfc92ddc3ab76eb13b9c813849161dac276471c8a2942b029ce2e07f16fa0b57"
+    },
+    {
+      "source_id": "PMID_24189771",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "bells_palsy"
+      ],
+      "diagnosis_keywords": [
+        "Bell's palsy",
+        "Bell palsy",
+        "idiopathic facial nerve paralysis",
+        "贝尔面瘫",
+        "贝尔麻痹",
+        "特发性面神经麻痹"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "rehabilitation"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Clinical practice guideline: Bell's palsy.",
+      "citation": "Baugh RF, et al. Otolaryngol Head Neck Surg. 2013;149(3 Suppl):S1-27. doi: 10.1177/0194599813505967.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24189771/",
+      "published": "2013 Nov",
+      "pmid": "24189771",
+      "source_locator": "PubMed abstract, ACTION STATEMENTS (no recommendations).",
+      "evidence_text": "The development group offered the following no recommendations: (a) no recommendation can be made regarding surgical decompression for patients with Bell's palsy, (b) no recommendation can be made regarding the effect of acupuncture in patients with Bell's palsy, and (c) no recommendation can be made regarding the effect of physical therapy in patients with Bell's palsy.",
+      "applicability_note": "这是“无法作出推荐”，不是推荐针灸，也不是明确反对针灸。仅适用于贝尔面瘫；不得外推至所有周围性面瘫，且不能延误可识别病因排查、眼保护或指南建议的其他处理。",
+      "evidence_sha256": "49434b8b94e044693297e7388bf742c8b26091ce112de0846ff9ac110b09aa90"
+    },
+    {
+      "source_id": "PMID_28875581",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "adult_chronic_insomnia"
+      ],
+      "diagnosis_keywords": [
+        "adult chronic insomnia disorder",
+        "chronic insomnia",
+        "成人慢性失眠障碍",
+        "成人慢性失眠",
+        "慢性失眠"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "European guideline for the diagnosis and treatment of insomnia.",
+      "citation": "Riemann D, et al. J Sleep Res. 2017;26(6):675-700. doi: 10.1111/jsr.12594.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28875581/",
+      "published": "2017 Dec",
+      "pmid": "28875581",
+      "source_locator": "PubMed abstract, final treatment recommendation paragraph.",
+      "evidence_text": "Complementary and alternative treatments (e.g. homeopathy, acupuncture) are not recommended for insomnia treatment (weak recommendation, very-low-quality evidence).",
+      "applicability_note": "指南目标人群为成人慢性失眠障碍。原文为弱推荐且证据质量极低，应保留这种不确定性；不推荐针灸不等同于证明绝对无效，也不能据此否定其他疾病中的针灸证据。",
+      "evidence_sha256": "769a531cc230a6ec6567643e170bea7079eb7a7c37dc5740d6fc47b93ea03dae"
+    },
+    {
+      "source_id": "PMID_25644617",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "allergic_rhinitis"
+      ],
+      "diagnosis_keywords": [
+        "allergic rhinitis",
+        "seasonal allergic rhinitis",
+        "perennial allergic rhinitis",
+        "allergic rhinitis nasal symptoms",
+        "过敏性鼻炎",
+        "季节性过敏性鼻炎",
+        "常年性过敏性鼻炎"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Clinical practice guideline: Allergic rhinitis.",
+      "citation": "Seidman MD, et al. Otolaryngol Head Neck Surg. 2015;152(1 Suppl):S1-43. doi: 10.1177/0194599814561600.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25644617/",
+      "published": "2015 Feb",
+      "pmid": "25644617",
+      "source_locator": "PubMed abstract, ACTION STATEMENTS, option (5) and herbal-therapy statement.",
+      "evidence_text": "(5) Clinicians may offer acupuncture, or refer to a clinician who can offer acupuncture, for patients with AR who are interested in nonpharmacologic therapy. The development group provided no recommendation regarding the use of herbal therapy for patients with AR.",
+      "applicability_note": "针灸是面向希望非药物治疗的过敏性鼻炎患者的一项可选措施，不是必须或强推荐；中草药则为无法作出推荐。不得将两者合并包装成明确有效的中医方案，也不替代指南中的常规诊疗。",
+      "evidence_sha256": "579e7ada0d1cd334cf277ab7b2921dc4459cc830686ed71ae73559afada86a02"
+    },
+    {
+      "source_id": "PMID_36122322",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "cancer_pain",
+        "aromatase_inhibitor_related_joint_pain"
+      ],
+      "diagnosis_keywords": [
+        "cancer pain",
+        "cancer-related musculoskeletal pain",
+        "aromatase inhibitor-related joint pain",
+        "oncology pain",
+        "癌痛",
+        "癌症相关肌肉骨骼疼痛",
+        "芳香化酶抑制剂相关关节痛"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Integrative Medicine for Pain Management in Oncology: Society for Integrative Oncology-ASCO Guideline.",
+      "citation": "Mao JJ, et al. J Clin Oncol. 2022;40(34):3998-4024. doi: 10.1200/JCO.22.01357.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36122322/",
+      "published": "2022 Dec 1",
+      "pmid": "36122322",
+      "source_locator": "PubMed abstract, RECOMMENDATIONS.",
+      "evidence_text": "RECOMMENDATIONS: Among adult patients, acupuncture should be recommended for aromatase inhibitor-related joint pain. Acupuncture or reflexology or acupressure may be recommended for general cancer pain or musculoskeletal pain. Hypnosis may be recommended to patients who experience procedural pain. Massage may be recommended to patients experiencing pain during palliative or hospice care. These recommendations are based on an intermediate level of evidence, benefit outweighing risk, and with moderate strength of recommendation. The quality of evidence for other mind-body interventions or natural products for pain is either low or inconclusive. There is insufficient or inconclusive evidence to make recommendations for pediatric patients.",
+      "applicability_note": "限于成人肿瘤疼痛管理：芳香化酶抑制剂相关关节痛为应推荐，一般癌痛或肌肉骨骼疼痛为可推荐；整体为中等证据水平、中等推荐强度。儿科证据不足，且这些建议属于综合疼痛管理，不能表述为针灸治疗肿瘤本身或替代抗肿瘤治疗。",
+      "evidence_sha256": "22acdfed96a29a42646a90a1744fb31709a5a29338e7f7475a5dd69a71bc50ba"
+    },
+    {
+      "source_id": "PMID_39486882",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "knee_osteoarthritis"
+      ],
+      "diagnosis_keywords": [
+        "knee osteoarthritis",
+        "KOA",
+        "knee OA pain",
+        "膝骨关节炎",
+        "膝关节骨关节炎",
+        "膝骨关节炎疼痛"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "systematic_review",
+      "title": "Clinical effect and contributing factors of acupuncture for knee osteoarthritis: a systematic review and pairwise and exploratory network meta-analysis.",
+      "citation": "Liu CY, et al. BMJ Evid Based Med. 2024;29(6):374-384. doi: 10.1136/bmjebm-2023-112626.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39486882/",
+      "published": "2024 Nov 22",
+      "pmid": "39486882",
+      "source_locator": "PubMed abstract, CONCLUSIONS.",
+      "evidence_text": "CONCLUSIONS: The findings suggest that acupuncture may provide clinically important effects in reducing pain and improving physical function in patients with KOA, but the certainty of evidence was very low. Electroacupuncture and higher dose of acupuncture probably are two potential contributing factors.",
+      "applicability_note": "限于膝骨关节炎疼痛与功能结局；作者使用“may”且明确证据确定性极低。电针和较高剂量仅为潜在影响因素，不能据此制定确定剂量或宣称电针必然优于手针；摘要结论也不能单独证明长期获益或安全性。",
+      "evidence_sha256": "691ff91d348250fd9b1314fca5cce7912f77a9de749b7bd98a3cb0475087cafc"
+    },
+    {
+      "source_id": "PMID_35462555",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "allergic_rhinitis"
+      ],
+      "diagnosis_keywords": [
+        "allergic rhinitis",
+        "adult allergic rhinitis",
+        "allergic rhinitis nasal symptoms",
+        "过敏性鼻炎",
+        "成人过敏性鼻炎",
+        "过敏性鼻炎鼻部症状"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "systematic_review",
+      "title": "Acupuncture for allergic rhinitis: a systematic review and meta-analysis.",
+      "citation": "He M, et al. Eur J Med Res. 2022;27(1):58. doi: 10.1186/s40001-022-00682-3.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35462555/",
+      "published": "2022 Apr 25",
+      "pmid": "35462555",
+      "source_locator": "PubMed abstract, RESULTS through CONCLUSION (continuous excerpt).",
+      "evidence_text": "Interestingly, trial sequential analysis (TSA) failed to confirm the aforementioned results. The effect of acupuncture for children/adolescents with AR remains unclear due to insufficient data. The performance bias and attrition bias are serious in most studies that were included. Selection bias may also have affected the quality of the evidence. CONCLUSION: Acupuncture may have an advantage over no intervention and sham acupuncture in improving nasal symptoms and quality of life for adults with AR. The effect of acupuncture and cetirizine or loratadine for AR may be similar. Additional trials are necessary to confirm these results.",
+      "applicability_note": "成人过敏性鼻炎的鼻部症状和生活质量结论仅为可能获益，且试验序贯分析未确认、纳入研究存在明显偏倚。儿童/青少年数据不足；与西替利嗪或氯雷他定“可能相似”不是等效证明，仍需更多试验。",
+      "evidence_sha256": "3b2dc81b5c8dd97fde7667cdc6a53ff219eddb530a1f101a2286cf6c5aa016e5"
+    },
+    {
+      "source_id": "PMID_28436999",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "breast_cancer_supportive_care",
+        "chemotherapy_induced_nausea_vomiting"
+      ],
+      "diagnosis_keywords": [
+        "breast cancer chemotherapy-induced nausea and vomiting",
+        "chemotherapy-induced nausea and vomiting",
+        "CINV",
+        "breast cancer supportive care",
+        "乳腺癌化疗所致恶心呕吐",
+        "化疗相关性恶心呕吐",
+        "乳腺癌支持治疗"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Clinical practice guidelines on the evidence-based use of integrative therapies during and after breast cancer treatment.",
+      "citation": "Greenlee H, et al. CA Cancer J Clin. 2017;67(3):194-232. doi: 10.3322/caac.21397.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28436999/",
+      "published": "2017 May 6",
+      "pmid": "28436999",
+      "source_locator": "PubMed abstract, guideline summary (CINV recommendation).",
+      "evidence_text": "Acupressure and acupuncture are recommended for reducing chemotherapy-induced nausea and vomiting.",
+      "applicability_note": "限于乳腺癌治疗期间及治疗后整合疗法指南中的化疗所致恶心呕吐支持治疗；指压与针灸并列推荐。摘要此段未提供该条目的证据等级或效应量，不能外推至其他肿瘤、其他不良反应或替代标准止吐方案。",
+      "evidence_sha256": "1ede987dcce09b5cb3fa73cf2116a793a9820de03d84cb0bc49f821982d1132c"
+    },
+    {
+      "source_id": "PMID_40937416",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "diabetic_peripheral_neuropathy"
+      ],
+      "diagnosis_keywords": [
+        "diabetic peripheral neuropathy",
+        "DPN",
+        "diabetic neuropathic symptoms",
+        "糖尿病周围神经病变",
+        "糖尿病周围神经病变症状",
+        "糖尿病神经病变"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "systematic_review",
+      "title": "Traditional Chinese medicine for diabetic peripheral neuropathy: a network meta-analysis.",
+      "citation": "Hu J, et al. Front Endocrinol (Lausanne). 2025;16:1596924. doi: 10.3389/fendo.2025.1596924.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40937416/",
+      "published": "2025 Aug 27",
+      "pmid": "40937416",
+      "source_locator": "PubMed abstract, CONCLUSION.",
+      "evidence_text": "CONCLUSION: The effectiveness and safety of traditional Chinese medicine therapy in treating DPN have been preliminarily verified. In clinical practice, conservative clinical stratification selection can be made based on the results of this study and the actual situation. In addition, due to the limited quality of the included studies, larger sample sizes and high-quality research are still needed.",
+      "applicability_note": "限于糖尿病周围神经病变及该网状Meta分析纳入的9类中医疗法，包含针灸、电针及中药联合方案，不能把联合方案效果归因于针灸单独作用。作者仅称初步验证且纳入研究质量有限，排名不等于确定优效或安全保证。",
+      "evidence_sha256": "28b148181335d13ec6817321e4eca4d36e4127360b67eff9f94635236cb1f0d6"
+    },
+    {
+      "source_id": "PMID_39110208",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "endometriosis_related_pain"
+      ],
+      "diagnosis_keywords": [
+        "endometriosis-related pain",
+        "endometriosis-associated dysmenorrhea",
+        "endometriosis-associated pelvic pain",
+        "子宫内膜异位症相关疼痛",
+        "子宫内膜异位症痛经",
+        "子宫内膜异位症盆腔痛"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "systematic_review",
+      "title": "Acupuncture for clinical improvement of endometriosis-related pain: a systematic review and meta-analysis.",
+      "citation": "Chen C, et al. Arch Gynecol Obstet. 2024;310(4):2101-2114. doi: 10.1007/s00404-024-07675-z.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39110208/",
+      "published": "2024 Oct",
+      "pmid": "39110208",
+      "source_locator": "PubMed abstract, CONCLUSIONS.",
+      "evidence_text": "CONCLUSIONS: In conclusion, acupuncture is effective in alleviating dysmenorrhea and pelvic pain associated with endometriosis, reducing serum CA-125 levels, decreasing the size of nodules, improving patients' quality of life, and lowering the recurrence rate. However, it should be noted that the current evidence is limited by the design and quality flaws of the original studies, as well as a lack of research specifically focusing on subtypes of acupuncture. Therefore, caution should be exercised when interpreting the results.",
+      "applicability_note": "虽然作者结论包含疼痛、CA-125、结节、生活质量及复发等积极表述，但同段明确要求谨慎解释，并指出原始研究设计和质量缺陷及针灸亚型研究不足。候选库不得只截取前半句形成疗效承诺，也不能据此替代子宫内膜异位症标准评估和治疗。",
+      "evidence_sha256": "6b16986b431a46b84bed197073d4978edfaa26c4144ba05d02d0b29155f9b6e3"
+    },
+    {
+      "source_id": "PMID_30480757",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "primary_hypertension"
+      ],
+      "diagnosis_keywords": [
+        "primary hypertension",
+        "essential hypertension",
+        "acupuncture for primary hypertension",
+        "chronically elevated blood pressure",
+        "原发性高血压",
+        "高血压针灸",
+        "慢性血压升高"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "systematic_review",
+      "title": "Acupuncture for hypertension.",
+      "citation": "Yang J, et al. Cochrane Database Syst Rev. 2018;11(11):CD008821. doi: 10.1002/14651858.CD008821.pub2.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30480757/",
+      "published": "2018 Nov 14",
+      "pmid": "30480757",
+      "source_locator": "PubMed abstract, AUTHORS' CONCLUSIONS.",
+      "evidence_text": "AUTHORS' CONCLUSIONS: At present, there is no evidence for the sustained BP lowering effect of acupuncture that is required for the management of chronically elevated BP. The short-term effects of acupuncture are uncertain due to the very low quality of evidence. The larger effect shown in non-sham acupuncture controlled trials most likely reflects bias and is not a true effect. Future RCTs must use sham acupuncture controls and assess whether there is a BP lowering effect of acupuncture that lasts at least seven days.",
+      "applicability_note": "针对成人原发性高血压：没有支持持续降压效果的证据，短期效果因证据质量极低而不确定，非假针对照中的较大效应很可能反映偏倚。不得用于建议停药、替代降压药或承诺血压控制。",
+      "evidence_sha256": "ef40a3e3f0b9d1669524a97f347f7dc1a676a71ce87a54ae1b274146490850ae"
+    },
+    {
+      "source_id": "PMID_38502879",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "lumbar_disc_herniation"
+      ],
+      "diagnosis_keywords": [
+        "lumbar disc herniation",
+        "LDH",
+        "lumbar disc herniation conservative treatment",
+        "腰椎间盘突出症",
+        "腰椎间盘突出",
+        "腰椎间盘突出保守治疗"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "rehabilitation"
+      ],
+      "source_type": "practice_guideline",
+      "title": "An evidence-based guideline on treating lumbar disc herniation with traditional Chinese medicine.",
+      "citation": "Qin X, et al. J Evid Based Med. 2024;17(1):187-206. doi: 10.1111/jebm.12598.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38502879/",
+      "published": "2024 Mar",
+      "pmid": "38502879",
+      "source_locator": "PubMed abstract, RESULTS.",
+      "evidence_text": "RESULTS: The guideline panel made 20 recommendations, which covered the use of Shentong Zhuyu decoction, Shenzhuo decoction, Simiao San decoction, Duhuo Jisheng decoction, Yaobitong capsule, Yaotongning capsule, Osteoking, manual therapy, needle knife, manual acupuncture, electroacupuncture, Chinese exercise techniques (Tai Chi, Baduanjin, or Yijinjing), and integrative medicine, such as combined non-steroidal anti-inflammatory drugs, neural nutrition, and traction. Recommendations were either strong or weak, or in the form of ungraded consensus-based statement.",
+      "applicability_note": "该腰椎间盘突出症指南摘要只列出20项推荐所覆盖的疗法及推荐形式，没有逐项给出针灸、电针或各中药的具体推荐方向、强度和证据等级。本条目仅作为指南候选索引；在核验全文对应推荐表之前，不得据此生成任何具体疗法的疗效或推荐等级结论。",
+      "evidence_sha256": "127b0d5bbb7d0fbe95f777eee7ca012e6e783556b85afe97fbc267a82fe2256f"
+    },
+    {
+      "source_id": "PMID_39704364",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "breast_cancer_survivor_sleep_disturbance"
+      ],
+      "diagnosis_keywords": [
+        "breast cancer survivor sleep disturbance",
+        "breast cancer survivor insomnia",
+        "breast cancer sleep quality",
+        "乳腺癌幸存者睡眠障碍",
+        "乳腺癌幸存者失眠",
+        "乳腺癌康复期睡眠质量"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "systematic_review",
+      "title": "Chinese Medicines Treatment for Sleep Disturbance in Breast Cancer Survivors: A Network Meta-Analysis.",
+      "citation": "Chuang CW, et al. Integr Cancer Ther. 2024;23:15347354241308857. doi: 10.1177/15347354241308857.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39704364/",
+      "published": "2024 Jan-Dec",
+      "pmid": "39704364",
+      "source_locator": "PubMed abstract, CONCLUSION.",
+      "evidence_text": "CONCLUSION: Our results provide some evidence that TCM treatment, particularly acupressure, can be beneficial in improving sleep quality in BC survivors. However, larger-scale clinical trials with robust methodological designs are required to validate and extend our findings.",
+      "applicability_note": "限于乳腺癌幸存者的睡眠质量，且结论为“一些证据”，尤其指向指压而非证明所有中医疗法或针灸单独有效。研究仍要求更大规模、方法学更严谨的试验验证，不能外推为一般人群失眠治疗建议。",
+      "evidence_sha256": "41124d2ccb46276cda01fd64f69fbcef1e9ebe2744ff78e4ff1b336ced9e9362"
+    },
+    {
+      "source_id": "PMID_37960761",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "perimenopausal_insomnia"
+      ],
+      "diagnosis_keywords": [
+        "perimenopausal insomnia",
+        "PMI",
+        "perimenopausal sleep disturbance",
+        "围绝经期失眠",
+        "围绝经期睡眠障碍",
+        "围绝经期失眠针灸中药联合"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "systematic_review",
+      "title": "Acupuncture combined with Chinese herbal medicine in the treatment of perimenopausal insomnia: A systematic review and meta-analysis.",
+      "citation": "Li Z, et al. Medicine (Baltimore). 2023;102(45):e35942. doi: 10.1097/MD.0000000000035942.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37960761/",
+      "published": "2023 Nov 10",
+      "pmid": "37960761",
+      "source_locator": "PubMed abstract, CONCLUSION.",
+      "evidence_text": "CONCLUSION: The current analysis results show that acupuncture combined with Chinese medicine seems to have a more positive effect than western medicine alone in improving sleep and FSHF in PMI patients, but no difference has been found in improving E2 and LH. This study provides a basis for acupuncture combined with Chinese medicine to treat PMI. However, due to the higher risk of evaluation in included studies, more rigorous randomized controlled trials and higher quality studies are needed to validate included studies.",
+      "applicability_note": "仅涉及围绝经期失眠的针灸联合中药方案，不能拆分归因于针灸或中药单独作用。作者使用“seems”并指出纳入研究评价风险较高，需要更严格高质量试验；原文“FSHF”按摘要保留，不自行改写或解释。不得外推至所有失眠患者。",
+      "evidence_sha256": "5b2006a9511764411b691e5df0be525958bf13a9cc20726793ce0477e774a152"
+    },
+    {
+      "source_id": "PMID_22965186",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "chronic_back_neck_pain",
+        "osteoarthritis",
+        "chronic_headache",
+        "chronic_shoulder_pain"
+      ],
+      "diagnosis_keywords": [
+        "chronic back and neck pain",
+        "osteoarthritis chronic pain",
+        "chronic headache",
+        "chronic shoulder pain",
+        "慢性背痛",
+        "慢性颈痛",
+        "骨关节炎慢性疼痛",
+        "慢性头痛",
+        "慢性肩痛"
+      ],
+      "treatment_stages": [
+        "conservative",
+        "long_term"
+      ],
+      "source_type": "systematic_review",
+      "title": "Acupuncture for chronic pain: individual patient data meta-analysis.",
+      "citation": "Vickers AJ, et al. Arch Intern Med. 2012;172(19):1444-53. doi: 10.1001/archinternmed.2012.3654.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22965186/",
+      "published": "2012 Oct 22",
+      "pmid": "22965186",
+      "source_locator": "PubMed abstract, CONCLUSIONS.",
+      "evidence_text": "CONCLUSIONS: Acupuncture is effective for the treatment of chronic pain and is therefore a reasonable referral option. Significant differences between true and sham acupuncture indicate that acupuncture is more than a placebo. However, these differences are relatively modest, suggesting that factors in addition to the specific effects of needling are important contributors to the therapeutic effects of acupuncture.",
+      "applicability_note": "该个体患者数据Meta分析实际覆盖背/颈痛、骨关节炎、慢性头痛和肩痛四类慢性疼痛，不应外推至所有慢性疼痛。真针与假针差异虽显著但幅度相对较小，非特异性因素也有贡献；不得省略这一限定或用于保证个体疗效。",
+      "evidence_sha256": "a91356b9daee4647ff4c12d86b60a64d68a47852a6aae39ef5f690fa94eaf501"
+    },
+    {
+      "source_id": "PMID_22432746",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "acute_sore_throat"
+      ],
+      "diagnosis_keywords": [
+        "acute sore throat",
+        "acute pharyngitis",
+        "sore throat symptom treatment",
+        "急性咽痛",
+        "急性咽炎",
+        "急性咽喉疼痛"
+      ],
+      "treatment_stages": [
+        "conservative"
+      ],
+      "source_type": "practice_guideline",
+      "title": "Guideline for the management of acute sore throat.",
+      "citation": "ESCMID Sore Throat Guideline Group; Pelucchi C, et al. Clin Microbiol Infect. 2012;18 Suppl 1:1-28. doi: 10.1111/j.1469-0691.2012.03766.x.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22432746/",
+      "published": "2012 Apr",
+      "pmid": "22432746",
+      "source_locator": "PubMed abstract, treatment paragraph.",
+      "evidence_text": "There is inconsistent evidence of herbal treatments and acupuncture as treatments for sore throat.",
+      "applicability_note": "急性咽痛指南仅指出草药与针灸治疗证据不一致，未形成支持或反对的明确推荐。不得将其改写为有效、无效或安全保证，也不能替代链球菌评估及有指征时的抗菌治疗。",
+      "evidence_sha256": "604fbf9a718013b977b510d4c17ec6e98fd44bb46ea92690a5674d61820522d9"
+    },
+    {
+      "source_id": "PMID_28429142",
+      "domain": "acupuncture",
+      "diagnosis_groups": [
+        "recent_onset_low_back_pain",
+        "lumbar_radiculopathy"
+      ],
+      "diagnosis_keywords": [
+        "recent onset low back pain",
+        "non-specific low back pain less than 12 weeks",
+        "lumbar radiculopathy",
+        "新发腰痛",
+        "非特异性腰痛",
+        "腰椎神经根病",
+        "腰椎神经根性疼痛"
+      ],
+      "treatment_stages": [
+        "conservative"
+      ],
+      "source_type": "practice_guideline",
+      "title": "National Clinical Guidelines for non-surgical treatment of patients with recent onset low back pain or lumbar radiculopathy.",
+      "citation": "Stochkendahl MJ, et al. Eur Spine J. 2018;27(1):60-75. doi: 10.1007/s00586-017-5099-2.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28429142/",
+      "published": "2018 Jan",
+      "pmid": "28429142",
+      "source_locator": "PubMed abstract, RESULTS through CONCLUSION (continuous excerpt).",
+      "evidence_text": "Management of LBP and LR should include information about prognosis, warning signs, and advise to remain active. If treatment is needed, the guidelines suggest using patient education, different types of supervised exercise, and manual therapy. The guidelines recommend against acupuncture, routine use of imaging, targeted treatment, extraforaminal glucocorticoid injection, paracetamol, NSAIDs, and opioids. CONCLUSION: Recommendations are based on low to moderate quality evidence or on consensus, but are well aligned with recommendations from international guidelines.",
+      "applicability_note": "丹麦指南范围为新发（少于12周）非特异性腰痛和腰椎神经根病的非手术治疗，明确不推荐针灸；推荐基于低至中等质量证据或共识。不得外推至慢性腰痛，且与其他指南存在差异时应呈现地区、病程和证据差异而非统一疗效结论。",
+      "evidence_sha256": "c263a3f7f307b0a4b69317591cf8b24b9b7105899097d3ed5479d0fbd060f506"
+    }
+  ]
+}

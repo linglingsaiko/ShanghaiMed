@@ -1,0 +1,1006 @@
+{
+  "metadata": {
+    "category": "cardiac_surgery",
+    "category_label": "cardiac_surgery",
+    "generated_at": "2026-11-13T14:43:12+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 51,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "32432",
+      "name": "郑景浩",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "各种简单和复杂先天性心脏畸形的手术，以及小儿房间隔缺损、先天性心脏病、先天性主动脉瓣关闭不全、先天性肺动脉狭窄、小儿室间隔缺损、小儿心律失常\u0000等疾病的治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32432/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "34027",
+      "name": "赵东",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "擅长微创或常规治疗各种心脏瓣膜病变、先天性心脏病、冠心病搭桥术、主动脉瘤根治术、卵圆孔未闭封堵及微创房颤射频消融术。",
+      "consult_fee_text": 90,
+      "consult_fee_phone": 110,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34027/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "34030",
+      "name": "孙晓宁",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "冠心病、风湿性心脏瓣膜病及大血管疾病的诊断和手术治疗。特别是微创冠心病搭桥手术、二尖瓣瓣膜返流瓣膜修复或置换、主动脉瓣膜修复置换、风湿性心脏病的外科治疗，以及房颤的外科治疗、升主动脉瘤、心力衰竭的人工心脏辅助治疗，以及房间隔缺损、室间隔缺损、瓦氏窦瘤破裂等先天性心脏病的外科治疗。",
+      "consult_fee_text": 310,
+      "consult_fee_phone": 410,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34030/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "37090",
+      "name": "叶晓峰",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授",
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "微创冠脉搭桥、微创心脏瓣膜手术、介入瓣膜手术、微创房颤手术、微创先天性心脏病手术矫正、微创大血管手术。",
+      "consult_fee_text": 75,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37090/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "34039",
+      "name": "杨守国",
+      "title": "副主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "擅长各类二尖瓣或三尖瓣病变的修复手术，右胸微创手术治疗各类二尖瓣、主动脉瓣、三尖瓣病变以及肿瘤、先心病等。冠心病的冠脉搭桥及心脏移植。",
+      "consult_fee_text": 110,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34039/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "40841",
+      "name": "姜兆磊",
+      "title": "副主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "心房颤动、心脏瓣膜病、冠心病、先心病的微创外科及介入治疗，漏斗胸超微创外科治疗，肺、食管、纵隔疾病的外科治疗。",
+      "consult_fee_text": 30,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40841/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "41478",
+      "name": "唐昊",
+      "title": "副主任医师",
+      "department": "心血管外科",
+      "hospital": "海军军医大学第一附属医院",
+      "hospital_website": "https://www.chhospital.com.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "成人心脏和大血管疾病的外科治疗及常见先天性心脏病的外科治疗，如先天性心脏病、风湿性心脏病、二尖瓣狭窄、室间隔缺损、动脉导管未闭、心脏瓣膜性疾病、主动脉瘤、法络四联症。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/41478/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "378639",
+      "name": "刘欢",
+      "title": "副主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "冠心病、心衰、房间隔缺损、先天性心脏病、主动脉瓣狭窄、室间隔缺损、动脉导管未闭、法络四联症等疾病的外科治疗。",
+      "consult_fee_text": 130,
+      "consult_fee_phone": 110,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/378639/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "451538",
+      "name": "张浩",
+      "title": "副主任医师",
+      "department": "心血管外科",
+      "hospital": "海军军医大学第一附属医院",
+      "hospital_website": "https://www.chhospital.com.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "冠心病、心律失常、先天性心脏病、室上性心律失常、室性心律失常、心房颤动、心力衰竭、心脏瓣膜病的微创外科治疗。",
+      "consult_fee_text": 210,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/451538/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "1131",
+      "name": "孟旭",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "上海市胸科医院",
+      "hospital_website": "https://www.shxkyy.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "享受国务院特殊津贴专家",
+        "博导",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "心脏瓣膜修复手术，重症瓣膜疾病的治疗（如：风湿性心脏瓣膜病、联合瓣膜病变、心脏瓣膜关闭不全、心脏瓣膜损伤等疾病），心脏移植手术等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/1131/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "15051",
+      "name": "张浩",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "诊治先天性心脏病、冠心病、肺动脉口狭窄、肺动脉瓣关闭不全、肺动脉瓣闭锁不全、肺动脉狭窄等疾病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/15051/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "31278",
+      "name": "连锋",
+      "title": "主任医师",
+      "department": "心血管外科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "冠心病、微创瓣膜病、微创先天性心脏病、房颤治疗、大血管疾病、肺动脉栓塞、自体骨髓移植对冠心病的外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31278/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "31279",
+      "name": "徐根兴",
+      "title": "主任医师",
+      "department": "心血管外科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "瓣膜病、冠心病、肥厚性梗阻性心肌病、大动脉瘤、先心病及其他各类心脏病的外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31279/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "31281",
+      "name": "黄日太",
+      "title": "主任医师",
+      "department": "心血管外科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各种心脏病，如冠心病、主动脉夹层、心律失常（房颤）以及心脏瓣膜病的手术以及微创外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31281/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "31282",
+      "name": "汪永义",
+      "title": "主任医师",
+      "department": "心血管外科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "冠脉搭桥、瓣膜成形及置换、先天性心脏病的矫治、大血管外科等手术，以及二尖瓣狭窄、二尖瓣关闭不全、心脏瓣膜病、心脏病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31282/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "34025",
+      "name": "过常发",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "房颤的微创外科治疗，风\u0000湿性瓣膜病的微创手术，及其它瓣膜性疾病(二尖瓣、三尖瓣、主动脉瓣)的微创修复及置换，肥厚性梗阻性心肌病、主动脉根部瘤、冠心病、各种先天性心脏病的外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34025/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "34035",
+      "name": "孙勇新",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "冠心病、心脏瓣膜病、主动脉瘤及主动脉夹层、心律失常的治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34035/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "36230",
+      "name": "李颖则",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "上海市胸科医院",
+      "hospital_website": "https://www.shxkyy.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "享受国务院特殊津贴专家",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "对冠心病、心脏瓣膜病、先天性心脏病、大血管病、心率失常等各种心脏病的诊断和手术治疗均有丰富的经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36230/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "36231",
+      "name": "朱丹",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "上海市胸科医院",
+      "hospital_website": "https://www.shxkyy.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "心脏瓣膜病的外科手术与微创介入治疗。经导管（不开胸）介入治疗：经导管主动脉瓣置换术（TAVR，又称不开胸换瓣、微创换瓣、介入换瓣），用于主动脉瓣狭窄、主动脉瓣关闭不全；经导管二尖瓣钳夹术（TEER，二尖瓣钳夹），用于二尖瓣反流；瓣中瓣手术及二尖瓣、三尖瓣、肺动脉瓣介入治疗；为高龄、高危及不耐受开胸手术的患者提供治疗选择。外科手术：二尖瓣修复成形（瓣膜修复）、主动脉瓣修复与根部重建、微创瓣膜手术、各瓣位瓣膜置换及再次瓣膜置换（换瓣、换瓣膜）；非体外循环冠状动脉搭桥手术（心脏搭桥、不停跳搭桥）；心房颤动（房颤）外科消融；心力衰竭外科治疗（左心室辅助装置 LVAD）；先天性心脏病纠治；主动脉疾病外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36231/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "36738",
+      "name": "肖亦敏",
+      "title": "主任医师",
+      "department": "心脏外科",
+      "hospital": "上海市东方医院",
+      "hospital_website": "https://www.easthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "心脏瓣膜病，冠心病，先心病，主动脉疾病的诊治，房颤外科消融手术。尤其是危重瓣膜病，复杂先心病的外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/36738/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "37089",
+      "name": "陈安清",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各种心外科疾病，包括冠心病、心脏瓣膜病、大血管病(如主动脉疾病)等的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37089/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "38507",
+      "name": "王志农",
+      "title": "主任医师",
+      "department": "心血管外科",
+      "hospital": "海军军医大学第二附属医院",
+      "hospital_website": "https://www.shcz.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "危重心脏瓣膜病外科治疗、微创心脏手术、复杂瓣膜成形、慢性房颤、严重感染性心内膜炎外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38507/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "40831",
+      "name": "丁芳宝",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "心脏瓣膜病、大血管病及冠心病的外科手术，以及肺癌、食管癌、纵隔肿瘤等胸部肿瘤的手术治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40831/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "40833",
+      "name": "鲍春荣",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "微创心脏瓣膜病手术，胸部大血管疾病（主动脉夹层、主动脉瘤）手术，冠状动脉搭挢手术，胸腔镜下微创房颤射频消融术，以及肺结节、肺癌，食管癌，纵隔肿瘤，漏斗胸、鸡胸等胸部疾病的微创手术治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40833/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "40839",
+      "name": "马南",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "房颤的微创外科治疗，心脏瓣膜病的置换和修复手术（包括各种微创切口），冠状动脉搭桥手术，动脉瘤、主动脉夹层的开放和腔内修复治疗。先天性心脏病手术及微创治疗。在瓣膜病，心房颤动及冠心病的诊治和微创外科治疗方面积累了丰富的经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40839/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "41473",
+      "name": "徐志云",
+      "title": "主任医师",
+      "department": "心血管外科",
+      "hospital": "海军军医大学第一附属医院",
+      "hospital_website": "https://www.chhospital.com.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "享受国务院特殊津贴专家",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "心脏瓣膜病、冠心病、大动脉瘤的手术治疗和先心病的外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/41473/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_4218.html"
+    },
+    {
+      "doctor_id": "31892",
+      "name": "刘中民",
+      "title": "主任医师",
+      "department": "心脏外科",
+      "hospital": "上海市东方医院",
+      "hospital_website": "https://www.easthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "长江学者",
+        "教授",
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": null,
+      "specialties": "复杂危重先天性心脏病、风湿性瓣膜病、冠心病、大血管疾病、心衰的诊断和手术治疗，以及人工心脏、辅助循环、心肺移植的临床应用，对胸部肿瘤的诊断和治疗亦有丰富的经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31892/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_42.html"
+    },
+    {
+      "doctor_id": "32433",
+      "name": "张海波",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "新生儿婴幼儿先天性心脏病手术纠治，尤其对各类心脏瓣膜畸形、功能性单心室、大血管错位、法洛四联症、右室双出口、肺动脉瓣闭锁、肺静脉异位引流、肺静脉狭窄、主动脉弓中断、房室间隔缺损、微创先心手术等临床诊治，复杂心内外畸形镶嵌治疗、围术期重要脏器保护、心脏修复材料研究。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32433/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_42.html"
+    },
+    {
+      "doctor_id": "32434",
+      "name": "王顺民",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "各类先天性心脏病外科手\u0000术，包括各类复杂先天性心脏病外科手术，如小儿先天性心脏病、小儿房间隔缺损、小儿室间隔缺损等，以及擅长小儿心律失常、小儿脓胸等心胸外科疾病的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32434/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_42.html"
+    },
+    {
+      "doctor_id": "32435",
+      "name": "严勤",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "治疗复杂的先天性心脏病，包括小儿室间隔缺损、小儿房间隔缺损、先天性二尖瓣关闭不全、小儿心内膜弹力纤维增生症、先天性主动脉瓣关闭不全等疾病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32435/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_42.html"
+    },
+    {
+      "doctor_id": "32431",
+      "name": "徐志伟",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "婴幼儿先心病的外科治疗伴气管狭窄的外科治疗，包括房间隔缺损、二尖瓣狭窄、室间隔缺损、主动脉瘤、法洛四联症、三尖瓣关闭不全、大动脉错位等疾病的治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32431/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "32448",
+      "name": "丁文祥",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "小儿先心病外科治疗，是我国小儿心胸外科创始人和开拓者，开创我国婴幼儿先天性心脏病外科治疗的诸多先例，同\u0000时也是我国小儿心胸外科临床手术完成数量记录的保持者，主刀4000余例手术。除了手术，还自己设计了一整套手术器械，研制成功国产首套小儿体外循环设备。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32448/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "32449",
+      "name": "苏肇伉",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "小儿先天性心脏病的外科治疗，以及小儿普外科疾病的治疗，如小儿房间隔缺损、小儿室间隔缺损、二尖瓣关闭不全、法洛四联症、原发性肺动脉高压、大动脉错位等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32449/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "32451",
+      "name": "史珍英",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "小儿先天性心脏病外科治疗，包括房间隔缺损、二尖瓣狭窄、法洛四联症、三尖瓣关闭不全、主动脉夹层、主动脉瘤等疾病，还比较擅长于围手术期的监护治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32451/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "32456",
+      "name": "付惟定",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A",
+      "specialties": "主要从事小儿先天性心脏病的外科纠治、术后监护及体外循环灌注，研究生期间从事科研工作。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32456/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "32459",
+      "name": "徐卓明",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "小儿先天性心脏病围术期的心功能维护（低心排出量综合征的预见指标与预防策略、心脏骤停的高危因素与心肺复苏的转归），心肺交互关系，肺动脉高压及危象的预防与处理，急性肺损伤的诊治，多脏器衰竭的综合治疗措施等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32459/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "32460",
+      "name": "黄惠民",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "婴幼儿复杂先天性心脏病的体外循环，还比较擅长治疗二尖瓣狭窄、主动脉瘤、法洛四联症、三尖瓣关闭不全、主动脉夹层等多种疾病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32460/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "32466",
+      "name": "王伟",
+      "title": "主任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A",
+      "specialties": "二尖瓣狭窄、主动脉瘤、法洛四联症、三尖瓣关闭不全、主动脉夹层、二尖瓣关闭不全、二尖瓣脱垂综合征、先天性二尖瓣关闭不全、卵圆孔未闭、原发性肺动脉高压、复杂性先天性心脏病，以及心肌桥、肥厚型心肌病、风湿性二尖瓣狭窄等疾病。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32466/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "34023",
+      "name": "王春生",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各种复杂先心纠治术，瓣膜修复与替换术，大血管手术、心脏移植术和冠状动脉搭桥术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34023/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "34026",
+      "name": "洪涛",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "心脏瓣膜手术，每年手术量300例以上。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34026/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "34029",
+      "name": "丁文军",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "开展各种常见心脏大血管手术，尤擅长不停跳冠脉搭桥手术及房颤外科射频消融手术，其中包括部分重症及高龄冠心病病例。参与开展多种临床新技术，包括无支架生物瓣膜植入术、原位心脏移植及心肺联合移植手术、主动脉夹层“象鼻干手术”、全动脉再血管化（TAR）及“不接触技术（No-touch）”治疗冠心病、体外膜肺氧合（ECMO）以及微创心脏手术等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34029/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "34032",
+      "name": "陈昊",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "各种先天性心脏病、风湿性心脏病的外科手术治疗和心脏移植围手术期处理。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34032/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "34037",
+      "name": "赖颢",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "瓣膜病常规/微创修复、置换，冠脉搭桥，心脏肿瘤，先天性心脏病及大血管疾病的外科治疗，尤其擅长各种主动脉疾病(如主动脉瘤，主动脉夹层)的手术及微创介入治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34037/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "34038",
+      "name": "魏来",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "经导管主动脉瓣置换术（TAVI/TAVR）、经导管二尖瓣置换术或成形术（TMVR）、经导管二尖瓣夹合术、胸腔镜辅助微创心脏瓣膜置换或修复术、达芬奇机器人心脏手术、微创冠脉搭桥手术、微创房颤消融手术，以及二尖瓣狭窄、室间隔缺损、动脉导管未闭、三尖瓣关闭不全、主动脉夹层、二尖瓣关闭不全、二尖瓣脱垂综合征、卵圆孔未闭、心肌桥诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34038/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "34043",
+      "name": "陈志强",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "先心病、瓣膜病、冠心病的外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34043/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_758.html"
+    },
+    {
+      "doctor_id": "31894",
+      "name": "范慧敏",
+      "title": "主任医师",
+      "department": "心脏外科",
+      "hospital": "上海市东方医院",
+      "hospital_website": "https://www.easthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "冠心病诊疗，动脉粥样硬化斑块逆转，高血压，糖尿病，肥胖整体治疗，包括非药物治疗，心脏康复等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31894/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_36.html"
+    },
+    {
+      "doctor_id": "34028",
+      "name": "夏利民",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "心脏外科的疾病的外科治疗，特别是冠心病，瓣膜病的外科治疗有深入的研究，并积累了丰富的经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34028/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_36.html"
+    },
+    {
+      "doctor_id": "34031",
+      "name": "刘琛",
+      "title": "主任医师",
+      "department": "心外科",
+      "hospital": "复旦大学附属中山医院",
+      "hospital_website": "https://www.zs-hospital.sh.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博\u0000\u0000士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "瓣膜病、冠心病、先心病和动脉瘤的诊治。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34031/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_36.html"
+    },
+    {
+      "doctor_id": "365709",
+      "name": "孙琦",
+      "title": "主\u0000\u0000任医师",
+      "department": "心胸外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "各类婴幼儿、儿童先天性心脏病的外科手术治疗，包括小儿先天性心脏病、小儿室间隔缺损、小儿心律失常、小儿心肌炎、小儿感染性心内膜炎、小儿房室传导阻滞、小儿房间隔缺损、小儿阵发性室上性心动过速等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 170,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/365709/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "783891",
+      "name": "杨清华",
+      "title": "主治医师",
+      "department": "心脏瓣膜诊疗中心(心外科)",
+      "hospital": "上海市第四人民医院",
+      "hospital_website": "https://www.shdsrmyy.cn/index.html",
+      "hospital_level": "",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": null,
+      "specialties": "二尖瓣脱垂，主动脉瓣狭窄，卵圆孔未闭，伤口感染，二尖瓣关闭不全，主动脉瓣关闭不全，主动脉夹层，二尖瓣狭窄，缺血性心脏病，冠心病",
+      "consult_fee_text": null,
+      "consult_fee_phone": 50,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/783891/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    },
+    {
+      "doctor_id": "31276",
+      "name": "薛松",
+      "title": "主任医\u0000\u0000师",
+      "department": "心血管外科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "博士",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "心脏瓣膜病、冠心病、先天性心脏病、大血管疾病以及心律失常的外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31276/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_26_0.html"
+    }
+  ]
+}

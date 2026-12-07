@@ -1,0 +1,403 @@
+{
+  "metadata": {
+    "category": "urology",
+    "category_label": "泌尿外科",
+    "generated_at": "2026-11-13T10:09:08+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 20,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "31046",
+      "name": "黄吉炜",
+      "title": "主任医师",
+      "department": "泌尿科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肾囊肿、肾肿瘤、肾癌、肾母细胞瘤、盂肿瘤、输尿管囊肿、输尿管肿瘤、肾动脉瘤、肾盂恶性肿瘤等疾病的诊治。",
+      "consult_fee_text": 108,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31046/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "34726",
+      "name": "傅强",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "博导",
+        "教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "各种尿路狭窄及缺损的修复与重建、复杂性泌尿系肿瘤的手术治疗、泌尿微创外科手术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34726/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "34728",
+      "name": "撒应龙",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "骨盆骨折引起的外伤性尿道狭窄、前列腺术后引起的各种并发症、膀胱颈部梗阻、尿道直肠瘘、尿失禁等；还擅长尿道损伤、尿道感染、泌尿系疾病、膀胱恶性肿瘤、泌尿生殖系损伤等的诊治。",
+      "consult_fee_text": 110,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34728/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "35605",
+      "name": "朱一平",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "复旦大学附属肿瘤医院",
+      "hospital_website": "https://www.shca.org.cn/home",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "教授",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "长期从事泌尿男生殖肿瘤的诊断、预防和综合治疗，擅长腹腔镜和达芬奇机器人辅助下膀胱癌根治术，保留性功能的膀胱癌根治术，原位新膀胱术，保膀胱综合治疗。",
+      "consult_fee_text": 38,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35605/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "37736",
+      "name": "王忠",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海交通大学医学院附属第九人民医院",
+      "hospital_website": "https://www.9hospital.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "博导",
+        "教授"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "经尿道钬激光前列腺剜除术、前列腺癌根治术、复杂肾癌根治、膀胱、输尿管癌根治、尿道闭锁或狭窄、尿道下裂、隐匿性阴茎、性功能障碍、阴茎假体植入手术、梗阻性无精症、压力性尿失禁、泌尿系结石。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37736/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "37741",
+      "name": "姚海军",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海交通大学医学院附属第九人民医院",
+      "hospital_website": "https://www.9hospital.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "前列腺增生和前列腺癌的微创及机器人手术以及术后尿失禁和勃起障碍的诊治，阴茎整形（隐匿性阴茎，包皮，阴茎延长增粗，阴茎癌、Paget’s 病）和尿道重建（尿道狭窄，尿道下裂，尿瘘），泌尿系结石（肾结石、输尿管结石）的微创治疗，女性尿失禁，对于肾积水、肾囊肿、肾肿瘤、膀胱癌等疾病的诊疗具有丰富经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37741/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "37745",
+      "name": "陈其",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海交通大学医学院附属第九人民医院",
+      "hospital_website": "https://www.9hospital.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "临床擅长前列腺微创剜除术治疗良性前列腺增生、腹腔镜前列腺癌根治术、前列腺围手术期综合治疗和术后康复治疗、女性尿失禁、女性盆底脏器脱垂的微创治疗、男性前列腺术后尿失禁诊治（真性、压力性）、神经源性膀胱的起搏器治疗、间质膀胱炎、慢性盆腔疼痛等疑难疾病、泌尿系结石（肾结石、输尿管结石）的微创治疗。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37745/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "38469",
+      "name": "高轶",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "前列腺癌、肾积水、前列腺囊肿、膀胱癌、肾上腺肿瘤、肾肿瘤、肾癌的微创手术，尤其擅长机器人和腹腔镜下保留性神经的前列腺癌根治性手术及保留肾单位的肾肿瘤切除术。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38469/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "40796",
+      "name": "\u0000\u0000黄云腾",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博士",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "各种泌尿泌尿系结石、前列腺疾病、肾脏疾病、膀胱肿瘤等疾病的微创腔内治疗。包括输尿管软镜、硬镜碎石术、复杂性肾结石经皮肾镜取石术（如肾鹿角形结石、孤立肾结石、合并顽固感染肾结石、马蹄肾等），以及儿童泌尿系结石、飞行员特殊结石的微创治疗。",
+      "consult_fee_text": 100,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40796/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "40801",
+      "name": "孔良",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "对慢性前列腺炎、男性性功能障碍、射精过快、性欲减退、不育症、性传播疾病及女性排尿异常等的诊治具有丰富的临床经验，尤其擅长常见男科疾病的临床诊治，如阳痿、早泄、男性性功能障碍、慢性前列腺炎、男性不育等疾病具有深入的研究。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40801/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "40806",
+      "name": "白强",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": 11,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "阳痿、早泄、性欲减退、手淫、时间短射精快、射精疼痛、中途疲软、勃起不坚、无法勃起等性功能问题的诊治；包皮过长、包茎等微创手术治疗；对急/慢性前列腺炎、尿频尿急、尿不尽、排尿困难、前列腺疾病、泌尿生殖感染等男科常见病、多发病具有深入的研究和诊治经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40806/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "43571",
+      "name": "凡杰",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": null,
+      "specialties": "肾癌、膀胱癌、肾盂癌、输尿管癌和肾上腺肿瘤的治疗，尤其擅长用微创腹腔镜外科技术治疗肾上腺、肾脏、输尿管、膀胱、前列腺的各种疾病。目前已经开展3015例各种微创手术，包括腹腔镜、输尿管镜、经尿道电切激光和3D腹腔镜等技术。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43571/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "43574",
+      "name": "王翔",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": null,
+      "specialties": "泌尿及男生殖系肿瘤(肾癌、膀胱癌、前列腺癌等)和男科疾病的微创手术和综合治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43574/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "43578",
+      "name": "邱建新",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "肾癌、肾盂输尿管癌、肾囊肿、多囊肾、肾上腺肿瘤的腹腔镜手术和膀胱癌、前列腺疾病、泌尿系结石的微创手术。专长于亲属供肾移植和DCD肾移植，精通各类肾移植手术、腹腔镜供肾切取术和移植后泌尿系肿瘤的微创手术。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43578/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "43588",
+      "name": "鲁军",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [],
+      "fudan_rank": null,
+      "specialties": "肾脏及输尿管各类结石的微创肾镜、输尿管软、硬镜激光、超声碎石、取石术，尤其处理复杂肾结石如鹿角状结石、多发结石、巨大结石有丰富的手术经验。泌尿及男生殖系统感\u0000\u0000染肿瘤等。男性勃起功能障碍、早泄、男性不育症等。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43588/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "43593",
+      "name": "赵福军",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "研究生导师",
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "男科常见疾病：前列腺疾病，包括良性前列腺增生和前列腺癌，擅长经尿道激光前列腺剜除术，腹腔镜前列腺癌根治术及前列腺术后综合管理，如尿失禁和性功能康复。男科系统疾病，包括性功能障碍诊治和康复；男性不育诊治擅长男科显微手术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43593/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "43595",
+      "name": "荆翌峰",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "博导"
+      ],
+      "fudan_rank": null,
+      "specialties": "前列腺疾病的诊治。尤其擅长各种复杂、高难度前列腺增生激光剜除术，机器人和腹腔镜前列腺癌根治术。在前列腺癌早期诊断、前列腺癌根治手术以及晚期前列腺癌的综合治疗方面有丰富的经验。多次受邀在全国会议上进行激光前列腺手术演示，并在世界腔道泌尿外科大会上报告介绍手术经验。每年完成铥激光前列腺增生手术约400例左右，前列腺癌根治手术100例左右。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43595/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "43888",
+      "name": "文伟",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": null,
+      "specialties": "各种类型的尿频尿急尿失禁、微创法治疗各种类型尿失禁、膀胱起搏器的安装和调试、脊髓损伤术后大小便失禁、神经源性膀胱尿道功能障碍的系统治疗、盆底器官脱垂的微创手术治疗、尿动力学检测，以及盆底功能评估、女性性功能障碍、女性泌尿生殖器美形重建。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43888/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "44901",
+      "name": "耿江",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "上海市第十人民医院",
+      "hospital_website": "https://www.shdsyy.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": null,
+      "specialties": "主攻膀胱肿瘤的诊治和前列腺癌的基础研究及临床治疗。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/44901/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    },
+    {
+      "doctor_id": "46751",
+      "name": "夏国伟",
+      "title": "主任医师",
+      "department": "泌尿外科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士",
+        "博士后"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "肾癌、前列腺癌、膀胱癌、肾结石等疾病的诊治。微创手术，如腹腔镜前列腺癌根治术、肾癌肾部分切除术、膀胱癌全膀胱切除术、肾上腺肿瘤切除和经皮肾镜取石术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46751/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_25_0.html"
+    }
+  ]
+}

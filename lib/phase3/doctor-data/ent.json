@@ -1,0 +1,408 @@
+{
+  "metadata": {
+    "category": "ent",
+    "category_label": "ent",
+    "generated_at": "2026-11-13T10:59:44+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 20,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "32552",
+      "name": "李幼瑾",
+      "title": "主任医师",
+      "department": "耳鼻喉口腔颌面外科",
+      "hospital": "上海交通大学医学院附属上海儿童医学中心",
+      "hospital_website": "https://www.scmc.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 480,
+      "academic_titles": [
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "儿童扁桃体肥大、腺样体肥大、喉软化、喉狭窄、气管狭窄等及头颈部肿瘤等上气道梗阻性疾病的精准诊断及微创手术治疗；儿童鼻炎的免疫和中西医结合治疗；小儿先天性耳聋的基因诊断和\u0000\u0000遗传咨询。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/32552/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "34827",
+      "name": "陈正侬",
+      "title": "主任医师",
+      "department": "耳鼻咽喉头颈外科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "长期从事耳、侧颅底疾病的诊治，精于微创人工耳蜗植入术、内镜鼓室成形术、面神经手术及听神经瘤手术等耳科、耳神经外科及颅底外科的各种手术，尤其擅长中耳炎、中耳胆脂瘤、面瘫、眩晕、耳聋的手术治疗以及中耳癌、外耳道癌、颞骨恶性肿瘤、面神经肿瘤、听神经瘤及鼓室球体瘤等耳部肿瘤的功能性手术。",
+      "consult_fee_text": 169,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34827/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "34831",
+      "name": "冯艳梅",
+      "title": "主任医师",
+      "department": "耳鼻咽喉头颈外科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": 180,
+      "academic_titles": [
+        "博导",
+        "博士",
+        "博士后"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "突发性耳聋、神经性耳聋、传导性耳聋、耳鸣、神经性耳鸣的综合治疗，耳石症、耳源性眩晕、梅尼埃病、前庭功能紊乱的精准诊断与前庭康复，中耳炎、外耳道炎、耵聍栓塞等常见耳部疾病的诊疗，听力测试及相关听觉损伤的评估干预，助听器验配(尤其老年患者精细选配)；擅长耳科疾病的多维度联合诊治；包括各类急慢性耳聋及耳鸣，特别擅长突发性聋综合治疗，耳鸣再训练综合治疗，良性阵发性位置性眩晕复位治疗，以及助听器的舒适化精准验配。",
+      "consult_fee_text": 310,
+      "consult_fee_phone": 110,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/34831/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "35365",
+      "name": "张青",
+      "title": "主任医师",
+      "department": "耳鼻喉头颈外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "\u0000擅长：治疗中耳炎、耳鸣、眩晕、梅尼埃病、耳石症、突发性耳聋、鼻炎等疾病。",
+      "consult_fee_text": 210,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35365/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "35877",
+      "name": "王武庆",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "复旦大学附属眼耳鼻喉科医院",
+      "hospital_website": "https://www.fdeent.org/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "耳神经科学，耳聋，眩晕，耳鸣，面瘫，耳显微外科，如颞骨肿瘤，岩尖胆脂瘤，胆固醇肉芽肿，耳硬化，中耳炎、鼓膜穿孔、胆脂瘤、面肌痉挛，中耳积液，中耳听力重建、人工耳蜗植入\u0000，突发性聋，周围性面瘫、血管性（搏动性）耳鸣、半面痉挛、腮腺肿瘤，上半规管裂，前庭导水管扩大，眩晕诊治。",
+      "consult_fee_text": 606,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35877/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "35878",
+      "name": "王德辉",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "复旦大学附属眼耳鼻喉科医院",
+      "hospital_website": "https://www.fdeent.org/",
+      "hospital_level": "三甲",
+      "registration_fee": 500,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "鼻息肉、鼻中隔偏曲、鼻炎、鼻窦炎、过敏性鼻炎的药物及手术治疗；鼻内镜下鼻颅底肿瘤如\u0000\u0000鼻内翻性乳头状瘤、鼻咽纤维血管瘤、嗅沟脑膜瘤、垂体瘤、鼻咽癌的手术治疗；鼻外伤、鼻及鼻窦囊肿的修复手术；鼻眼相关疾病如慢性泪囊炎、外伤后失明、突眼、脑脊液鼻漏的鼻内镜下治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35878/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "35883",
+      "name": "任冬冬",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "复旦大学附属眼耳鼻喉科医院",
+      "hospital_website": "https://www.fdeent.org/",
+      "hospital_level": "三甲",
+      "registration_fee": 180,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "耳显微、耳内镜微创手术和耳神经颅底外科，专注中耳炎个体化治疗，胆脂瘤、耳聋、鼓膜穿孔、眩晕、面瘫等疾病的精准诊断和治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35883/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "35895",
+      "name": "陈泽宇",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "复旦大学附属眼耳鼻喉科医院",
+      "hospital_website": "https://www.fdeent.org/",
+      "hospital_level": "三甲",
+      "registration_fee": 150,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "中耳炎、耳聋、耳鸣、美尼尔、耳石症、胆脂瘤、耳硬化、耳前瘘管、鼻炎、鼻窦炎、腺样体肥大、咽喉炎、扁桃体炎、鼾症等各类耳鼻喉疾病的诊治。尤其擅长：耳显微手术，耳科内镜微创手术，听力重建术，人工耳蜗植入术，前庭性眩晕手术治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35895/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "35903",
+      "name": "程磊",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "复旦大学附属眼耳鼻喉科医院",
+      "hospital_website": "https://www.fdeent.org/",
+      "hospital_level": "三甲",
+      "registration_fee": 180,
+      "academic_titles": [
+        "博士",
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "专注于声带息肉、声带小结、声带囊肿、声带白斑、声带黏连、乳头状瘤、血管瘤、淀粉样变等嗓音疾病的喉显微手术喉癌、下咽癌、扁桃体癌的微创激光手术及中晚期保喉手术、根治性手术与术后带蒂游离皮瓣修复。甲状腺肿瘤、腮腺肿瘤、咽旁间隙肿瘤、舌甲囊肿、鳃裂囊肿、颌下腺肿瘤等头颈部良恶性肿瘤的手术切除。扁桃体肥大、腺样体肥大的手术治疗喉气管狭窄的手术治疗。下咽癌的保喉手术，尤其擅长咽旁间隙肿瘤的内镜下微创手术及喉癌。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35903/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "35927",
+      "name": "王璟",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "复旦大学附属眼耳鼻喉科医院",
+      "hospital_website": "https://www.fdeent.org/",
+      "hospital_level": "三甲",
+      "registration_fee": 580,
+      "academic_titles": [
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "耳鸣、耳聋、分泌性中耳炎、耳源性眩晕、先天性耳前瘘管、中耳炎、耳石症、外耳道炎、腺样体肥大、神经性耳鸣、突发性耳聋、传导性耳聋、神经性耳聋、化脓性中耳炎、慢性中耳炎、急性中耳炎、胆脂瘤、胆脂瘤型中耳炎、中耳胆脂瘤、先天性耳聋、过敏性鼻炎、腺样体肥大等耳鼻喉科常见疾病的诊断和促进功能恢复的治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35927/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "35929",
+      "name": "刘建平",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "复旦大学附属眼耳鼻喉科医院",
+      "hospital_website": "https://www.fdeent.org/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "治疗耳鼻喉科常见病、多发病，致力于中耳炎、中耳畸形、周围性面瘫、耳聋、眩晕等疾病的诊治。擅长耳显微外科，如鼓膜修补术、鼓室成形术、面神经减压术、鼻内窥镜下增殖体刮除+鼓膜置管术、腮腺手术。",
+      "consult_fee_text": 160,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35929/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "35945",
+      "name": "赵可庆",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "复旦大学附属眼耳鼻喉科医院",
+      "hospital_website": "https://www.fdeent.org/",
+      "hospital_level": "三甲",
+      "registration_fee": 1200,
+      "academic_titles": [
+        "博士",
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "鼻炎、鼻窦炎、鼻中隔偏曲、鼻窦囊肿、鼻窦霉菌、小儿腺样体肥大以及鼻腔鼻窦肿瘤的手术及综合治疗。",
+      "consult_fee_text": 209,
+      "consult_fee_phone": 259,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/35945/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "38071",
+      "name": "徐成志",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "复旦大学附属眼耳鼻喉科医院",
+      "hospital_website": "https://www.fdeent.org/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "喉癌、下咽癌、口咽及咽旁间隙肿瘤、甲状腺、腮腺、颌下腺等头颈部良恶性肿瘤的诊治，头颈部鳃裂囊肿及瘘管的诊治，尤其头颈部疾病的美容切口和功能性外科治疗，各类咽喉激光微创手术、小儿及成人鼾症治疗，对鼻炎、鼻窦炎、咽炎、中耳炎、耳聋耳鸣等耳鼻咽喉常见病多发病的诊治有丰富经验。",
+      "consult_fee_text": 310,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38071/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "38603",
+      "name": "廖建春",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "海军军医大学第二附属医院",
+      "hospital_website": "https://www.shcz.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "耳鼻喉科常见疾病的治疗，如中耳炎、鼻炎等，以及经鼻蝶窦鞍区肿瘤切除术、颅面联合进路前中颅底肿瘤切除术及侧颅底手术的解剖及临床治疗等。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38603/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "41648",
+      "name": "郑贵亮",
+      "title": "主任医师",
+      "department": "耳鼻喉头颈外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "耳鼻喉科常见病及疑难病，如耳鸣、耳聋、中耳炎、鼻炎、鼻窦炎、咽炎、咽喉炎、鼾症、腺样体肥大、中耳胆脂瘤、扁桃体肥大、外耳道胆脂瘤、耳源性眩晕、声带息肉、耳石症、梅尼埃病、耳硬化、先天性耳前瘘管等耳鼻喉科疾病。外耳、中耳疾病的显微镜、耳内镜手术；儿童扁桃体、腺样体肥大微创手术；鼻内镜及咽喉内镜下的微创手术；耳源性眩晕疾病的内外科治疗等。鼻内镜、咽喉内镜下鼻息肉、鼻窦炎、声带息肉、会厌囊肿等疾病的微创治疗。",
+      "consult_fee_text": 79,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/41648/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "41653",
+      "name": "张才云",
+      "title": "主任医师",
+      "department": "耳鼻喉科",
+      "hospital": "海军军医大学第一附属医院",
+      "hospital_website": "https://www.chhospital.com.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "副教授",
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "耳鼻喉科常见病及头颈部肿瘤的诊断和手术治疗，如鼻出血、鼻中隔偏曲、鼻咽癌、喉癌、口咽癌、咽喉癌、下咽癌及甲状腺癌等。",
+      "consult_fee_text": 109,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/41653/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "42904",
+      "name": "余少卿",
+      "title": "主任医师",
+      "department": "耳鼻咽喉头颈外科",
+      "hospital": "上海市同济医院",
+      "hospital_website": "https://www.tongjihospital.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博导",
+        "教授",
+        "博士后"
+      ],
+      "fudan_rank": null,
+      "specialties": "鼻炎、鼻微创外科、鼻整形外科）鼻整形修复、脑脊液漏修补、视神经减压、中耳炎、耳显微外科、耳部整形外科等。",
+      "consult_fee_text": 70,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/42904/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "43130",
+      "name": "李晓艳",
+      "title": "主任医师",
+      "department": "耳鼻咽喉头颈外科",
+      "hospital": "上海市儿童医院",
+      "hospital_website": "https://www.shchildren.com.cn/default.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 800,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "头颈部先天性及后天性疾病的手术治疗(囊肿、瘘管及良恶性肿瘤)包括鳃裂瘘管、甲状舌管囊肿瘘管、胸壁瘘管、鳃裂囊肿、梨状窝瘘、颈部瘘管、鳃裂畸形、先天性耳前瘘管、耳瘘、会厌囊肿、咽血管瘤、鼻血管瘤、鼻咽纤维血管瘤、淋巴管瘤血管瘤；咽喉气道疾病的诊治与精准干预(喉软化、咽喉气管狭窄、喉裂、声带麻痹、先天性喉蹼、先天性喉喘鸣)；电子耳蜗植入、骨导助听装置植入等听觉植入手术；腺样体肥大、扁桃体肥大、咽扁桃体肥大、过敏性鼻炎、鼻窦炎、鼻息肉的规范化诊疗；各型中耳炎、鼓膜穿孔、各型耳聋、耳部肿瘤的耳科及听力障碍综合诊疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43130/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "43870",
+      "name": "李克勇",
+      "title": "主任医师",
+      "department": "耳鼻咽喉-头颈外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 20,
+      "academic_titles": [
+        "教授",
+        "博导",
+        "博士"
+      ],
+      "fudan_rank": null,
+      "specialties": "鼻炎、鼻息肉、鼻窦炎；鼾症、咽炎、咽喉炎、腺样体肥大、声带息肉、耳聋耳鸣、听力下降、眩晕、美尼尔等耳鼻喉疾病的诊治；特别对鼻腔肿瘤的外科治疗，对中耳炎、中耳胆脂瘤等中、内耳疾病的治疗有很深的造诣，尤其是在保留和提高听力的耳科显微技术、人工听骨链重建手术、中内耳肿瘤手术更为精通。曾参与国内第一例澳大利亚22号人工耳蜗植入手术及康复过程。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43870/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    },
+    {
+      "doctor_id": "43881",
+      "name": "赵宁军",
+      "title": "主任医师",
+      "department": "耳鼻咽喉-头颈外科",
+      "hospital": "上海市第一人民医院",
+      "hospital_website": "https://www.firsthospital.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": 20,
+      "academic_titles": [],
+      "fudan_rank": null,
+      "specialties": "各类常见耳科疾病、鼻科疾病、咽喉科疾病均有自己的临床治疗之道，对于一些疑难杂症也有一些特别的治疗方法。特别擅长耳鸣、耳聋、中耳炎、眩晕、鼓膜穿孔、鼻炎、鼻窦炎、咽炎、喉炎、鼾症、扁桃体炎、腺样体肥大、声带息肉/小结、会厌囊肿等各类耳鼻咽喉疾病。同时对鼻内窥镜及喉内窥镜诊断和治疗微创技术有较深入的研究。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/43881/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_44_0.html"
+    }
+  ]
+}

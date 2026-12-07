@@ -1,0 +1,367 @@
+{
+  "metadata": {
+    "category": "neurosurgery",
+    "category_label": "neurosurgery",
+    "generated_at": "2026-11-13T10:59:21+08:00",
+    "source": "有来医生（m.youlai.cn）",
+    "city": "上海",
+    "hospital_filter": "三甲",
+    "doctor_count": 18,
+    "fee_unit": "CNY（元）"
+  },
+  "doctors": [
+    {
+      "doctor_id": "31187",
+      "name": "包映晖",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "颅脑肿瘤和脊髓肿瘤的显微手术，脑血管病的微创手术治疗，三叉神经痛和面肌痉挛的锁孔手术，颅脑创伤救治。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/31187/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "33423",
+      "name": "陈鑫",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "上海市第六人民医院",
+      "hospital_website": "https://www.6thhosp.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士",
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "脑肿瘤、椎管内肿瘤及颅内动脉瘤的手术治疗、脑胶质瘤的手术及综合治疗、重型颅脑创伤的救治、脑出血的微创手术治疗。",
+      "consult_fee_text": 40,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/33423/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "37067",
+      "name": "赵卫国",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博士",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "显微神经外科、面肌痉挛、三叉神经痛；脑血管病，如颅内动脉瘤、颈动脉内膜切除；颅底肿瘤，如桥小脑区听神经瘤、脑膜瘤及垂体瘤的显微外科手术，特别是颅神经疾病治疗。",
+      "consult_fee_text": 110,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37067/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "38404",
+      "name": "丁学华",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "海军军医大学第二附属医院",
+      "hospital_website": "https://www.shcz.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "脑肿瘤、脊髓肿瘤、三叉神经痛及面肌痉挛、痉挛性斜颈的显微手术。",
+      "consult_fee_text": 110,
+      "consult_fee_phone": 210,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38404/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "40849",
+      "name": "郑学胜",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "骶管囊肿、腰椎间盘突出症、脊髓拴系、脊柱裂、神经源性膀胱、椎管肿瘤、马尾神经综合征、糖尿病足、面肌痉挛、三叉神经痛、胶质瘤、脑膜瘤、垂体瘤、脑血管狭窄、脑梗塞、颈动脉斑块、动脉瘤、脑血管畸形、脑溢血、颅内血肿、脑外伤、颅骨缺损等。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40849/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "40851",
+      "name": "孙辉",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "研究生导师",
+        "博士后"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "本学科是上海交通大学医学院以及新华医院的重点学科。我们在以下方向具有领先地位：1. 脑血管病早期诊断和微创治疗，包括：慢性脑缺血、急性脑梗、脑血管狭窄、脑出血、脑动脉瘤、脑血管畸形。我们通过多模态影像技术进行早期诊断和早期干预，避免病情加重恶化。同时我们应用现代介入治疗方法，无需开颅，即可治疗绝大部分脑血管病。2. 三叉神经痛微创治疗：采用最新的球囊压迫技术，无需开颅，避免了开颅手术的风险。创伤小，恢复快，是目前治疗三叉神经痛最先进的技术方法。3. 面肌痉挛微血管减压术。\u0000本团队是华东地区最负盛名的面肌痉挛治疗中心，是上海交通大学颅神经疾病临床诊治中心和世界颅神经疾病外科医师联盟(WNFCND)轮值主席单位，手术例数和有效率位居全国领先。4. 脑肿瘤精准导航辅助下显微手术治疗。包括胶质瘤、脑膜瘤、听神经瘤、垂体瘤、转移瘤等颅内常见肿瘤，通过最新神经导航技术进行精确定位和术前规划，做到精准切除，最大限度保护正常脑功能。手术效果位居业内领先。详情可携带病历资料至门诊咨询。门诊时间：每周一下午 神经外科孙辉主任专家门诊",
+      "consult_fee_text": null,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40851/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "46545",
+      "name": "徐斌",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "研究生导师"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "脑、脊髓的血管性疾病的诊治，包括烟雾病、动脉瘤、脑血管畸形、海绵状血管瘤、硬脑膜动静脉瘘、颈内动脉海绵窦瘘、颈动脉狭窄和各类脊髓血管病，特别擅长高难度的颅内外血管搭桥。",
+      "consult_fee_text": 310,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46545/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "46552",
+      "name": "李士其",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 200,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "神经外科的疑难病症如脑动脉瘤、脑血管畸形、闭合性颅脑损伤、脑胶质瘤、颅内出血、胶质母细胞瘤、鞍区肿瘤的显微外科治疗、脑肿瘤的手术治疗，神经外科常见疾病、垂体瘤的显微外科治疗，尤其是经蝶窦手术入路的垂体腺瘤微创手术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46552/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "46555",
+      "name": "张荣",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "神经外科、微侵袭神经外科及颅底外科疾病。对中枢神经系统畸形及神经系统肿瘤具有丰富经验，尤其对各部位的胶质瘤、脑膜瘤、听神经瘤等都有丰富的治疗经验。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 408,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46555/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "46556",
+      "name": "王恩敏",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "伽玛刀射波刀治疗小型听神经瘤、 脑膜瘤、垂体瘤和脊索瘤术后残留、颅底肿瘤、脑转移瘤、AVM、颈静脉孔区肿瘤，射波刀治疗小型肺癌、肝癌、胰腺癌和脊柱转移瘤等肿瘤。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 310,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46556/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "46558",
+      "name": "车晓明",
+      "title": "主任医师",
+      "department": "神经外科",
+      "hospital": "复旦大学附属华山医院",
+      "hospital_website": "https://www.huashan.org.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": 268,
+      "academic_titles": [
+        "教授",
+        "博导"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "高难度脊髓肿瘤；高难度脑肿瘤如颅底肿瘤、胶质瘤、脑膜瘤；垂体瘤、颅咽管瘤、松果体区、脑室、脑干、小脑肿瘤；三叉及听神经、颈静脉孔肿瘤；脊柱疾病如各种椎间盘突出、椎管狭窄，颅颈交界畸形的手术。",
+      "consult_fee_text": null,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/46558/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "37196",
+      "name": "占世坤",
+      "title": "副主任医师",
+      "department": "功能神经外科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "帕金森病、肌张力障碍、痉挛性斜颈、脑瘫、偏瘫、截瘫、面肌痉挛、三叉神经痛、舌咽神经痛、精神疾病的外科治疗。",
+      "consult_fee_text": null,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37196/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "37201",
+      "name": "潘宜新",
+      "title": "副主任医师",
+      "department": "功能神经外科",
+      "hospital": "上海交通大学医学院附属瑞金医院",
+      "hospital_website": "https://www.rjh.com.cn/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "帕金森病、肌张力障碍、特发性震颤、强迫症、抑郁症、焦虑症、情感性精神病、精神分裂症、厌食症、面肌痉挛等的立体定向外科治疗；癫痫外科治疗；疼痛外科治疗；颅内及颈髓良恶性肿瘤、脑血管疾病、功能性疾病的伽马刀治疗。",
+      "consult_fee_text": 210,
+      "consult_fee_phone": 160,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/37201/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "38420",
+      "name": "吕立权",
+      "title": "副主任医师",
+      "department": "神经外科",
+      "hospital": "海军军医大学第二附属医院",
+      "hospital_website": "https://www.shcz.com/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授"
+      ],
+      "fudan_rank": "复旦榜A",
+      "specialties": "脑和脊髓肿瘤、骶管囊肿、小脑扁桃体下疝畸形、颅脑创伤和脑血管病、面肌痉挛和三叉神经痛微创手术。",
+      "consult_fee_text": 70,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38420/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "38421",
+      "name": "许政",
+      "title": "副主任医师",
+      "department": "神经外科",
+      "hospital": "上海交通大学医学院附属仁济医院",
+      "hospital_website": "https://www.renji.com/",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++++",
+      "specialties": "脑动静脉畸形、颅内动脉瘤、脑胶质瘤、脑膜瘤、听神经瘤、垂体瘤、头皮血肿、头皮裂伤、头皮撕脱伤、脑积水等神经外科常见疾病的诊断和治疗。",
+      "consult_fee_text": 70,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38421/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "38423",
+      "name": "严勇",
+      "title": "副主任医师",
+      "department": "神经外科",
+      "hospital": "海军军医大学第一附属医院",
+      "hospital_website": "https://www.chhospital.com.cn/index.htm",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "副教授",
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A+++",
+      "specialties": "颅脑脊髓肿瘤和脑血管病的外科治疗以及神经瘤的治疗。",
+      "consult_fee_text": 60,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/38423/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "40858",
+      "name": "杨敏",
+      "title": "副主任医师",
+      "department": "神经外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "各类周围神经疾病的外科治疗：上肢、下肢神经卡压综合征的微创治疗，糖尿病周围神经病变（糖尿病足）的微创治疗，腰椎间盘突出、\u0000\u0000梨状肌综合征微创治疗，周围神经肿瘤手术治疗。各类周围神经减压手术的术中神经监测。",
+      "consult_fee_text": 30,
+      "consult_fee_phone": null,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40858/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    },
+    {
+      "doctor_id": "40927",
+      "name": "赵阳",
+      "title": "副主任医师",
+      "department": "神经外科",
+      "hospital": "上海交通大学医学院附属新华医院",
+      "hospital_website": "https://www.xinhuamed.com.cn/index.html",
+      "hospital_level": "三甲",
+      "registration_fee": null,
+      "academic_titles": [
+        "博士"
+      ],
+      "fudan_rank": "复旦榜A++",
+      "specialties": "小儿神经外科各类疾病的围手术期治疗，掌握显微神经外科和神经内镜诊疗技术，熟悉儿童脑肿瘤的个体化治疗，脑外伤、脑积水、脑炎、脑膜炎、脑瘫、蛛网膜囊肿和颅面畸形的微创手术治疗。",
+      "consult_fee_text": 210,
+      "consult_fee_phone": 360,
+      "doctor_url": "https://m.youlai.cn/yyk/docindex/40927/",
+      "source_url": "https://m.youlai.cn/doctorrecommendlist_2_24_0.html"
+    }
+  ]
+}

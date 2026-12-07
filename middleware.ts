@@ -121,7 +121,6 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  // Exclude /api/ from Edge Middleware so large uploads bypass the 4.5MB
-  // Edge Function body limit and go straight to the Railway backend via rewrites.
-  matcher: ['/((?!api/).*)'],
+  // Broad matcher; static assets are filtered inside the handler (reliable across Next.js versions)
+  matcher: ['/:path*'],
 }

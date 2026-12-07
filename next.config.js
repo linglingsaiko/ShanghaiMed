@@ -1,20 +1,5 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Rewrite upload endpoint directly to Railway, bypassing the Vercel
-  // Serverless Function (which has a 4.5MB body limit). Edge-level rewrites
-  // stream the request body without buffering, so large multipart uploads
-  // go through cleanly.
-  async rewrites() {
-    const railway = process.env.PHASE3_API_URL;
-    if (!railway) return [];
-    return [
-      {
-        source: '/api/phase3/upload',
-        destination: `${railway}/api/upload`,
-        basePath: false,
-      },
-    ];
-  },
   async headers() {
     return [
       {

@@ -766,7 +766,7 @@ export interface UploadOutcome {
   sessionToken?: string; // 新建会话时返回给 route 设置 cookie
 }
 
-export function storeUploads(
+export async function storeUploads(
   files: UploadFileInput[],
   cookieToken: string | null,
 ): UploadOutcome {

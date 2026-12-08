@@ -38,7 +38,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
   }
 
   const cookieToken = request.cookies.get(SESSION_COOKIE_NAME)?.value ?? null;
-  const outcome = storeUploads(files, cookieToken);
+  const outcome = await storeUploads(files, cookieToken);
 
   const response = NextResponse.json(outcome.body, { status: outcome.status });
   if (outcome.sessionToken) {

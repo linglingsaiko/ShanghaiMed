@@ -177,15 +177,21 @@ export async function chat(
     for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
       let resp: Response;
       try {
-        resp = await fetch(`${provider.url}/chat/completions`, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Authorization: `Bearer ${provider.apiKey}`,
-          },
-          body: JSON.stringify(payload),
-          signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
-        });
+        // Promise.race 强制超时：AbortSignal.timeout 对挂起的 TCP 连接可能不生效（GFW 丢包场景）
+        resp = await Promise.race([
+          fetch(`${provider.url}/chat/completions`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Authorization: `Bearer ${provider.apiKey}`,
+            },
+            body: JSON.stringify(payload),
+            signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+          }),
+          new Promise<never>((_, reject) =>
+            setTimeout(() => reject(new Error(`${modelName} fetch 强制超时`)), REQUEST_TIMEOUT_MS)
+          ),
+        ]);
       } catch {
         lastError = `${modelName} 网络错误`;
         if (attempt < MAX_RETRIES) {

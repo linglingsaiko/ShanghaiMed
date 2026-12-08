@@ -277,9 +277,18 @@ export function getStore(): Phase3Store {
   return g.__medimatch_phase3_store;
 }
 
-/** 启动水合：serverless 冷启动后从 Upstash 把历史数据读入内存（幂等，可重复 await）。 */
-export async function hydrateStore(): Promise<void> {
-  await hydrateAll(getStore());
+/** 启动水合：serverless 冷启动后从 Upstash 把历史数据读入内存。
+ * 幂等：同实例只跑一次（promise 缓存）；失败清标志允许下次请求重试。
+ * 路由入口应 `await hydrateStore()`——保证读命中，且消除水合与并发写的覆盖竞态。 */
+export function hydrateStore(): Promise<void> {
+  const g = globalThis as unknown as { __medimatch_phase3_hydrate?: Promise<void> };
+  if (!g.__medimatch_phase3_hydrate) {
+    g.__medimatch_phase3_hydrate = hydrateAll(getStore()).catch((err) => {
+      g.__medimatch_phase3_hydrate = undefined;
+      console.warn("Upstash initial load failed:", err);
+    });
+  }
+  return g.__medimatch_phase3_hydrate;
 }
 
 /** 差异刷盘：把进程内原地改动的状态（任务进度/报告解锁等）补写到 Upstash。 */
@@ -295,10 +304,6 @@ export async function flushStore(): Promise<void> {
     store.groups.syncToRemote(),
     store.paymentOrders.syncToRemote(),
   ]).then(() => undefined);
-}
-
-function scheduleFlush(): void {
-  void flushStore().catch((err) => console.warn("Upstash sync failed:", err));
 }
 
 // ---------------------------------------------------------------------------
@@ -868,7 +873,12 @@ export async function startAnalysis(params: StartAnalysisParams): Promise<Analyz
     upload.status = "analyzing";
     upload.analysis_task_id = task_id;
   }
-  scheduleFlush();
+  // 202 返回前同步落盘：保证跨实例 status 轮询能读到任务（serverless 多实例无共享内存）。
+  try {
+    await flushStore();
+  } catch (err) {
+    console.warn("Upstash task persist failed:", err);
+  }
 
   const recovery = { report_id, access_code };
   const taskBody = () => ({ ...taskPublic(task), ...recovery });
@@ -922,7 +932,11 @@ export async function executeTask(task: TaskRecord, uploads: StoredUpload[]): Pr
     task.error = err instanceof Error ? err.message : "Analysis failed.";
     task.error_status = 500;
     task.updated_at = Date.now();
-    scheduleFlush();
+    try {
+      await flushStore();
+    } catch (flushErr) {
+      console.warn("Upstash failure persist failed:", flushErr);
+    }
   }
 }
 
@@ -941,6 +955,12 @@ export async function finalizeTaskWithText(task: TaskRecord, text: string): Prom
 
   try {
     update("ocr_recognizing", 25);
+    // 进度落盘：让跨实例 status 轮询看到 processing 状态（而非 404）。
+    try {
+      await flushStore();
+    } catch (err) {
+      console.warn("Upstash progress persist failed:", err);
+    }
     const result = await runAnalysisChain(text, {
       chiefComplaint: task.chief_complaint,
       language: task.language,
@@ -957,14 +977,22 @@ export async function finalizeTaskWithText(task: TaskRecord, text: string): Prom
     // 阶段1 免费直通：完成即解锁完整报告（对齐后端测试邮箱 free_direct）。
     const report = store.reports.get(task.report_id);
     if (report) markReportPaid(report);
-    scheduleFlush();
+    try {
+      await flushStore();
+    } catch (err) {
+      console.warn("Upstash completion persist failed:", err);
+    }
   } catch (err) {
     task.status = "failed";
     task.current_step = "failed";
     task.error = err instanceof Error ? err.message : "Analysis failed.";
     task.error_status = 500;
     task.updated_at = Date.now();
-    scheduleFlush();
+    try {
+      await flushStore();
+    } catch (flushErr) {
+      console.warn("Upstash failure persist failed:", flushErr);
+    }
   }
 }
 

@@ -211,61 +211,26 @@ export async function chat(
         break;
       }
 
-      if (!resp.body) {
-        lastError = `${modelName} 响应无 body`;
-        break;
-      }
-
-      const contentParts: string[] = [];
-      const reasoningParts: string[] = [];
-      let usage: ChatUsage | null = null;
-      let receivedDelta = false;
-
-      const reader = resp.body.getReader();
-      const decoder = new TextDecoder();
-      let buffer = "";
+      // 非流式读取：Promise.race 保护 resp.json() 不挂起
+      let data: Record<string, unknown>;
       try {
-        while (true) {
-          const { done, value } = await reader.read();
-          if (done) break;
-          buffer += decoder.decode(value, { stream: true });
-          const lines = buffer.split("\n");
-          buffer = lines.pop() ?? "";
-          for (const rawLine of lines) {
-            const line = rawLine.trim();
-            if (!line || line.startsWith(":") || !line.startsWith("data:")) continue;
-            const data = line.slice(5).trim();
-            if (!data || data === "[DONE]") continue;
-            try {
-              const chunk = JSON.parse(data);
-              const choices: Array<{ delta?: unknown }> = chunk.choices ?? [];
-              if (!choices.length) {
-                if (chunk.usage) usage = chunk.usage;
-                continue;
-              }
-              const delta = choices[0].delta;
-              if (!delta || typeof delta !== "object") continue;
-              receivedDelta = true;
-              const d = delta as Record<string, unknown>;
-              if (d.content !== undefined) contentParts.push(extractDeltaText(d.content));
-              if (d.reasoning_content !== undefined) reasoningParts.push(extractDeltaText(d.reasoning_content));
-            } catch {
-              // 忽略单个坏行
-            }
-          }
-        }
+        data = await Promise.race([
+          resp.json() as Promise<Record<string, unknown>>,
+          new Promise<never>((_, reject) =>
+            setTimeout(() => reject(new Error(`${modelName} 读取超时`)), REQUEST_TIMEOUT_MS)
+          ),
+        ]);
       } catch {
-        lastError = `${modelName} 流读取中断`;
-        if (attempt < MAX_RETRIES) {
-          await sleep(RETRY_BACKOFF_MS * (attempt + 1));
-          continue;
-        }
+        lastError = `${modelName} 响应读取超时`;
         break;
       }
 
-      const content = contentParts.join("") || reasoningParts.join("");
+      const respChoices = (data.choices ?? []) as Array<{ message?: { content?: string } }>;
+      const content = respChoices[0]?.message?.content ?? "";
+      const usage = (data.usage ?? null) as ChatUsage | null;
+
       if (!content.trim()) {
-        lastError = receivedDelta ? `${modelName} 返回空内容` : `${modelName} 响应格式无效`;
+        lastError = `${modelName} 返回空内容`;
         break;
       }
 
@@ -282,7 +247,7 @@ export async function chat(
         }
       }
 
-      return { content, reasoning: reasoningParts.join(""), model: modelName, usage };
+      return { content, reasoning: "", model: modelName, usage };
     }
   }
   throw new ArkError(stage, `所有 AI 模型均不可用（最后错误：${lastError}）`);

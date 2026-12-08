@@ -1018,11 +1018,19 @@ export async function finalizeTaskWithText(task: TaskRecord, text: string): Prom
     } catch (err) {
       console.warn("Upstash progress persist failed:", err);
     }
-    const result = await runAnalysisChain(text, {
-      chiefComplaint: task.chief_complaint,
-      language: task.language,
-      reportId: task.report_id,
-    });
+    // Promise.race 强制超时：AbortSignal.timeout 对挂起的 TCP 连接可能不生效，
+    // 导致实例被 Vercel 冻结时 task 永远卡 processing。45s 强制失败确保 task 状态可读。
+    const AI_CHAIN_TIMEOUT_MS = 45_000;
+    const result = await Promise.race([
+      runAnalysisChain(text, {
+        chiefComplaint: task.chief_complaint,
+        language: task.language,
+        reportId: task.report_id,
+      }),
+      new Promise<never>((_, reject) =>
+        setTimeout(() => reject(new Error("AI 分析超时（45秒），请稍后重试")), AI_CHAIN_TIMEOUT_MS)
+      ),
+    ]);
 
     task.result = result;
     task.preview = buildFreePreview(result);

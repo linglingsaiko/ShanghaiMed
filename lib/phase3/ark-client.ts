@@ -22,7 +22,9 @@ export type ChatMessage = {
 export type ThinkingLevel = "off" | "low" | "medium" | "high";
 
 export const MODELS = {
-  doubao: "doubao-seed-2-1-pro-260915", // 火山方舟：识别主力
+  // 火山方舟识别主力：Seed-2.1-turbo（3/15 元每百万 tokens，pro 6/30 的一半价；
+  // 同代均衡旗舰，多模态保留，已开通 2026-12-08。回退改回 doubao-seed-2-1-pro-260915 即可）
+  doubao: "doubao-seed-2-1-turbo-260628",
   deepseek: "deepseek-chat", // DeepSeek 官方 API：全链路兜底（响应别名 deepseek-flash）
 } as const;
 
@@ -55,7 +57,7 @@ const STAGE_THINKING: Record<string, ThinkingLevel> = {
 };
 
 // 确认支持 thinking 参数（方舟语法）的模型白名单；DeepSeek 官方 API 不接受该参数。
-const THINKING_SUPPORTED = new Set([MODELS.doubao, "doubao-seed-2-1-pro-260628"]);
+const THINKING_SUPPORTED = new Set([MODELS.doubao, "doubao-seed-2-1-pro-260915", "doubao-seed-2-1-pro-260628"]);
 
 const TEMPERATURE = 0.1;
 const MAX_TOKENS = 8192;

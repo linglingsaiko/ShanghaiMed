@@ -52,9 +52,7 @@ const FindDoctor: React.FC = () => {
         {/* CTA */}
         <div className="text-center">
           <a
-            href="https://wa.me/8613818274110"
-            target="_blank"
-            rel="noopener noreferrer"
+            href={`/medical-records/index_${language}.html`}
             className="inline-flex items-center gap-2 bg-accent text-white px-8 py-4 rounded-full font-semibold hover:bg-accent-600 transition-colors shadow-lg hover:shadow-xl"
           >
             {t('findDoctor.cta')}

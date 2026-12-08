@@ -20,6 +20,7 @@
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 
 import {
+  ensureUploadBytes,
   extractTextFromUpload,
   finalizeTaskWithText,
   findSession,
@@ -303,6 +304,10 @@ export async function confirmMultiPatientGroup(
     .filter((upload): upload is StoredUpload => Boolean(upload));
   if (uploads.length !== group.file_ids.length) {
     return httpError(410, "A source PDF is no longer available.");
+  }
+  // 跨实例场景：水合恢复的 upload 记录不含 bytes，从 Upstash 按需读取。
+  for (const upload of uploads) {
+    await ensureUploadBytes(upload);
   }
 
   // 阶段2 粒度：每文件一页（前端 pdf.js 分页提取留部署阶段）。

@@ -513,6 +513,46 @@ function extractPdfText(bytes: Uint8Array): string {
   return joined;
 }
 
+// ---------------------------------------------------------------------------
+// 上传字节持久化：Vercel serverless 无共享本地磁盘，bytes 独立 key 存 Upstash。
+// 不参与水合（避免冷启动拉全部文件字节）；分析/分组前用 ensureUploadBytes 按需读取。
+// ---------------------------------------------------------------------------
+const UPLOAD_BYTES_TTL_SECONDS = 60 * 60 * 24 * 7; // 7 天，对齐后端临时文件清理周期
+
+async function persistUploadBytes(fileId: string, bytes: Uint8Array): Promise<void> {
+  if (!bytes.byteLength) return;
+  const { client, prefix } = resolveStoreConfig();
+  if (!client) return; // 内存回退模式：上传与分析同实例，无需持久化
+  const b64 = Buffer.from(bytes).toString("base64");
+  try {
+    await client.command(
+      "SET",
+      `${prefix}:upload_bytes:${fileId}`,
+      b64,
+      "EX",
+      String(UPLOAD_BYTES_TTL_SECONDS),
+    );
+  } catch (err) {
+    console.warn("Upload bytes persist failed:", err instanceof Error ? err.message : err);
+  }
+}
+
+export async function ensureUploadBytes(upload: StoredUpload): Promise<void> {
+  if (upload.bytes.byteLength > 0) return;
+  const { client, prefix } = resolveStoreConfig();
+  if (!client) return;
+  try {
+    const raw = (await client.command("GET", `${prefix}:upload_bytes:${upload.file_id}`)) as
+      | string
+      | null;
+    if (typeof raw === "string" && raw.length > 0) {
+      upload.bytes = new Uint8Array(Buffer.from(raw, "base64"));
+    }
+  } catch (err) {
+    console.warn("Upload bytes fetch failed:", err instanceof Error ? err.message : err);
+  }
+}
+
 export function extractTextFromUpload(upload: StoredUpload): string {
   const filename = upload.filename.toLowerCase();
   const contentType = (upload.content_type || "").toLowerCase();
@@ -739,6 +779,7 @@ export function storeUploads(
   const store = getStore();
   const createdIds: string[] = [];
   const responses: Record<string, unknown>[] = [];
+  const bytePersistJobs: Promise<void>[] = [];
 
   for (const file of files) {
     const originalName = (file.filename || "").replace(/\0/g, "").split(/[\\/]/).pop() || "";
@@ -768,6 +809,7 @@ export function storeUploads(
     };
     store.uploads.set(file_id, record);
     createdIds.push(file_id);
+    bytePersistJobs.push(persistUploadBytes(file_id, record.bytes));
     responses.push({
       file_id: record.file_id,
       filename: record.filename,
@@ -776,6 +818,9 @@ export function storeUploads(
       status: record.status,
     });
   }
+
+  // 上传响应前确保字节已持久化（跨实例分析依赖）；失败仅告警不阻塞（极小概率，后续迁移 Vercel Blob）。
+  await Promise.all(bytePersistJobs).catch(() => undefined);
 
   return {
     status: 200,
@@ -915,6 +960,7 @@ export async function executeTask(task: TaskRecord, uploads: StoredUpload[]): Pr
     // 提取文本（阶段1 最小实现；PDF 前端提取在阶段2 接入）。
     const parts: string[] = [];
     for (const upload of uploads) {
+      await ensureUploadBytes(upload); // 跨实例场景：内存无 bytes，从 Upstash 按需读取
       const text = extractTextFromUpload(upload);
       if (text) parts.push(text);
     }

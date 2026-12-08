@@ -1,13 +1,19 @@
-// 火山方舟（Volcano Ark）+ DeepSeek 官方 双平台 OpenAI 兼容客户端 —— 从 Python AIPipeline._chat 迁移。
-// 密钥只从环境变量读取（ARK_API_KEY / DEEPSEEK_API_KEY），禁止落盘。
+// 火山方舟（Volcano Ark）+ DeepSeek 官方 + Google Gemini 三平台 OpenAI 兼容客户端。
+// 密钥只从环境变量读取（ARK_API_KEY / DEEPSEEK_API_KEY / GEMINI_API_KEY），禁止落盘。
 
 const ARK_BASE_URL = process.env.ARK_API_URL || "https://ark.cn-beijing.volces.com/api/v3";
 const ARK_API_KEY = process.env.ARK_API_KEY || "";
 const DEEPSEEK_BASE_URL = "https://api.deepseek.com";
 const DEEPSEEK_API_KEY = process.env.DEEPSEEK_API_KEY || "";
+// Gemini OpenAI 兼容端点：Vercel 海外直连，无跨境问题
+const GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai";
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
 
-// 双平台路由：deepseek 官方模型走 api.deepseek.com，其余（豆包系）走火山方舟。
+// 三平台路由：gemini 走 Google（海外直连），deepseek 走官方 API，其余走火山方舟。
 function providerFor(model: string): { url: string; apiKey: string; label: string } {
+  if (model.startsWith("gemini-")) {
+    return { url: GEMINI_BASE_URL, apiKey: GEMINI_API_KEY, label: "gemini" };
+  }
   if (model.startsWith("deepseek-")) {
     return { url: DEEPSEEK_BASE_URL, apiKey: DEEPSEEK_API_KEY, label: "deepseek" };
   }
@@ -25,22 +31,24 @@ export const MODELS = {
   // 火山方舟识别主力：Seed-2.1-turbo（3/15 元每百万 tokens，pro 6/30 的一半价；
   // 同代均衡旗舰，多模态保留，已开通 2026-12-08。回退改回 doubao-seed-2-1-pro-260915 即可）
   doubao: "doubao-seed-2-1-turbo-260628",
+  // Google Gemini Flash：免费层级，Vercel 海外直连无跨境问题（兜底优先于 DeepSeek）
+  gemini: "gemini-2.5-flash",
   deepseek: "deepseek-chat", // DeepSeek 官方 API：全链路兜底（响应别名 deepseek-flash）
 } as const;
 
 // 模型链（主力 + 兜底）：豆包 → DeepSeek，跨平台故障分离。
 const MODEL_CHAINS: Record<string, string[]> = {
-  ocr_kimi: [MODELS.doubao, MODELS.deepseek],
-  ocr_doubao: [MODELS.doubao, MODELS.deepseek],
-  ocr_integrate: [MODELS.doubao, MODELS.deepseek],
-  timeline_kimi: [MODELS.doubao, MODELS.deepseek],
-  timeline_doubao: [MODELS.doubao, MODELS.deepseek],
-  timeline_integrate: [MODELS.doubao, MODELS.deepseek],
-  report_generate: [MODELS.doubao, MODELS.deepseek],
-  report_v3_generate: [MODELS.doubao, MODELS.deepseek],
-  report_review: [MODELS.doubao, MODELS.deepseek],
-  doctor_search_extract: [MODELS.doubao, MODELS.deepseek],
-  doctor_precise_match: [MODELS.doubao, MODELS.deepseek],
+  ocr_kimi: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  ocr_doubao: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  ocr_integrate: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  timeline_kimi: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  timeline_doubao: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  timeline_integrate: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  report_generate: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  report_v3_generate: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  report_review: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  doctor_search_extract: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
+  doctor_precise_match: [MODELS.doubao, MODELS.gemini, MODELS.deepseek],
 };
 
 // 深度思考档位，对齐 STAGE_THINKING

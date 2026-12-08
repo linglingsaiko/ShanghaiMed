@@ -27,7 +27,11 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     return NextResponse.json({ detail: "Invalid JSON body." }, { status: 400 });
   }
 
-  const wait = request.nextUrl.searchParams.get("wait") !== "false";
+  // wait 默认 false（异步 + 前端轮询 status_url）；同步模式需显式传 body.wait=true 或 ?wait=true
+  // （同步会阻塞响应直至分析完成，AI 链路慢时撞 Cloudflare 60s 网关 → 504）
+  const wait =
+    (typeof body.wait === "boolean" && body.wait) ||
+    request.nextUrl.searchParams.get("wait") === "true";
   const cookieToken = request.cookies.get(SESSION_COOKIE_NAME)?.value ?? null;
 
   const outcome = await startAnalysis({

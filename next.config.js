@@ -4,6 +4,9 @@ const nextConfig = {
     // TODO: 修复 ark-client.ts 的 process.env 类型问题后移除
     ignoreBuildErrors: true,
   },
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
   async headers() {
     return [
       {

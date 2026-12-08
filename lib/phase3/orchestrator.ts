@@ -769,7 +769,7 @@ export interface UploadOutcome {
 export async function storeUploads(
   files: UploadFileInput[],
   cookieToken: string | null,
-): UploadOutcome {
+): Promise<UploadOutcome> {
   if (!files.length) return httpError(400, "At least one file is required.");
   if (files.length > MAX_FILES_PER_BATCH) {
     return httpError(400, `No more than ${MAX_FILES_PER_BATCH} files may be uploaded at once.`);

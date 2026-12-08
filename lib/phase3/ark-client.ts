@@ -63,7 +63,7 @@ const TEMPERATURE = 0.1;
 const MAX_TOKENS = 8192;
 const MAX_RETRIES = 2;
 const RETRY_BACKOFF_MS = 1000;
-const REQUEST_TIMEOUT_MS = 600_000;
+const REQUEST_TIMEOUT_MS = 30_000; // 30 秒：Vercel 60s maxDuration 内 4 stage，单次 AI 调用不能超 30s
 
 export class ArkError extends Error {
   constructor(public stage: string, message: string) {

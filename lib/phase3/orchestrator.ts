@@ -942,10 +942,18 @@ export async function startAnalysis(params: StartAnalysisParams): Promise<Analyz
     return { status: 200, body: taskBody(), sessionToken: isNew ? token : undefined };
   }
 
-  // 后台执行：前端轮询 /status/{task_id}。阶段1 单实例下 fire-and-forget 足够。
-  void executeTask(task, uploads).catch(() => {
+  // 后台执行：前端轮询 /status/{task_id}。Vercel serverless 响应返回后实例冻结，
+  // 必须用 waitUntil 保证后台任务在 maxDuration 内跑完。
+  const bgPromise = executeTask(task, uploads).catch(() => {
     /* executeTask 内部已捕获并写入 task.error */
   });
+  try {
+    const { waitUntil } = require("@vercel/functions") as typeof import("@vercel/functions");
+    waitUntil(bgPromise);
+  } catch {
+    // 本地自测或无 @vercel/functions 时退化为 fire-and-forget
+    void bgPromise;
+  }
 
   return { status: 202, body: taskBody(), sessionToken: isNew ? token : undefined };
 }

@@ -22,7 +22,8 @@
     "remark-html": "^16.0.1",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
-    "showdown": "^2.1.0"
+    "showdown": "^2.1.0",
+    "@vercel/functions": "^1.4.0"
   },
   "devDependencies": {
     "@types/node": "^20.19.41",

@@ -61,9 +61,9 @@ const THINKING_SUPPORTED = new Set([MODELS.doubao, "doubao-seed-2-1-pro-260915",
 
 const TEMPERATURE = 0.1;
 const MAX_TOKENS = 8192;
-const MAX_RETRIES = 2;
+const MAX_RETRIES = 0; // Vercel 60s maxDuration：重试会超时冻结，快速失败换下一个模型
 const RETRY_BACKOFF_MS = 1000;
-const REQUEST_TIMEOUT_MS = 30_000; // 30 秒：Vercel 60s maxDuration 内 4 stage，单次 AI 调用不能超 30s
+const REQUEST_TIMEOUT_MS = 20_000; // 20 秒：4 stage × 2 模型 × 20s = 160s 超限，但正常 5-10s/次；挂起时 20s 快速失败
 
 export class ArkError extends Error {
   constructor(public stage: string, message: string) {

@@ -822,6 +822,14 @@ export async function storeUploads(
   // 上传响应前确保字节已持久化（跨实例分析依赖）；失败仅告警不阻塞（极小概率，后续迁移 Vercel Blob）。
   await Promise.all(bytePersistJobs).catch(() => undefined);
 
+  // 上传的 uploads/sessions 元数据也必须立即落盘——否则 analyze/轮询打到另一实例时
+  // 水合不到 session 和 upload 记录（依赖 analyze 的 flushStore 顺带落盘太脆弱）。
+  try {
+    await flushStore();
+  } catch (err) {
+    console.warn("storeUploads flush failed (non-fatal):", err instanceof Error ? err.message : err);
+  }
+
   return {
     status: 200,
     body: {

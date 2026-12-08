@@ -1050,16 +1050,21 @@ export interface QueryOutcome {
   body: Record<string, unknown>;
 }
 
-export function getTaskStatus(taskId: string, cookieToken: string | null): QueryOutcome {
+export async function getTaskStatus(taskId: string, cookieToken: string | null): Promise<QueryOutcome> {
   const store = getStore();
-  const task = store.tasks.get(taskId);
+  // 水合兜底：内存未命中时从 Upstash 单条 read-through（防冷启动水合失败导致 404）
+  let task = store.tasks.get(taskId);
+  if (!task) task = (await store.tasks.readThrough(taskId)) ?? undefined;
   if (!task) {
-    // 诊断：区分"内存无 task（水合缺失）"与后续 session/report 出口
-    return httpError(404, `Task not found. [diag tasks=${(store.tasks as { data: Map<string, unknown> }).data.size}]`);
+    return httpError(404, `Task not found. [diag tasks=${store.tasks.size}]`);
   }
 
-  const session = findSession(cookieToken);
-  const report = store.reports.get(task.report_id);
+  let session = findSession(cookieToken);
+  if (!session && cookieToken) {
+    session = (await store.sessions.readThrough(cookieToken)) ?? null;
+  }
+  let report = store.reports.get(task.report_id);
+  if (!report) report = (await store.reports.readThrough(task.report_id)) ?? undefined;
   if (!report || !sessionOwnsReport(session, report.report_id)) {
     const diag = `sess=${session ? "hit" : "miss"} rep=${report ? "hit" : "miss"}`;
     return httpError(404, `Task not found. [diag ${diag}]`);

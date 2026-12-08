@@ -163,6 +163,11 @@ export class PersistentMap<T> {
   readonly client: UpstashClient | null;
   private readonly codec: JsonCodec<T>;
 
+  /** 内存中已加载的条目数（诊断用） */
+  get size(): number {
+    return this.data.size;
+  }
+
   constructor(
     table: string,
     codec: JsonCodec<T>,

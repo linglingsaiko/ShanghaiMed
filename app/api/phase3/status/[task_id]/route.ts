@@ -16,6 +16,6 @@ export async function GET(
   await hydrateStore(); // serverless 冷启动水合：跨实例读命中
   const taskId = context.params.task_id;
   const cookieToken = request.cookies.get(SESSION_COOKIE_NAME)?.value ?? null;
-  const outcome = getTaskStatus(taskId, cookieToken);
+  const outcome = await getTaskStatus(taskId, cookieToken);
   return NextResponse.json(outcome.body, { status: outcome.status });
 }

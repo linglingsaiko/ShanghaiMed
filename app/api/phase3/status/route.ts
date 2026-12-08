@@ -16,6 +16,6 @@ export async function GET(request: NextRequest): Promise<NextResponse> {
     return NextResponse.json({ detail: "task_id is required." }, { status: 400 });
   }
   const cookieToken = request.cookies.get(SESSION_COOKIE_NAME)?.value ?? null;
-  const outcome = getTaskStatus(taskId, cookieToken);
+  const outcome = await getTaskStatus(taskId, cookieToken);
   return NextResponse.json(outcome.body, { status: outcome.status });
 }

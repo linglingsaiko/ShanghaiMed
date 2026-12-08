@@ -225,9 +225,9 @@ export async function chat(
         break;
       }
 
-      const respChoices = (data.choices ?? []) as Array<{ message?: { content?: string } }>;
+      const respChoices = (data.choices ?? []) as unknown as Array<{ message?: { content?: string } }>;
       const content = respChoices[0]?.message?.content ?? "";
-      const usage = (data.usage ?? null) as ChatUsage | null;
+      const usage = (data.usage ?? null) as unknown as ChatUsage | null;
 
       if (!content.trim()) {
         lastError = `${modelName} 返回空内容`;

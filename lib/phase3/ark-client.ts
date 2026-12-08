@@ -1,8 +1,18 @@
-// 火山方舟（Volcano Ark）OpenAI 兼容客户端 —— 从 Python AIPipeline._chat 迁移。
-// 密钥只从环境变量读取（ARK_API_KEY），禁止落盘。
+// 火山方舟（Volcano Ark）+ DeepSeek 官方 双平台 OpenAI 兼容客户端 —— 从 Python AIPipeline._chat 迁移。
+// 密钥只从环境变量读取（ARK_API_KEY / DEEPSEEK_API_KEY），禁止落盘。
 
 const ARK_BASE_URL = process.env.ARK_API_URL || "https://ark.cn-beijing.volces.com/api/v3";
 const ARK_API_KEY = process.env.ARK_API_KEY || "";
+const DEEPSEEK_BASE_URL = "https://api.deepseek.com";
+const DEEPSEEK_API_KEY = process.env.DEEPSEEK_API_KEY || "";
+
+// 双平台路由：deepseek 官方模型走 api.deepseek.com，其余（豆包系）走火山方舟。
+function providerFor(model: string): { url: string; apiKey: string; label: string } {
+  if (model.startsWith("deepseek-")) {
+    return { url: DEEPSEEK_BASE_URL, apiKey: DEEPSEEK_API_KEY, label: "deepseek" };
+  }
+  return { url: ARK_BASE_URL, apiKey: ARK_API_KEY, label: "ark" };
+}
 
 export type ChatMessage = {
   role: "system" | "user" | "assistant";
@@ -12,26 +22,23 @@ export type ChatMessage = {
 export type ThinkingLevel = "off" | "low" | "medium" | "high";
 
 export const MODELS = {
-  doubao: "doubao-seed-2-1-pro-260915",
-  glm: "glm-5-2-260617",
-  glmFlash: "glm-5-3-flash-260828",
-  deepseek: "deepseek-v4-1-flash-261017",
-  kimi: "kimi-k3-1-pro-261024",
+  doubao: "doubao-seed-2-1-pro-260915", // 火山方舟：识别主力
+  deepseek: "deepseek-chat", // DeepSeek 官方 API：全链路兜底（响应别名 deepseek-flash）
 } as const;
 
-// 模型链（主力 + 备选），对齐 config.py MODEL_CHAINS
+// 模型链（主力 + 兜底）：豆包 → DeepSeek，跨平台故障分离。
 const MODEL_CHAINS: Record<string, string[]> = {
-  ocr_kimi: [MODELS.doubao, MODELS.glmFlash],
-  ocr_doubao: [MODELS.doubao, MODELS.glmFlash],
-  ocr_integrate: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
-  timeline_kimi: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
-  timeline_doubao: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
-  timeline_integrate: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
-  report_generate: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
-  report_v3_generate: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
-  report_review: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
-  doctor_search_extract: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
-  doctor_precise_match: [MODELS.glm, MODELS.glmFlash, MODELS.deepseek],
+  ocr_kimi: [MODELS.doubao, MODELS.deepseek],
+  ocr_doubao: [MODELS.doubao, MODELS.deepseek],
+  ocr_integrate: [MODELS.doubao, MODELS.deepseek],
+  timeline_kimi: [MODELS.doubao, MODELS.deepseek],
+  timeline_doubao: [MODELS.doubao, MODELS.deepseek],
+  timeline_integrate: [MODELS.doubao, MODELS.deepseek],
+  report_generate: [MODELS.doubao, MODELS.deepseek],
+  report_v3_generate: [MODELS.doubao, MODELS.deepseek],
+  report_review: [MODELS.doubao, MODELS.deepseek],
+  doctor_search_extract: [MODELS.doubao, MODELS.deepseek],
+  doctor_precise_match: [MODELS.doubao, MODELS.deepseek],
 };
 
 // 深度思考档位，对齐 STAGE_THINKING
@@ -47,8 +54,8 @@ const STAGE_THINKING: Record<string, ThinkingLevel> = {
   doctor_precise_match: "medium",
 };
 
-// 确认支持 thinking 参数的模型白名单（对齐 THINKING_SUPPORTED_MODELS）
-const THINKING_SUPPORTED = new Set([MODELS.doubao, "doubao-seed-2-1-pro-260628", MODELS.glm]);
+// 确认支持 thinking 参数（方舟语法）的模型白名单；DeepSeek 官方 API 不接受该参数。
+const THINKING_SUPPORTED = new Set([MODELS.doubao, "doubao-seed-2-1-pro-260628"]);
 
 const TEMPERATURE = 0.1;
 const MAX_TOKENS = 8192;
@@ -134,20 +141,24 @@ export async function chat(
   stage: string,
   opts: { requireJSON?: boolean; model?: string } = {}
 ): Promise<ChatResult> {
-  if (!ARK_API_KEY) throw new ArkError(stage, "ARK_API_KEY 未配置");
-  const chain = MODEL_CHAINS[stage] ?? [opts.model ?? MODELS.glm];
+  if (!ARK_API_KEY && !DEEPSEEK_API_KEY) {
+    throw new ArkError(stage, "ARK_API_KEY / DEEPSEEK_API_KEY 均未配置");
+  }
+  const chain = MODEL_CHAINS[stage] ?? [opts.model ?? MODELS.deepseek];
 
   let lastError = "";
   for (const modelName of chain) {
-    const temp = modelName.toLowerCase().includes("kimi") ? 1 : TEMPERATURE;
-    let maxTokens = MAX_TOKENS;
-    if (modelName.toLowerCase().includes("glm")) maxTokens = Math.max(maxTokens, 16384);
+    const provider = providerFor(modelName);
+    if (!provider.apiKey) {
+      lastError = `${modelName}（${provider.label}）API key 未配置`;
+      continue; // 该 provider 未配置，直接尝试链内下一个模型
+    }
 
     const payload: Record<string, unknown> = {
       model: modelName,
       messages,
-      temperature: temp,
-      max_tokens: maxTokens,
+      temperature: TEMPERATURE,
+      max_tokens: MAX_TOKENS,
       stream: true,
       stream_options: { include_usage: true },
       ...thinkingParam(modelName, stage),
@@ -156,11 +167,11 @@ export async function chat(
     for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
       let resp: Response;
       try {
-        resp = await fetch(`${ARK_BASE_URL}/chat/completions`, {
+        resp = await fetch(`${provider.url}/chat/completions`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
-            Authorization: `Bearer ${ARK_API_KEY}`,
+            Authorization: `Bearer ${provider.apiKey}`,
           },
           body: JSON.stringify(payload),
           signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),

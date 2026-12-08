@@ -418,28 +418,89 @@ function extractPdfTextOperators(content: string): string {
   return out.join(" ");
 }
 
+// ASCII85Decode：PDF 打印安全编码（reportlab、部分 Word 导出常用 [/ASCII85Decode /FlateDecode] 组合）。
+function ascii85Decode(input: string): Buffer {
+  const out: number[] = [];
+  let group: number[] = [];
+  for (let i = 0; i < input.length; i++) {
+    const c = input[i];
+    if (c === "~" && input[i + 1] === ">") break; // EOD
+    if (c === "z" && group.length === 0) {
+      out.push(0, 0, 0, 0);
+      continue;
+    }
+    const v = c.charCodeAt(0) - 33;
+    if (v < 0 || v > 84) continue; // 跳过空白与非法字符
+    group.push(v);
+    if (group.length === 5) {
+      let val = 0;
+      for (const g of group) val = val * 85 + g;
+      out.push((val >>> 24) & 0xff, (val >>> 16) & 0xff, (val >>> 8) & 0xff, val & 0xff);
+      group = [];
+    }
+  }
+  if (group.length > 1) {
+    // 组内不足 5 个：'u'(84) 填充后按实际字节输出。
+    const n = group.length;
+    while (group.length < 5) group.push(84);
+    let val = 0;
+    for (const g of group) val = val * 85 + g;
+    const bytes = [(val >>> 24) & 0xff, (val >>> 16) & 0xff, (val >>> 8) & 0xff, val & 0xff];
+    out.push(...bytes.slice(0, n - 1));
+  }
+  return Buffer.from(out);
+}
+
+// 解析流字典 /Filter 声明（数组或单个名称）。
+function parseStreamFilters(dict: string): string[] {
+  if (!dict) return [];
+  const m = dict.match(/\/Filter\s*(\[([^\]]*)\]|\/(\w+))/);
+  if (!m) return [];
+  if (m[2] !== undefined) {
+    return [...m[2].matchAll(/\/(\w+)/g)].map((x) => x[1]);
+  }
+  return m[3] ? [m[3]] : [];
+}
+
 function extractPdfText(bytes: Uint8Array): string {
   const raw = new TextDecoder("latin1").decode(bytes);
-  const chunks: string[] = [];
-  const streamRe = /stream\r?\n([\s\S]*?)endstream/g;
+  const texts: string[] = [];
+  // 带流字典匹配：/Filter 决定解码链；lookahead 防止跨对象错配。
+  const streamRe = /(<<(?:(?!>>)[\s\S]){0,600}>>)?[\s]{0,10}stream\r?\n([\s\S]*?)endstream/g;
   let m: RegExpExecArray | null;
   while ((m = streamRe.exec(raw)) !== null) {
-    let content = m[1];
+    const dict = m[1] || "";
+    let content = m[2];
     if (content.startsWith("\r\n")) content = content.slice(2);
     else if (content.startsWith("\n")) content = content.slice(1);
-    chunks.push(content);
-  }
-  const texts: string[] = [];
-  for (const chunk of chunks) {
-    let decoded = chunk;
-    try {
-      // 压缩流（FlateDecode）解压；失败则按未压缩处理。
-      const inflated = inflateSync(Buffer.from(chunk, "latin1"));
-      decoded = new TextDecoder("latin1").decode(inflated);
-    } catch {
-      // 非压缩内容流，保持原样。
+    const filters = parseStreamFilters(dict);
+    let buf: Buffer<ArrayBufferLike> = Buffer.from(content, "latin1");
+    let decoded: string | null = null;
+    if (filters.length === 0) {
+      // 无声明：先试 inflate（兼容仅 Flate 的流），失败按未压缩处理。
+      try {
+        decoded = new TextDecoder("latin1").decode(inflateSync(buf));
+      } catch {
+        decoded = content;
+      }
+    } else {
+      let ok = true;
+      for (const f of filters) {
+        try {
+          if (f === "ASCII85Decode") buf = ascii85Decode(buf.toString("latin1"));
+          else if (f === "FlateDecode") buf = inflateSync(buf);
+          else {
+            ok = false; // 不认识的 filter（LZW/CCITT/DCT 等），放弃该流。
+            break;
+          }
+        } catch {
+          ok = false;
+          break;
+        }
+      }
+      if (ok) decoded = new TextDecoder("latin1").decode(buf);
     }
-    texts.push(extractPdfTextOperators(decoded));
+    if (decoded) texts.push(extractPdfTextOperators(decoded));
   }
   // 顶层未放进 stream 的文本（部分 PDF 不压缩）。
   texts.push(extractPdfTextOperators(raw));

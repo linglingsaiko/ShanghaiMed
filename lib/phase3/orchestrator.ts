@@ -23,6 +23,7 @@
 
 import { randomUUID } from "node:crypto";
 import { inflateSync } from "node:zlib";
+import { waitUntil } from "@vercel/functions";
 
 import { recognizeMedicalText } from "./recognize";
 import { buildTimeline } from "./timeline";
@@ -947,13 +948,7 @@ export async function startAnalysis(params: StartAnalysisParams): Promise<Analyz
   const bgPromise = executeTask(task, uploads).catch(() => {
     /* executeTask 内部已捕获并写入 task.error */
   });
-  try {
-    const { waitUntil } = require("@vercel/functions") as typeof import("@vercel/functions");
-    waitUntil(bgPromise);
-  } catch {
-    // 本地自测或无 @vercel/functions 时退化为 fire-and-forget
-    void bgPromise;
-  }
+  waitUntil(bgPromise);
 
   return { status: 202, body: taskBody(), sessionToken: isNew ? token : undefined };
 }

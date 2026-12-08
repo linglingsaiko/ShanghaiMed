@@ -1053,12 +1053,16 @@ export interface QueryOutcome {
 export function getTaskStatus(taskId: string, cookieToken: string | null): QueryOutcome {
   const store = getStore();
   const task = store.tasks.get(taskId);
-  if (!task) return httpError(404, "Task not found.");
+  if (!task) {
+    // 诊断：区分"内存无 task（水合缺失）"与后续 session/report 出口
+    return httpError(404, `Task not found. [diag tasks=${(store.tasks as { data: Map<string, unknown> }).data.size}]`);
+  }
 
   const session = findSession(cookieToken);
   const report = store.reports.get(task.report_id);
   if (!report || !sessionOwnsReport(session, report.report_id)) {
-    return httpError(404, "Task not found.");
+    const diag = `sess=${session ? "hit" : "miss"} rep=${report ? "hit" : "miss"}`;
+    return httpError(404, `Task not found. [diag ${diag}]`);
   }
 
   return {

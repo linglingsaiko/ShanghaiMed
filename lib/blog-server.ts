@@ -244,6 +244,7 @@ export function getSortedPosts(lang?: string): BlogPost[] {
         scheduledDate: matterResult.data.scheduledDate,
         views: matterResult.data.views || 0,
         featured: matterResult.data.featured || false,
+        faq: matterResult.data.faq || [],
       } as BlogPost
       
       return lang && lang !== 'en' ? applyLangOverride(post, id, lang) : post

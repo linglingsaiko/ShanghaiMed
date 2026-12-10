@@ -1,5 +1,5 @@
 {
-  "functions": {
-    "regions": ["sin1"]
-  }
+  "regions": [
+    "sin1"
+  ]
 }

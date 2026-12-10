@@ -1,7 +1,7 @@
 ---
 title: "How to Verify a Medical Travel Facilitator (Including Us): A 5-Step Due Diligence Guide"
 slug: how-to-verify-a-medical-travel-agency
-excerpt: "Before paying any deposit or booking treatment through a medical travel facilitator, do these five checks. We show you exactly how to verify ShanghaiMed — and any other facilitator you are considering."
+excerpt: "Before paying anything or booking treatment through a medical travel facilitator, do these five checks. We show you exactly how to verify ShanghaiMed — and any other facilitator you are considering."
 category: medical-tourism
 tags:
   - 'medical tourism safety'
@@ -81,7 +81,7 @@ Hospitals are responsible for clinical care. The level of non-clinical support a
 
 We do not publish a fixed roster of doctors on this website, because **the right specialist depends on your specific condition** — not every neurosurgeon is right for your specific neurosurgical case, and we match you individually after reviewing your records.
 
-What we do commit to, in writing before you pay any deposit:
+What we do commit to, in writing before you pay anything:
 - You receive your treating doctor's **full name, professional title, hospital affiliation, and credentials**
 - We prioritise recommending specialists at the level of **Professor or Department Chair physician (科室主任医师)** at Grade 3A hospitals
 - You can — and are encouraged to — look up the doctor on the hospital's official website, on research databases like [PubMed](https://pubmed.ncbi.nlm.nih.gov), or by calling the hospital's international department to confirm the doctor's affiliation and appointment availability
@@ -95,7 +95,7 @@ Medical travel costs fall into two categories: **clinic/hospital fees** and **co
 **How we handle it:**
 - Hospital and clinical fees are always **paid directly to the treating hospital** at the hospital's own rates. We do not collect, hold, or mark up medical fees, and we earn no commission from hospitals.
 - Our concierge fees are published on our Pricing page — from a free initial online consultation via WhatsApp, to $50/hour standalone hospital escort, to packaged concierge from $500–$1,650 depending on your needs. There are no hidden markups on hospital bills.
-- Before you pay any deposit, you receive a **written, itemised treatment plan and cost estimate** covering: concierge fees, estimated hospital charges, interpretation costs, accommodation estimates, and any known additional costs.
+- Before you pay anything, you receive a **written, itemised treatment plan and cost estimate** covering: concierge fees, estimated hospital charges, interpretation costs, accommodation estimates, and any known additional costs.
 
 **Questions to ask any facilitator:**
 - Do you publish your service fees online, or only reveal them after a sales call?
@@ -118,7 +118,7 @@ Things do not always go perfectly, even at excellent hospitals. Flights get dela
 
 ## Step 5: Talk to a real person before you pay
 
-This is the simplest and most telling check. Before paying any deposit, you should be able to communicate with a real coordinator — preferably a medically trained professional, not just a sales agent.
+This is the simplest and most telling check. Before paying anything, you should be able to communicate with a real coordinator — preferably a medically trained professional, not just a sales agent.
 
 **What you can expect from us:**
 - **Free preliminary online consultation via WhatsApp**, provided by a trained coordinator to assess your needs, discuss suitable hospital and doctor options, and explain budget considerations and the process — no payment required, no obligation. This is decision-stage coordination support, not a hospital clinical video consultation; it does not replace a doctor's diagnosis or promise a free personalised clinical treatment plan.

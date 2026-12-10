@@ -1,7 +1,7 @@
 ---
 title: "Medical Tourism Broker vs. Facilitator: What's the Difference and Why It Matters"
 slug: medical-tourism-broker-vs-facilitator
-excerpt: "Both will promise to 'handle everything' for your medical trip abroad. Only one of them is structurally built to be on your side. Here's how to tell them apart — before you pay a deposit."
+excerpt: "Both will promise to 'handle everything' for your medical trip abroad. Only one of them is structurally built to be on your side. Here's how to tell them apart — before you pay anything."
 category: medical-tourism
 tags:
   - 'medical tourism facilitator'
@@ -116,7 +116,7 @@ None of these alone proves bad intent. Two or more together should change your d
 3. **They discourage direct contact with the hospital.** "We'll handle all communication" often means "we don't want you comparing our price to the hospital's."
 4. **Nobody on their team has a clinical background.** Ask who reviews your medical records and what qualifies them to do it.
 5. **They have no physical presence in the destination country.** An operator coordinating Shanghai hospitals from another continent cannot meet you at arrivals or sit with you during a consent discussion.
-6. **Communication quality drops after the deposit.** Test them before paying: ask a detailed question about post-operative follow-up and see how specific the answer is.
+6. **Communication quality drops after payment.** Test them before paying: ask a detailed question about post-operative follow-up and see how specific the answer is.
 7. **The service agreement says nothing about post-treatment support.** What isn't written down will not happen.
 
 ## Four Questions That Reveal the Truth

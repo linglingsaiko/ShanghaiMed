@@ -197,6 +197,7 @@ function applyLangOverride(post: BlogPost, id: string, lang: string): BlogPost {
       readingTime: calculateReadingTime(langMatter.content || ''),
       seoTitle: langMatter.data.seoTitle || post.seoTitle,
       metaDescription: langMatter.data.metaDescription || post.metaDescription,
+      faq: langMatter.data.faq || post.faq,
     } as BlogPost
   } catch {
     return post

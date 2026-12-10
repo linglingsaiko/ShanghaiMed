@@ -95,7 +95,7 @@ export const legalEn: Record<string, LegalDoc> = {
       },
       {
         title: '2. Acceptance of terms',
-        body: ['By accessing https://shanghaimedhealth.com (the "Website") or engaging ShanghaiMed\u2019s services, including payment of any deposit or coordination fee, you agree to be bound by these Terms of Service and our Privacy Policy. If you do not agree, please do not use the Website or our services.'],
+        body: ['By accessing https://shanghaimedhealth.com (the "Website") or engaging ShanghaiMed\u2019s services, including payment of any advance payment or coordination fee, you agree to be bound by these Terms of Service and our Privacy Policy. If you do not agree, please do not use the Website or our services.'],
       },
       {
         title: '3. Our services',
@@ -123,7 +123,7 @@ export const legalEn: Record<string, LegalDoc> = {
         title: '5. Engagement, quotes and payment',
         items: [
           'A written quote and service plan will be provided to you before any payment is due.',
-          'A booking deposit is required to secure appointments and begin coordination. Specific terms, including deposit amounts and applicable conditions, are detailed in your individual service agreement.',
+          'An advance payment is required to secure appointments and begin coordination. Specific terms, including the amount and applicable conditions, are detailed in your individual service agreement.',
           'Coordination fees may be paid by the card payment links or international bank transfer methods we provide. Hospital and clinical fees are paid directly to the treating hospital and are never collected or held by ShanghaiMed.',
           'Invoices are issued by Shanghai Keling Information Technology Co., Ltd. in accordance with Chinese law.',
         ],
@@ -196,8 +196,8 @@ export const legalEn: Record<string, LegalDoc> = {
         ],
         items: [
           'You receive a full treatment plan, hospital recommendation, and itemised cost estimate — before any payment is requested.',
-          'A booking deposit is only required after you review and confirm your plan in writing.',
-          'Your individual service agreement — including deposit amount, scope of services, and specific refund terms — is prepared and signed before any payment is made.',
+          'An advance payment is only required after you review and confirm your plan in writing.',
+          'Your individual service agreement — including the advance payment amount, scope of services, and specific refund terms — is prepared and signed before any payment is made.',
           'Hospital and clinical fees are always paid directly to the treating hospital. ShanghaiMed does not collect or hold medical fees.',
         ],
       },
@@ -210,7 +210,7 @@ export const legalEn: Record<string, LegalDoc> = {
         table: {
           headers: ['Situation', 'Refund approach'],
           rows: [
-            { cells: ['If you cancel before coordination begins', 'The deposit is fully refunded, minus payment-processing fees (typically 2–4%).'] },
+            { cells: ['If you cancel before coordination begins', 'The advance payment is fully refunded, minus payment-processing fees (typically 2–4%).'] },
             { cells: ['If you cancel after coordination begins', 'Actual costs already incurred on your behalf — appointment scheduling, medical-record translation, administrative coordination — are deducted at cost. The remaining balance is refunded, with an itemised breakdown.'] },
             { cells: ['If the hospital declines your case', 'Actual costs incurred up to that point are deducted at cost. The remaining balance is refunded.'] },
             { cells: ['If the treatment plan is found unsuitable', 'Actual costs incurred up to that point are deducted at cost. The remaining balance is refunded.'] },
@@ -234,7 +234,7 @@ export const legalEn: Record<string, LegalDoc> = {
       {
         title: '4. Your individual service agreement governs',
         body: [
-          'The principles above reflect our general approach. Your specific refund terms — including deposit amount, refundable and non-refundable items, timelines, and applicable conditions — are detailed in your individual service agreement.',
+          'The principles above reflect our general approach. Your specific refund terms — including the advance payment amount, refundable and non-refundable items, timelines, and applicable conditions — are detailed in your individual service agreement.',
           'This agreement is:',
         ],
         items: [

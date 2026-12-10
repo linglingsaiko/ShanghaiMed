@@ -19,6 +19,7 @@ export interface BlogPost {
   scheduledDate?: string
   views: number
   featured?: boolean
+  faq?: { q: string; a: string }[]
 }
 
 export interface Category {

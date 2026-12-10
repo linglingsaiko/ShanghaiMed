@@ -28,7 +28,7 @@ export default function FreeConsultationContent() {
 
   const badges = tArr('freeConsultation.badges')
   const badgeFallback = [
-    { title: 'No Payment Required', desc: 'Free consultation, no upfront fees or deposits' },
+    { title: 'No Payment Required', desc: 'Free consultation, no upfront fees or advance payments' },
     { title: 'No Obligation to Purchase', desc: 'Speak with us with zero pressure to book any service' },
     { title: 'Confidential', desc: 'Your medical information stays private and is never shared without consent' },
   ]

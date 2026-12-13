@@ -177,7 +177,35 @@ export default function BlogDetail({ post, previousPost, nextPost }: BlogDetailP
                   dangerouslySetInnerHTML={{ __html: post.htmlContent || '' }}
                 />
               </div>
-              
+
+              {/* Inline CTA — must stay directly after the article body, before any other outbound link */}
+              <div className="mt-8 rounded-xl border-2 border-primary/25 bg-gradient-to-br from-primary/5 to-accent/5 p-6 md:p-8">
+                <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-3">
+                  {language === 'ja' ? '読み終えたら、次にすること' : 'Finished reading? Here is the next step.'}
+                </h3>
+                <p className="text-gray-700 mb-5 leading-relaxed">
+                  {language === 'ja'
+                    ? '実際の診断を抱えているなら、次に必要なのは読み物ではなく、あなた自身の資料を見てもらうことです。症例を送っていただければ、中国への渡航が本当に意味があるか、正直にお伝えします。'
+                    : 'If you are facing an actual diagnosis, the useful next step is not more reading — it is having your own reports reviewed. Send us the file and we will tell you honestly whether traveling to China makes sense for your case.'}
+                </p>
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <a
+                    href={language === 'ja' ? 'https://line.me/ti/p/cD_Ed4GHBM' : 'https://wa.me/8613818274110'}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-lg hover:bg-primary/90 transition-colors"
+                  >
+                    {language === 'ja' ? 'LINEで相談' : t('blog.whatsappConsult')}
+                  </a>
+                  <Link
+                    href={localePath('/free-consultation')}
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-white border-2 border-primary text-primary font-semibold rounded-lg hover:bg-primary/5 transition-colors"
+                  >
+                    {language === 'ja' ? '無料症例相談' : 'Free case review'}
+                  </Link>
+                </div>
+              </div>
+
               <AuthorBio author={post.author} />
               
               {/* Related Research Library callout */}

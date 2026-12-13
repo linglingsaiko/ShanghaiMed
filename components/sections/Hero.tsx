@@ -54,7 +54,7 @@ const Hero: React.FC = () => {
           <div className="mb-4 flex justify-end">
             <Link
               href={localePath('/free-consultation')}
-              className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 border-2 border-white text-white font-semibold text-base md:text-lg rounded-full hover:bg-white hover:text-primary transition-all duration-300 whitespace-nowrap"
+              className="inline-flex items-center gap-2 px-6 py-3 md:px-8 md:py-4 bg-white text-primary font-bold text-base md:text-lg rounded-full shadow-[0_4px_24px_rgba(0,0,0,0.35)] hover:bg-gray-100 hover:shadow-[0_6px_28px_rgba(0,0,0,0.45)] hover:-translate-y-0.5 transition-all duration-300 whitespace-nowrap"
             >
               {t('hero.cta')}
               <ArrowRight className="w-4 h-4 md:w-5 md:h-5" />

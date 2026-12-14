@@ -1,7 +1,7 @@
 ---
 title: "Cara Memverifikasi Fasilitator Perjalanan Medis (Termasuk Kami): Panduan Due Diligence 5 Langkah."
 slug: how-to-verify-a-medical-travel-agency
-excerpt: "Sebelum membayar deposit atau memesan perawatan melalui fasilitator perjalanan medis, lakukan lima pemeriksaan ini. Kami akan menunjukkan kepada Anda cara memverifikasi ShanghaiMed - dan fasilitator lainnya yang Anda pertimbangkan."
+excerpt: "Sebelum membayar apa pun atau memesan perawatan melalui fasilitator perjalanan medis, lakukan lima pemeriksaan ini. Kami akan menunjukkan kepada Anda cara memverifikasi ShanghaiMed - dan fasilitator lainnya yang Anda pertimbangkan."
 category: medical-tourism
 tags:
   - 'medical tourism safety'
@@ -81,7 +81,7 @@ Rumah sakit bertanggung jawab atas perawatan klinis. Tingkat dukungan nonklinis 
 
 Kami tidak mempublikasikan daftar dokter tetap di situs web ini, karena **spesialis yang tepat tergantung pada kondisi spesifik Anda** - tidak semua ahli bedah saraf cocok untuk kasus bedah saraf spesifik Anda, dan kami mencocokkan Anda secara individual setelah meninjau catatan Anda.
 
-Apa yang kami komitmenkan, secara tertulis sebelum Anda membayar deposit apa pun:
+Apa yang kami komitmenkan, secara tertulis sebelum Anda membayar apa pun:
 - Anda menerima **nama lengkap, gelar profesional, afiliasi rumah sakit, dan kredensial** dari dokter yang merawat Anda
 - Kami memprioritaskan merekomendasikan spesialis di tingkat **Profesor atau Ketua Departemen Dokter (科室主任医师)** di rumah sakit Kelas 3A
 - Anda dapat - dan didorong untuk - mencari dokter tersebut di situs web resmi rumah sakit, di database penelitian seperti [PubMed](https://pubmed.ncbi.nlm.nih.gov), atau dengan menelepon departemen internasional rumah sakit untuk mengonfirmasi afiliasi dan ketersediaan janji temu dokter tersebut.
@@ -95,7 +95,7 @@ Biaya perjalanan medis terbagi dalam dua kategori: **biaya klinik/rumah sakit** 
 **Bagaimana kami menanganinya:**  
 - Biaya rumah sakit dan klinik selalu **dibayarkan langsung ke rumah sakit yang menangani** dengan tarif yang ditetapkan rumah sakit itu sendiri. Kami tidak mengumpulkan, menyimpan, atau menaikkan biaya medis, dan kami tidak mendapatkan komisi dari rumah sakit.  
 - Biaya concierge kami dipublikasikan di halaman Harga kami — mulai dari konsultasi awal online gratis melalui WhatsApp, hingga pendampingan rumah sakit mandiri seharga $50/jam, hingga paket concierge seharga $500–$1,650 tergantung kebutuhan Anda. Tidak ada markup tersembunyi pada tagihan rumah sakit.  
-- Sebelum Anda membayar deposit, Anda akan menerima **rencana rinci tertulis atas layanan yang kami sediakan dalam perjalanan medis Anda, beserta perkiraan biaya** yang mencakup: biaya concierge, perkiraan biaya rumah sakit, biaya interpretasi, perkiraan akomodasi, dan biaya tambahan lainnya yang diketahui.
+- Sebelum Anda membayar apa pun, Anda akan menerima **rencana rinci tertulis atas layanan yang kami sediakan dalam perjalanan medis Anda, beserta perkiraan biaya** yang mencakup: biaya concierge, perkiraan biaya rumah sakit, biaya interpretasi, perkiraan akomodasi, dan biaya tambahan lainnya yang diketahui.
 
 **Pertanyaan untuk ditanyakan kepada setiap fasilitator:**
 - Apakah Anda mempublikasikan biaya layanan Anda secara online, atau hanya mengungkapkannya setelah panggilan penjualan?
@@ -118,7 +118,7 @@ Hal-hal tidak selalu berjalan sempurna, bahkan di rumah sakit yang sangat baik. 
 
 ## Langkah 5: Bicara dengan orang sungguhan sebelum kamu bayar.
 
-Ini adalah pemeriksaan paling sederhana dan paling jelas. Sebelum membayar deposit apa pun, Anda harus dapat berkomunikasi dengan koordinator yang nyata - sebaiknya seorang profesional terlatih secara medis, bukan hanya agen penjualan.
+Ini adalah pemeriksaan paling sederhana dan paling jelas. Sebelum membayar apa pun, Anda harus dapat berkomunikasi dengan koordinator yang nyata - sebaiknya seorang profesional terlatih secara medis, bukan hanya agen penjualan.
 
 **Apa yang dapat Anda harapkan dari kami:**  
 - **Konsultasi pendahuluan online gratis melalui WhatsApp**, yang diberikan oleh koordinator terlatih untuk menilai kebutuhan Anda, membahas pilihan rumah sakit dan dokter yang sesuai, serta menjelaskan pertimbangan anggaran dan prosesnya — tanpa pembayaran dan tanpa kewajiban. Layanan ini merupakan dukungan koordinasi pada tahap pengambilan keputusan, bukan konsultasi video klinis oleh rumah sakit; layanan ini tidak menggantikan diagnosis dokter dan tidak menjanjikan penyusunan rencana perawatan klinis yang dipersonalisasi secara gratis.  

@@ -95,7 +95,7 @@ Medical travel costs fall into two categories: **clinic/hospital fees** and **co
 **How we handle it:**
 - Hospital and clinical fees are always **paid directly to the treating hospital** at the hospital's own rates. We do not collect, hold, or mark up medical fees, and we earn no commission from hospitals.
 - Our concierge fees are published on our Pricing page — from a free initial online consultation via WhatsApp, to $50/hour standalone hospital escort, to packaged concierge from $500–$1,650 depending on your needs. There are no hidden markups on hospital bills.
-- Before you pay anything, you receive a **written, itemised treatment plan and cost estimate** covering: concierge fees, estimated hospital charges, interpretation costs, accommodation estimates, and any known additional costs.
+- Before you pay anything, you receive a **written, itemised trip plan and cost estimate** covering: concierge fees, estimated hospital charges, interpretation costs, accommodation estimates, and any known additional costs.
 
 **Questions to ask any facilitator:**
 - Do you publish your service fees online, or only reveal them after a sales call?

@@ -186,7 +186,7 @@ export const legalEn: Record<string, LegalDoc> = {
 
   refund: {
     title: 'Refund Policy',
-    lastUpdated: 'Last updated: October 25, 2026',
+    lastUpdated: 'Last updated: December 14, 2026',
     sections: [
       {
         title: '1. Our commitment to transparency',
@@ -204,18 +204,18 @@ export const legalEn: Record<string, LegalDoc> = {
       {
         title: '2. General refund principles',
         body: [
-          'We approach refunds fairly and transparently. One principle applies across all situations: costs already incurred (third-party commitments and completed coordination work) are deducted at cost, and the remaining balance is refunded.',
+          'We approach refunds fairly and transparently. One principle applies across all situations: the value of coordination work actually completed and demonstrable, plus third-party costs actually incurred and non-recoverable, is deducted; the remaining balance is refunded.',
+          'Coordination work is valued against the service scope and pricing set out in your service agreement — not against our internal cost. If the agreed coordination work has been delivered in full, the coordination fee has been earned in full.',
           'Coordination begins when we first perform coordination work on your behalf — for example, translating your medical records, contacting a hospital, or scheduling an appointment.',
         ],
         table: {
           headers: ['Situation', 'Refund approach'],
           rows: [
-            { cells: ['If you cancel before coordination begins', 'The advance payment is fully refunded, minus payment-processing fees (typically 2–4%).'] },
-            { cells: ['If you cancel after coordination begins', 'Actual costs already incurred on your behalf — appointment scheduling, medical-record translation, administrative coordination — are deducted at cost. The remaining balance is refunded, with an itemised breakdown.'] },
-            { cells: ['If the hospital declines your case', 'Actual costs incurred up to that point are deducted at cost. The remaining balance is refunded.'] },
-            { cells: ['If the treatment plan is found unsuitable', 'Actual costs incurred up to that point are deducted at cost. The remaining balance is refunded.'] },
-            { cells: ['If your visa is denied', 'Neither party is at fault. Third-party commitments already locked in on your behalf (e.g., special transport, pre-booked appointments) are charged at cost, and coordination work completed is deducted at cost. The remaining balance is refunded.'] },
-            { cells: ['Force majeure', 'Natural disasters, epidemics, government travel restrictions and similar events beyond either party\'s control are handled under the same principle: third-party costs at cost, coordination work at cost, remaining balance refunded.'] },
+            { cells: ['If you cancel before coordination begins', 'If you cancel in writing within 48 hours of paying the advance, AND no appointment has yet been submitted to the hospital on your behalf, the advance payment is fully refunded, minus payment-processing fees (typically 2–4%). After that window, or once an appointment has been submitted, the row below applies.'] },
+            { cells: ['If you cancel after coordination begins', 'The value of coordination work actually completed and demonstrable — appointment scheduling, medical-record translation, hospital liaison, administrative coordination — is deducted, together with third-party costs actually incurred and non-recoverable. The remaining balance is refunded, with an itemised breakdown.'] },
+            { cells: ['If the hospital declines your case', 'If the hospital declines before coordination begins, the advance payment is fully refunded, minus payment-processing fees. If the hospital declines after the agreed coordination work has been delivered, the coordination service fee is non-refundable — medical acceptance decisions rest with the treating hospital, not with ShanghaiMed. Third-party costs not yet incurred are refunded and itemised.'] },
+            { cells: ['If your visa is denied', 'Neither party is at fault. Third-party commitments already locked in on your behalf (e.g., special transport, pre-booked appointments) are charged at actual cost, and the value of coordination work actually completed is deducted. The remaining balance is refunded.'] },
+            { cells: ['Force majeure', 'Natural disasters, epidemics, government travel restrictions and similar events beyond either party\'s control are handled under the same principle: third-party costs at actual cost, the value of coordination work actually completed deducted, and the remaining balance refunded.'] },
           ],
         },
       },
@@ -238,8 +238,7 @@ export const legalEn: Record<string, LegalDoc> = {
           'This agreement is:',
         ],
         items: [
-          'Prepared after your treatment plan is confirmed;',
-          'Sent to you for review before any payment is due;',
+          'Prepared and sent to you for review before any payment is due;',
           'Signed by both parties before coordination begins.',
         ],
         closing: 'In the event of any difference between this general policy and your signed service agreement, the service agreement prevails.',

@@ -186,7 +186,7 @@ export const legalId: Record<string, LegalDoc> = {
 
   refund: {
     title: 'Kebijakan Pengembalian Dana',
-    lastUpdated: 'Terakhir diperbarui: 25 Oktober 2026',
+    lastUpdated: 'Terakhir diperbarui: 14 Desember 2026',
     sections: [
       {
         title: '1. Komitmen kami terhadap transparansi',
@@ -204,18 +204,18 @@ export const legalId: Record<string, LegalDoc> = {
       {
         title: '2. Prinsip pengembalian dana umum',
         body: [
-          'Kami menangani pengembalian dana secara adil dan transparan. Satu prinsip berlaku di semua situasi: biaya yang telah dikeluarkan (komitmen pihak ketiga dan pekerjaan koordinasi yang telah diselesaikan) dipotong pada biaya aktual, dan sisa saldo dikembalikan.',
+          'Kami menangani pengembalian dana secara adil dan transparan. Satu prinsip berlaku di semua situasi: nilai pekerjaan koordinasi yang benar-benar diselesaikan dan dapat dibuktikan, ditambah biaya pihak ketiga yang benar-benar dikeluarkan dan tidak dapat dipulihkan, dipotong; sisa saldo dikembalikan.',
+          'Pekerjaan koordinasi dinilai berdasarkan cakupan layanan dan harga yang ditetapkan dalam perjanjian layanan Anda — bukan berdasarkan biaya internal kami. Jika pekerjaan koordinasi yang disepakati telah diserahkan sepenuhnya, biaya koordinasi telah diperoleh sepenuhnya.',
           '«Koordinasi dimulai» ketika kami pertama kali melaksanakan pekerjaan koordinasi atas nama Anda — contohnya: menerjemahkan catatan medis Anda, menghubungi rumah sakit, atau menjadwalkan janji temu.',
         ],
         table: {
           headers: ['Situasi', 'Pendekatan pengembalian'],
           rows: [
-            { cells: ['Jika Anda membatalkan sebelum koordinasi dimulai', 'Deposit dikembalikan sepenuhnya, dikurangi biaya pemrosesan pembayaran (biasanya 2–4%).'] },
-            { cells: ['Jika Anda membatalkan setelah koordinasi dimulai', 'Biaya aktual yang telah dikeluarkan atas nama Anda — penjadwalan janji temu, terjemahan catatan medis, koordinasi administratif — dipotong pada biaya aktual. Sisa saldo dikembalikan dengan rincian terperinci.'] },
-            { cells: ['Jika rumah sakit menolak kasus Anda', 'Sisa saldo dikembalikan dikurangi biaya aktual yang dikeluarkan hingga titik tersebut.'] },
-            { cells: ['Jika rencana perawatan dianggap tidak sesuai', 'Sisa saldo dikembalikan dikurangi biaya aktual yang dikeluarkan hingga titik tersebut.'] },
-            { cells: ['Jika visa Anda ditolak', 'Tidak ada pihak yang bersalah. Komitmen pihak ketiga yang telah dikunci atas nama Anda (misalnya, transportasi khusus, janji temu diagnostik yang dipesan sebelumnya) dipotong pada biaya aktual; pekerjaan koordinasi yang diselesaikan dipotong pada biaya aktual; sisa saldo dikembalikan.'] },
-            { cells: ['Force majeure', 'Bencana alam, wabah, pembatasan perjalanan pemerintah, dan peristiwa serupa di luar kendali kedua belah pihak ditangani berdasarkan prinsip yang sama: biaya pihak ketiga pada biaya aktual, pekerjaan koordinasi pada biaya aktual, sisa dikembalikan.'] },
+            { cells: ['Jika Anda membatalkan sebelum koordinasi dimulai', 'Jika Anda membatalkan secara tertulis dalam 48 jam setelah membayar deposit, DAN belum ada janji temu yang diajukan ke rumah sakit atas nama Anda, deposit dikembalikan sepenuhnya, dikurangi biaya pemrosesan pembayaran (biasanya 2–4%). Setelah jangka waktu itu, atau setelah janji temu diajukan, baris di bawah berlaku.'] },
+            { cells: ['Jika Anda membatalkan setelah koordinasi dimulai', 'Nilai pekerjaan koordinasi yang benar-benar diselesaikan dan dapat dibuktikan — penjadwalan janji temu, terjemahan catatan medis, penghubung rumah sakit, koordinasi administratif — dipotong, bersama biaya pihak ketiga yang benar-benar dikeluarkan dan tidak dapat dipulihkan. Sisa saldo dikembalikan dengan rincian terperinci.'] },
+            { cells: ['Jika rumah sakit menolak kasus Anda', 'Jika rumah sakit menolak sebelum koordinasi dimulai, deposit dikembalikan sepenuhnya, dikurangi biaya pemrosesan pembayaran. Jika rumah sakit menolak setelah pekerjaan koordinasi yang disepakati diserahkan, biaya layanan koordinasi tidak dapat dikembalikan — keputusan penerimaan medis berada pada rumah sakit yang menangani, bukan ShanghaiMed. Biaya pihak ketiga yang belum dikeluarkan dikembalikan dan dirinci.'] },
+            { cells: ['Jika visa Anda ditolak', 'Tidak ada pihak yang bersalah. Komitmen pihak ketiga yang telah dikunci atas nama Anda (misalnya, transportasi khusus, janji temu yang dipesan sebelumnya) dipotong pada biaya aktual, dan nilai pekerjaan koordinasi yang benar-benar diselesaikan dipotong. Sisa saldo dikembalikan.'] },
+            { cells: ['Force majeure', 'Bencana alam, wabah, pembatasan perjalanan pemerintah, dan peristiwa serupa di luar kendali kedua belah pihak ditangani berdasarkan prinsip yang sama: biaya pihak ketiga pada biaya aktual, nilai pekerjaan koordinasi yang benar-benar diselesaikan dipotong, dan sisa dikembalikan.'] },
           ],
         },
       },
@@ -238,8 +238,7 @@ export const legalId: Record<string, LegalDoc> = {
           'Perjanjian ini:',
         ],
         items: [
-          'Disiapkan setelah rencana perawatan Anda dikonfirmasi;',
-          'Dikirim kepada Anda untuk ditinjau sebelum pembayaran jatuh tempo;',
+          'Disiapkan dan dikirim kepada Anda untuk ditinjau sebelum pembayaran jatuh tempo;',
           'Ditandatangani oleh kedua belah pihak sebelum koordinasi dimulai.',
         ],
         closing: 'Jika terdapat perbedaan antara kebijakan umum ini dan perjanjian layanan yang Anda tandatangani, perjanjian layanan mendahului.',

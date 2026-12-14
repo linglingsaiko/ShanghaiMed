@@ -177,7 +177,7 @@ Berapa yang dikenakan rumah sakit, berapa biaya layanan, berapa biaya terjemahan
 
 Misalnya MRI menemukan lesi lain, atau tinjauan patologi mengubah hasil reseptor — bagaimana rencana perjalanan disesuaikan, dan bagaimana biayanya ditangani? Tanyakan sebelum lepas landas, bukan setelah mendarat.
 
-## Diskusikan Rencana Perawatan Anda di Shanghai dengan ShanghaiMed
+## Diskusikan Perjalanan Anda ke Shanghai dengan ShanghaiMed
 
 Jika Anda mempertimbangkan datang ke Shanghai untuk mendapatkan second opinion, ShanghaiMed akan mengelola berkas rekam medis Anda, menyediakan terjemahan medis, mencocokkan kasus Anda dengan subspesialisasi yang sesuai, menyampaikan pertanyaan Anda kepada dokter tersebut, dan menyampaikan kembali jawabannya kepada Anda — sebelum Anda memutuskan untuk berangkat. Janji temu, dukungan bahasa, dan perencanaan perjalanan dibangun di atas fondasi tersebut.
 

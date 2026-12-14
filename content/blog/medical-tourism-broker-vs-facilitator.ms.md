@@ -1,7 +1,7 @@
 ---
 title: "Broker Pelancongan Perubatan lawan Fasilitator: Apa Perbezaannya dan Kenapa Ia Penting"
 slug: medical-tourism-broker-vs-facilitator
-excerpt: "Kedua-duanya akan berjanji untuk 'menguruskan semuanya' untuk perjalanan perubatan anda ke luar negara. Hanya salah seorang daripada mereka dibina secara struktural untuk berada di pihak anda. Berikut ialah cara untuk membezakan mereka - sebelum anda membayar deposit."
+excerpt: "Kedua-duanya akan berjanji untuk 'menguruskan semuanya' untuk perjalanan perubatan anda ke luar negara. Hanya salah seorang daripada mereka dibina secara struktural untuk berada di pihak anda. Berikut ialah cara untuk membezakan mereka - sebelum anda membayar apa-apa."
 category: medical-tourism
 tags:
   - 'medical tourism facilitator'
@@ -116,7 +116,7 @@ Tiada satu pun daripada ini membuktikan niat buruk. Dua atau lebih bersama-sama 
 3. **Mereka tidak menggalakkan hubungan langsung dengan hospital.** "Kami akan menguruskan semua komunikasi" sering bermaksud "kami tidak mahu anda membandingkan harga kami dengan harga hospital."
 4. **Tiada siapa dalam pasukan mereka mempunyai latar belakang klinikal.** Tanya siapa yang meninjau rekod perubatan anda dan apa yang melayakkan mereka untuk berbuat demikian.
 5. **Mereka tidak mempunyai kehadiran fizikal di negara destinasi.** Seorang pengendali yang menyelaraskan hospital-hospital Shanghai dari benua lain tidak boleh menemui anda semasa ketibaan atau duduk dengan anda semasa perbincangan persetujuan.
-6. **Kualiti komunikasi menurun selepas deposit.** Ujilah mereka sebelum membayar: tanya soalan terperinci tentang susulan pasca-operasi dan lihat betapa spesifik jawapannya.
+6. **Kualiti komunikasi menurun selepas pembayaran.** Ujilah mereka sebelum membayar: tanya soalan terperinci tentang susulan pasca-operasi dan lihat betapa spesifik jawapannya.
 7. **Perjanjian perkhidmatan tidak menyatakan apa-apa tentang sokongan pasca-rawatan.** Apa yang tidak ditulis tidak akan berlaku.
 
 ## Empat Soalan Yang Mendedahkan Kebenaran

@@ -177,7 +177,7 @@ What the hospital charges, what the service fee is, what translation costs, what
 
 Say the MRI finds another lesion, or the pathology review changes the receptor results — how does the itinerary adjust, and how are the costs handled? Ask before takeoff, not after landing.
 
-## Discuss Your Shanghai Trip with ShanghaiMed
+## Discuss Your Shanghai Medical Trip with ShanghaiMed
 
 If you are considering coming to Shanghai for a second opinion, ShanghaiMed organizes your records, provides medical translation, matches your case to the specific subspecialty, puts your questions to that doctor, and brings the answers back to you — before you decide whether to travel. Appointments, language support, and itinerary planning build on that foundation.
 

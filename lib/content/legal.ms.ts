@@ -195,7 +195,7 @@ export const legalMs: Record<string, LegalDoc> = {
           'Berikut adalah cara proses kami berfungsi:',
         ],
         items: [
-          'Anda menerima pelan rawatan lengkap, cadangan hospital, dan anggaran kos berperincian — sebelum sebarang bayaran diminta.',
+          'Anda menerima pelan perjalanan lengkap, cadangan hospital, dan anggaran kos berperincian — sebelum sebarang bayaran diminta.',
           'Deposit tempahan hanya diperlukan selepas anda menyemak dan mengesahkan pelan anda secara bertulis.',
           'Perjanjian perkhidmatan individu anda — termasuk jumlah deposit, skop perkhidmatan, dan terma bayaran balik tertentu — disediakan dan ditandatangani sebelum sebarang bayaran dibuat.',
           'Yuran hospital dan klinik sentiasa dibayar terus kepada hospital rawatan. ShanghaiMed tidak mengutip atau menyimpan yuran perubatan.',

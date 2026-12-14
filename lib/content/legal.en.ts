@@ -195,7 +195,7 @@ export const legalEn: Record<string, LegalDoc> = {
           'Here\'s how our process works:',
         ],
         items: [
-          'You receive a complete trip plan, hospital recommendation, and itemised cost estimate — before any payment is requested.',
+          'You receive a plan of the services we will provide on your medical trip, a hospital recommendation, and an itemised cost estimate — before any payment is requested.',
           'An advance payment is only required after you review and confirm your plan in writing.',
           'Your individual service agreement — including the advance payment amount, scope of services, and specific refund terms — is prepared and signed before any payment is made.',
           'Hospital and clinical fees are always paid directly to the treating hospital. ShanghaiMed does not collect or hold medical fees.',

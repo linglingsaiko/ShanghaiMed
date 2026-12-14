@@ -85,7 +85,7 @@ function Section({ s }: { s: LegalSection }) {
 export default function LegalDocView({ doc }: { doc: LegalDoc }) {
   return (
     <div className="min-h-screen bg-gray-50">
-      <div className="max-w-4xl mx-auto px-4 py-16">
+      <div className="max-w-4xl mx-auto px-4 pt-24 lg:pt-28 pb-16">
         <h1 className="text-4xl font-bold text-gray-900 mb-4">{doc.title}</h1>
         <p className="text-gray-500 mb-12">{doc.lastUpdated}</p>
         <div className="prose prose-gray max-w-none space-y-8">

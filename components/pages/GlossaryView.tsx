@@ -27,7 +27,7 @@ export default function GlossaryView() {
     <div className="min-h-screen bg-gray-50" dir={isAr ? 'rtl' : 'ltr'}>
       {/* Hero */}
       <div className="bg-white border-b">
-        <div className="max-w-4xl mx-auto px-4 py-16">
+        <div className="max-w-4xl mx-auto px-4 pt-24 lg:pt-28 pb-16">
           <p className="text-sm text-teal-600 font-medium mb-2">{ui.badge}</p>
           <h1 className="text-4xl font-bold text-gray-900 mb-4">{ui.title}</h1>
           <p className="text-lg text-gray-600">

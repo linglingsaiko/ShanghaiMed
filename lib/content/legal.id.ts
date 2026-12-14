@@ -195,7 +195,7 @@ export const legalId: Record<string, LegalDoc> = {
           'Berikut adalah cara proses kami berfungsi:',
         ],
         items: [
-          'Anda menerima rencana perawatan lengkap, rekomendasi rumah sakit, dan rincian estimasi biaya — sebelum pembayaran apapun diminta.',
+          'Anda menerima rencana perjalanan lengkap, rekomendasi rumah sakit, dan rincian estimasi biaya — sebelum pembayaran apapun diminta.',
           'Deposit pemesanan hanya diperlukan setelah Anda meninjau dan mengkonfirmasi rencana Anda secara tertulis.',
           'Perjanjian layanan individu Anda — termasuk jumlah deposit, cakupan layanan, dan ketentuan pengembalian dana spesifik — disiapkan dan ditandatangani sebelum pembayaran apapun dilakukan.',
           'Biaya rumah sakit dan klinik selalu dibayar langsung ke rumah sakit yang menangani. ShanghaiMed tidak mengumpulkan atau menyimpan biaya medis.',

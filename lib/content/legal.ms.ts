@@ -186,7 +186,7 @@ export const legalMs: Record<string, LegalDoc> = {
 
   refund: {
     title: 'Polisi Bayaran Balik',
-    lastUpdated: 'Kemaskini terakhir: 25 Oktober 2026',
+    lastUpdated: 'Kemaskini terakhir: 14 Disember 2026',
     sections: [
       {
         title: '1. Komitmen kami terhadap ketelusan',
@@ -204,18 +204,18 @@ export const legalMs: Record<string, LegalDoc> = {
       {
         title: '2. Prinsip bayaran balik umum',
         body: [
-          'Kami mengendalikan bayaran balik dengan adil dan telus. Satu prinsip terpakai merentas semua situasi: kos yang telah ditanggung (komitmen pihak ketiga dan kerja koordinasi yang telah disiapkan) ditolak pada kos sebenar, dan baki selebihnya dikembalikan.',
+          'Kami mengendalikan bayaran balik dengan adil dan telus. Satu prinsip terpakai merentas semua situasi: nilai kerja koordinasi yang benar-benar disiapkan dan boleh dibuktikan, berserta kos pihak ketiga yang benar-benar ditanggung dan tidak boleh diperoleh semula, ditolak; baki selebihnya dikembalikan.',
+          'Kerja koordinasi dinilai berdasarkan skop perkhidmatan dan harga yang dinyatakan dalam perjanjian perkhidmatan anda — bukan berdasarkan kos dalaman kami. Jika kerja koordinasi yang dipersetujui telah disampaikan sepenuhnya, yuran koordinasi telah diperoleh sepenuhnya.',
           '«Koordinasi bermula» apabila kami pertama kali melaksanakan kerja koordinasi bagi pihak anda — contohnya: menterjemah rekod perubatan anda, menghubungi hospital, atau menjadualkan janji temu.',
         ],
         table: {
           headers: ['Situasi', 'Pendekatan bayaran balik'],
           rows: [
-            { cells: ['Jika anda membatalkan sebelum koordinasi bermula', 'Deposit dikembalikan sepenuhnya, tolak yuran pemprosesan pembayaran (biasanya 2–4%).'] },
-            { cells: ['Jika anda membatalkan selepas koordinasi bermula', 'Kos sebenar yang telah ditanggung bagi pihak anda — penjadualan janji temu, terjemahan rekod perubatan, koordinasi pentadbiran — ditolak pada kos sebenar. Baki selebihnya dikembalikan dengan pecahan berperincian.'] },
-            { cells: ['Jika hospital menolak kes anda', 'Baki selebihnya dikembalikan tolak kos sebenar yang ditanggung sehingga titik tersebut.'] },
-            { cells: ['Jika pelan rawatan didapati tidak sesuai', 'Baki selebihnya dikembalikan tolak kos sebenar yang ditanggung sehingga titik tersebut.'] },
-            { cells: ['Jika visa anda ditolak', 'Tiada pihak yang bersalah. Komitmen pihak ketiga yang telah dikunci bagi pihak anda (contohnya, pengangkutan khas, janji temu diagnostik yang ditempah awal) ditolak pada kos sebenar; kerja koordinasi yang disiapkan ditolak pada kos sebenar; baki selebihnya dikembalikan.'] },
-            { cells: ['Force majeure', 'Bencana alam, wabak, sekatan perjalanan kerajaan, dan peristiwa serupa di luar kawalan kedua-dua pihak dikendalikan di bawah prinsip yang sama: kos pihak ketiga pada kos, kerja koordinasi pada kos, baki dikembalikan.'] },
+            { cells: ['Jika anda membatalkan sebelum koordinasi bermula', 'Jika anda membatalkan secara bertulis dalam tempoh 48 jam selepas membayar deposit, DAN tiada janji temu yang telah dikemukakan kepada hospital bagi pihak anda, deposit dikembalikan sepenuhnya, tolak yuran pemprosesan pembayaran (biasanya 2–4%). Selepas tempoh itu, atau sebaik sahaja janji temu dikemukakan, baris di bawah terpakai.'] },
+            { cells: ['Jika anda membatalkan selepas koordinasi bermula', 'Nilai kerja koordinasi yang benar-benar disiapkan dan boleh dibuktikan — penjadualan janji temu, terjemahan rekod perubatan, perhubungan hospital, koordinasi pentadbiran — ditolak, berserta kos pihak ketiga yang benar-benar ditanggung dan tidak boleh diperoleh semula. Baki selebihnya dikembalikan dengan pecahan berperincian.'] },
+            { cells: ['Jika hospital menolak kes anda', 'Jika hospital menolak sebelum koordinasi bermula, deposit dikembalikan sepenuhnya, tolak yuran pemprosesan pembayaran. Jika hospital menolak selepas kerja koordinasi yang dipersetujui disampaikan, yuran perkhidmatan koordinasi tidak boleh dikembalikan — keputusan penerimaan perubatan terletak pada hospital rawatan, bukan ShanghaiMed. Kos pihak ketiga yang belum ditanggung dikembalikan dan diperincikan.'] },
+            { cells: ['Jika visa anda ditolak', 'Tiada pihak yang bersalah. Komitmen pihak ketiga yang telah dikunci bagi pihak anda (contohnya, pengangkutan khas, janji temu yang ditempah awal) ditolak pada kos sebenar, dan nilai kerja koordinasi yang benar-benar disiapkan ditolak. Baki selebihnya dikembalikan.'] },
+            { cells: ['Force majeure', 'Bencana alam, wabak, sekatan perjalanan kerajaan, dan peristiwa serupa di luar kawalan kedua-dua pihak dikendalikan di bawah prinsip yang sama: kos pihak ketiga pada kos sebenar, nilai kerja koordinasi yang benar-benar disiapkan ditolak, dan baki dikembalikan.'] },
           ],
         },
       },
@@ -238,8 +238,7 @@ export const legalMs: Record<string, LegalDoc> = {
           'Perjanjian ini:',
         ],
         items: [
-          'Disediakan selepas pelan rawatan anda disahkan;',
-          'Dihantar kepada anda untuk semakan sebelum sebarang bayaran perlu dibayar;',
+          'Disediakan dan dihantar kepada anda untuk semakan sebelum sebarang bayaran perlu dibayar;',
           'Ditandatangani oleh kedua-dua pihak sebelum koordinasi bermula.',
         ],
         closing: 'Sekiranya terdapat perbezaan antara polisi umum ini dan perjanjian perkhidmatan bertanda tangan anda, perjanjian perkhidmatan diutamakan.',

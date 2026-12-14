@@ -1,7 +1,7 @@
 ---
 title: "Bagaimana untuk Mengesahkan Fasilitator Perjalanan Perubatan (Termasuk Kami): Panduan Due Diligence dalam 5 Langkah"
 slug: how-to-verify-a-medical-travel-agency
-excerpt: "Sebelum membayar sebarang deposit atau menempah rawatan melalui fasilitator perjalanan perubatan, lakukan lima pemeriksaan ini. Kami tunjukkan kepada anda betul-betul cara untuk mengesahkan ShanghaiMed — dan mana-mana fasilitator lain yang anda sedang pertimbangkan."
+excerpt: "Sebelum membayar sebarang bayaran atau menempah rawatan melalui fasilitator perjalanan perubatan, lakukan lima pemeriksaan ini. Kami tunjukkan kepada anda betul-betul cara untuk mengesahkan ShanghaiMed — dan mana-mana fasilitator lain yang anda sedang pertimbangkan."
 category: medical-tourism
 tags:
   - 'medical tourism safety'
@@ -81,7 +81,7 @@ Hospital bertanggungjawab untuk penjagaan klinikal. Tahap sokongan bukan klinika
 
 Kami tidak menerbitkan senarai doktor tetap di laman web ini, kerana **pakar yang betul bergantung pada keadaan spesifik anda** - tidak semua pakar bedah saraf sesuai untuk kes bedah saraf khusus anda, dan kami akan memadankan anda secara individu setelah meninjau rekod anda.
 
-Apa yang kami komitedkan, secara bertulis sebelum anda membayar sebarang deposit:
+Apa yang kami komitedkan, secara bertulis sebelum anda membayar sebarang bayaran:
 - anda akan menerima **nama penuh, gelaran profesional, afiliasi hospital, dan kelayakan** doktor yang merawat anda
 - Kami memberi keutamaan untuk mengesyorkan pakar-pakar di peringkat **Profesor atau Ketua Jabatan Doktor (科室主任医师)** di hospital-hospital Gred 3A
 - anda boleh - dan digalakkan untuk - mencari doktor tersebut di laman web rasmi hospital, dalam pangkalan data penyelidikan seperti [PubMed](https://pubmed.ncbi.nlm.nih.gov), atau dengan menghubungi jabatan antarabangsa hospital tersebut untuk mengesahkan afiliasi dan ketersediaan temu janji doktor tersebut.
@@ -95,7 +95,7 @@ KOS PERJALANAN MEDIKAL terbahagi kepada dua kategori: **yuran klinik/hospital** 
 **Bagaimana kami menguruskannya:**  
 - Yuran hospital dan klinik selalu **dibayar terus kepada hospital yang merawat** mengikut kadar hospital tersebut. Kami tidak mengumpul, menyimpan, atau menambah harga kepada yuran perubatan, dan kami tidak mendapatkan komisen daripada hospital.  
 - Yuran concierge kami disiarkan di halaman Harga kami — daripada perundingan awal percuma dalam talian melalui WhatsApp, hingga $50/jam untuk perkhidmatan pengiring hospital berdiri sendiri, hingga pakej concierge dari $500–$1,650 bergantung kepada keperluan anda. Tiada tambahan harga tersembunyi pada bil hospital.  
-- Sebelum anda membayar sebarang deposit, anda akan menerima **pelan terperinci bertulis bagi perkhidmatan yang kami sediakan dalam perjalanan perubatan anda, berserta anggaran kos** yang memperincikan: yuran concierge, anggaran caj hospital, kos interpretasi, anggaran penginapan, dan sebarang kos tambahan yang diketahui.
+- Sebelum anda membayar sebarang bayaran, anda akan menerima **pelan terperinci bertulis bagi perkhidmatan yang kami sediakan dalam perjalanan perubatan anda, berserta anggaran kos** yang memperincikan: yuran concierge, anggaran caj hospital, kos interpretasi, anggaran penginapan, dan sebarang kos tambahan yang diketahui.
 
 **Soalan-soalan untuk ditanya kepada mana-mana fasilitator:**  
 - Adakah anda menerbitkan yuran perkhidmatan anda dalam talian, atau hanya mendedahkannya selepas panggilan jualan?  
@@ -118,7 +118,7 @@ Segalanya tidak selalu berjalan lancar, walaupun di hospital-hospital terbaik. P
 
 ## Langkah 5: Bercakap dengan orang sebenar sebelum anda membayar.
 
-Ini adalah pemeriksaan yang paling mudah dan paling jelas. Sebelum membayar sebarang deposit, anda harus dapat berkomunikasi dengan koordinator yang sebenar - sebaiknya seorang profesional yang terlatih secara medis, bukan hanya ejen jualan.
+Ini adalah pemeriksaan yang paling mudah dan paling jelas. Sebelum membayar sebarang bayaran, anda harus dapat berkomunikasi dengan koordinator yang sebenar - sebaiknya seorang profesional yang terlatih secara medis, bukan hanya ejen jualan.
 
 **Apa yang anda boleh jangka daripada kami:**  
 - **Perundingan awal percuma dalam talian melalui WhatsApp**, disediakan oleh koordinator terlatih untuk menilai keperluan anda, membincangkan pilihan hospital dan doktor yang sesuai, serta menjelaskan pertimbangan bajet dan prosesnya — tiada pembayaran diperlukan dan tiada kewajipan. Ini ialah sokongan koordinasi pada peringkat membuat keputusan, bukan perundingan video klinikal oleh hospital; ia tidak menggantikan diagnosis doktor dan tidak menjanjikan penyediaan pelan rawatan klinikal yang diperibadikan secara percuma.  

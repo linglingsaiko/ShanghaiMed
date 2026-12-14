@@ -95,7 +95,7 @@ Biaya perjalanan medis terbagi dalam dua kategori: **biaya klinik/rumah sakit** 
 **Bagaimana kami menanganinya:**  
 - Biaya rumah sakit dan klinik selalu **dibayarkan langsung ke rumah sakit yang menangani** dengan tarif yang ditetapkan rumah sakit itu sendiri. Kami tidak mengumpulkan, menyimpan, atau menaikkan biaya medis, dan kami tidak mendapatkan komisi dari rumah sakit.  
 - Biaya concierge kami dipublikasikan di halaman Harga kami — mulai dari konsultasi awal online gratis melalui WhatsApp, hingga pendampingan rumah sakit mandiri seharga $50/jam, hingga paket concierge seharga $500–$1,650 tergantung kebutuhan Anda. Tidak ada markup tersembunyi pada tagihan rumah sakit.  
-- Sebelum Anda membayar deposit, Anda akan menerima **rencana perawatan tertulis dan perkiraan biaya terperinci** yang mencakup: biaya concierge, perkiraan biaya rumah sakit, biaya interpretasi, perkiraan akomodasi, dan biaya tambahan lainnya yang diketahui.
+- Sebelum Anda membayar deposit, Anda akan menerima **rencana perjalanan tertulis dan perkiraan biaya terperinci** yang mencakup: biaya concierge, perkiraan biaya rumah sakit, biaya interpretasi, perkiraan akomodasi, dan biaya tambahan lainnya yang diketahui.
 
 **Pertanyaan untuk ditanyakan kepada setiap fasilitator:**
 - Apakah Anda mempublikasikan biaya layanan Anda secara online, atau hanya mengungkapkannya setelah panggilan penjualan?

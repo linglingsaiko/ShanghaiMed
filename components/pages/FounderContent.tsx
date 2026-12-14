@@ -602,7 +602,7 @@ export default function FounderContent() {
     <div className="min-h-screen bg-gray-50">
       {/* Hero */}
       <div className="bg-white border-b">
-        <div className="max-w-4xl mx-auto px-4 py-16">
+        <div className="max-w-4xl mx-auto px-4 pt-24 lg:pt-28 pb-16">
           <div className="flex flex-col md:flex-row items-center md:items-start gap-8">
             <div className="flex-shrink-0">
               <Image

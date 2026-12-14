@@ -95,7 +95,7 @@ export const legalId: Record<string, LegalDoc> = {
       },
       {
         title: '2. Penerimaan syarat',
-        body: ['Dengan mengakses https://shanghaimedhealth.com ("Situs Web") atau menggunakan layanan ShanghaiMed, termasuk pembayaran deposit apa pun atau biaya koordinasi, Anda setuju untuk terikat oleh Syarat Layanan ini serta Kebijakan Privasi kami. Jika Anda tidak setuju, mohon jangan menggunakan Situs Web atau layanan kami.'],
+        body: ['Dengan mengakses https://shanghaimedhealth.com ("Situs Web") atau menggunakan layanan ShanghaiMed, termasuk pembayaran uang muka apa pun atau biaya koordinasi, Anda setuju untuk terikat oleh Syarat Layanan ini serta Kebijakan Privasi kami. Jika Anda tidak setuju, mohon jangan menggunakan Situs Web atau layanan kami.'],
       },
       {
         title: '3. Layanan kami',
@@ -123,7 +123,7 @@ export const legalId: Record<string, LegalDoc> = {
         title: '5. Pengikatan, penawaran, dan pembayaran',
         items: [
           'Penawaran tertulis dan rencana layanan akan diberikan kepada Anda sebelum pembayaran apa pun jatuh tempo.',
-          'Deposit pemesanan diperlukan untuk mengamankan janji temu dan memulai koordinasi. Ketentuan spesifik, termasuk jumlah deposit dan ketentuan yang berlaku, dirinci dalam perjanjian layanan individu Anda.',
+          'Uang muka pemesanan diperlukan untuk mengamankan janji temu dan memulai koordinasi. Ketentuan spesifik, termasuk jumlah uang muka dan ketentuan yang berlaku, dirinci dalam perjanjian layanan individu Anda.',
           'Biaya koordinasi dapat dibayar melalui tautan pembayaran kartu atau metode transfer bank internasional yang kami sediakan. Biaya rumah sakit dan klinis dibayarkan langsung ke rumah sakit yang merawat dan tidak pernah dikumpulkan atau disimpan oleh ShanghaiMed.',
           'Faktur diterbitkan oleh Shanghai Keling Information Technology Co., Ltd. sesuai dengan hukum Tiongkok.',
         ],
@@ -196,8 +196,8 @@ export const legalId: Record<string, LegalDoc> = {
         ],
         items: [
           'Anda menerima rencana layanan yang kami sediakan dalam perjalanan medis Anda, rekomendasi rumah sakit, dan rincian estimasi biaya — sebelum pembayaran apapun diminta.',
-          'Deposit pemesanan hanya diperlukan setelah Anda meninjau dan mengkonfirmasi rencana Anda secara tertulis.',
-          'Perjanjian layanan individu Anda — termasuk jumlah deposit, cakupan layanan, dan ketentuan pengembalian dana spesifik — disiapkan dan ditandatangani sebelum pembayaran apapun dilakukan.',
+          'Uang muka pemesanan hanya diperlukan setelah Anda meninjau dan mengkonfirmasi rencana Anda secara tertulis.',
+          'Perjanjian layanan individu Anda — termasuk jumlah uang muka, cakupan layanan, dan ketentuan pengembalian dana spesifik — disiapkan dan ditandatangani sebelum pembayaran apapun dilakukan.',
           'Biaya rumah sakit dan klinik selalu dibayar langsung ke rumah sakit yang menangani. ShanghaiMed tidak mengumpulkan atau menyimpan biaya medis.',
         ],
       },
@@ -211,9 +211,9 @@ export const legalId: Record<string, LegalDoc> = {
         table: {
           headers: ['Situasi', 'Pendekatan pengembalian'],
           rows: [
-            { cells: ['Jika Anda membatalkan sebelum koordinasi dimulai', 'Jika Anda membatalkan secara tertulis dalam 48 jam setelah membayar deposit, DAN belum ada janji temu yang diajukan ke rumah sakit atas nama Anda, deposit dikembalikan sepenuhnya, dikurangi biaya pemrosesan pembayaran (biasanya 2–4%). Setelah jangka waktu itu, atau setelah janji temu diajukan, baris di bawah berlaku.'] },
+            { cells: ['Jika Anda membatalkan sebelum koordinasi dimulai', 'Jika Anda membatalkan secara tertulis dalam 48 jam setelah membayar uang muka, DAN belum ada janji temu yang diajukan ke rumah sakit atas nama Anda, uang muka dikembalikan sepenuhnya, dikurangi biaya pemrosesan pembayaran (biasanya 2–4%). Setelah jangka waktu itu, atau setelah janji temu diajukan, baris di bawah berlaku.'] },
             { cells: ['Jika Anda membatalkan setelah koordinasi dimulai', 'Nilai pekerjaan koordinasi yang benar-benar diselesaikan dan dapat dibuktikan — penjadwalan janji temu, terjemahan catatan medis, penghubung rumah sakit, koordinasi administratif — dipotong, bersama biaya pihak ketiga yang benar-benar dikeluarkan dan tidak dapat dipulihkan. Sisa saldo dikembalikan dengan rincian terperinci.'] },
-            { cells: ['Jika rumah sakit menolak kasus Anda', 'Jika rumah sakit menolak sebelum koordinasi dimulai, deposit dikembalikan sepenuhnya, dikurangi biaya pemrosesan pembayaran. Jika rumah sakit menolak setelah pekerjaan koordinasi yang disepakati diserahkan, biaya layanan koordinasi tidak dapat dikembalikan — keputusan penerimaan medis berada pada rumah sakit yang menangani, bukan ShanghaiMed. Biaya pihak ketiga yang belum dikeluarkan dikembalikan dan dirinci.'] },
+            { cells: ['Jika rumah sakit menolak kasus Anda', 'Jika rumah sakit menolak sebelum koordinasi dimulai, uang muka dikembalikan sepenuhnya, dikurangi biaya pemrosesan pembayaran. Jika rumah sakit menolak setelah pekerjaan koordinasi yang disepakati diserahkan, biaya layanan koordinasi tidak dapat dikembalikan — keputusan penerimaan medis berada pada rumah sakit yang menangani, bukan ShanghaiMed. Biaya pihak ketiga yang belum dikeluarkan dikembalikan dan dirinci.'] },
             { cells: ['Jika visa Anda ditolak', 'Tidak ada pihak yang bersalah. Komitmen pihak ketiga yang telah dikunci atas nama Anda (misalnya, transportasi khusus, janji temu yang dipesan sebelumnya) dipotong pada biaya aktual, dan nilai pekerjaan koordinasi yang benar-benar diselesaikan dipotong. Sisa saldo dikembalikan.'] },
             { cells: ['Force majeure', 'Bencana alam, wabah, pembatasan perjalanan pemerintah, dan peristiwa serupa di luar kendali kedua belah pihak ditangani berdasarkan prinsip yang sama: biaya pihak ketiga pada biaya aktual, nilai pekerjaan koordinasi yang benar-benar diselesaikan dipotong, dan sisa dikembalikan.'] },
           ],
@@ -234,7 +234,7 @@ export const legalId: Record<string, LegalDoc> = {
       {
         title: '4. Perjanjian layanan individu Anda berlaku',
         body: [
-          'Prinsip-prinsip di atas mencerminkan pendekatan umum kami. Ketentuan pengembalian dana spesifik Anda — termasuk jumlah deposit, pos yang dapat dan tidak dapat dikembalikan, jangka waktu, dan kondisi yang berlaku — dirinci dalam perjanjian layanan individu Anda.',
+          'Prinsip-prinsip di atas mencerminkan pendekatan umum kami. Ketentuan pengembalian dana spesifik Anda — termasuk jumlah uang muka, pos yang dapat dan tidak dapat dikembalikan, jangka waktu, dan kondisi yang berlaku — dirinci dalam perjanjian layanan individu Anda.',
           'Perjanjian ini:',
         ],
         items: [

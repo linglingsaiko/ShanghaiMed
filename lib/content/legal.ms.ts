@@ -95,7 +95,7 @@ export const legalMs: Record<string, LegalDoc> = {
       },
       {
         title: '2. Penerimaan syarat',
-        body: ['Dengan mengakses https://shanghaimedhealth.com ("Laman Web") atau menggunakan perkhidmatan ShanghaiMed, termasuk pembayaran sebarang deposit atau yuran koordinasi, anda bersetuju untuk terikat dengan Syarat Perkhidmatan ini serta Dasar Privasi kami. Jika anda tidak bersetuju, sila jangan gunakan Laman Web atau perkhidmatan kami.'],
+        body: ['Dengan mengakses https://shanghaimedhealth.com ("Laman Web") atau menggunakan perkhidmatan ShanghaiMed, termasuk pembayaran sebarang bayaran pendahuluan atau yuran koordinasi, anda bersetuju untuk terikat dengan Syarat Perkhidmatan ini serta Dasar Privasi kami. Jika anda tidak bersetuju, sila jangan gunakan Laman Web atau perkhidmatan kami.'],
       },
       {
         title: '3. Perkhidmatan kami',
@@ -123,7 +123,7 @@ export const legalMs: Record<string, LegalDoc> = {
         title: '5. Penglibatan, sebut harga dan pembayaran',
         items: [
           'Sebut harga bertulis dan pelan perkhidmatan akan diberikan kepada anda sebelum sebarang pembayaran perlu dibuat.',
-          'Deposit tempahan diperlukan untuk memastikan temujanji dan memulakan koordinasi. Terma khusus, termasuk jumlah deposit dan syarat-syarat yang berkenaan, diperincikan dalam perjanjian perkhidmatan individu anda.',
+          'Bayaran pendahuluan tempahan diperlukan untuk memastikan temujanji dan memulakan koordinasi. Terma khusus, termasuk jumlah bayaran pendahuluan dan syarat-syarat yang berkenaan, diperincikan dalam perjanjian perkhidmatan individu anda.',
           'Yuran penyelarasan boleh dibayar melalui pautan pembayaran kad atau kaedah pindahan bank antarabangsa yang kami sediakan. Yuran hospital dan klinikal dibayar terus kepada hospital yang merawat dan tidak sekali-kali dikutip atau dipegang oleh ShanghaiMed.',
           'Invois dikeluarkan oleh Shanghai Keling Information Technology Co., Ltd. mengikut undang-undang China.',
         ],
@@ -196,8 +196,8 @@ export const legalMs: Record<string, LegalDoc> = {
         ],
         items: [
           'Anda menerima pelan perkhidmatan yang kami sediakan dalam perjalanan perubatan anda, cadangan hospital, dan anggaran kos berperincian — sebelum sebarang bayaran diminta.',
-          'Deposit tempahan hanya diperlukan selepas anda menyemak dan mengesahkan pelan anda secara bertulis.',
-          'Perjanjian perkhidmatan individu anda — termasuk jumlah deposit, skop perkhidmatan, dan terma bayaran balik tertentu — disediakan dan ditandatangani sebelum sebarang bayaran dibuat.',
+          'Bayaran pendahuluan tempahan hanya diperlukan selepas anda menyemak dan mengesahkan pelan anda secara bertulis.',
+          'Perjanjian perkhidmatan individu anda — termasuk jumlah bayaran pendahuluan, skop perkhidmatan, dan terma bayaran balik tertentu — disediakan dan ditandatangani sebelum sebarang bayaran dibuat.',
           'Yuran hospital dan klinik sentiasa dibayar terus kepada hospital rawatan. ShanghaiMed tidak mengutip atau menyimpan yuran perubatan.',
         ],
       },
@@ -211,9 +211,9 @@ export const legalMs: Record<string, LegalDoc> = {
         table: {
           headers: ['Situasi', 'Pendekatan bayaran balik'],
           rows: [
-            { cells: ['Jika anda membatalkan sebelum koordinasi bermula', 'Jika anda membatalkan secara bertulis dalam tempoh 48 jam selepas membayar deposit, DAN tiada janji temu yang telah dikemukakan kepada hospital bagi pihak anda, deposit dikembalikan sepenuhnya, tolak yuran pemprosesan pembayaran (biasanya 2–4%). Selepas tempoh itu, atau sebaik sahaja janji temu dikemukakan, baris di bawah terpakai.'] },
+            { cells: ['Jika anda membatalkan sebelum koordinasi bermula', 'Jika anda membatalkan secara bertulis dalam tempoh 48 jam selepas membayar bayaran pendahuluan, DAN tiada janji temu yang telah dikemukakan kepada hospital bagi pihak anda, bayaran pendahuluan dikembalikan sepenuhnya, tolak yuran pemprosesan pembayaran (biasanya 2–4%). Selepas tempoh itu, atau sebaik sahaja janji temu dikemukakan, baris di bawah terpakai.'] },
             { cells: ['Jika anda membatalkan selepas koordinasi bermula', 'Nilai kerja koordinasi yang benar-benar disiapkan dan boleh dibuktikan — penjadualan janji temu, terjemahan rekod perubatan, perhubungan hospital, koordinasi pentadbiran — ditolak, berserta kos pihak ketiga yang benar-benar ditanggung dan tidak boleh diperoleh semula. Baki selebihnya dikembalikan dengan pecahan berperincian.'] },
-            { cells: ['Jika hospital menolak kes anda', 'Jika hospital menolak sebelum koordinasi bermula, deposit dikembalikan sepenuhnya, tolak yuran pemprosesan pembayaran. Jika hospital menolak selepas kerja koordinasi yang dipersetujui disampaikan, yuran perkhidmatan koordinasi tidak boleh dikembalikan — keputusan penerimaan perubatan terletak pada hospital rawatan, bukan ShanghaiMed. Kos pihak ketiga yang belum ditanggung dikembalikan dan diperincikan.'] },
+            { cells: ['Jika hospital menolak kes anda', 'Jika hospital menolak sebelum koordinasi bermula, bayaran pendahuluan dikembalikan sepenuhnya, tolak yuran pemprosesan pembayaran. Jika hospital menolak selepas kerja koordinasi yang dipersetujui disampaikan, yuran perkhidmatan koordinasi tidak boleh dikembalikan — keputusan penerimaan perubatan terletak pada hospital rawatan, bukan ShanghaiMed. Kos pihak ketiga yang belum ditanggung dikembalikan dan diperincikan.'] },
             { cells: ['Jika visa anda ditolak', 'Tiada pihak yang bersalah. Komitmen pihak ketiga yang telah dikunci bagi pihak anda (contohnya, pengangkutan khas, janji temu yang ditempah awal) ditolak pada kos sebenar, dan nilai kerja koordinasi yang benar-benar disiapkan ditolak. Baki selebihnya dikembalikan.'] },
             { cells: ['Force majeure', 'Bencana alam, wabak, sekatan perjalanan kerajaan, dan peristiwa serupa di luar kawalan kedua-dua pihak dikendalikan di bawah prinsip yang sama: kos pihak ketiga pada kos sebenar, nilai kerja koordinasi yang benar-benar disiapkan ditolak, dan baki dikembalikan.'] },
           ],
@@ -234,7 +234,7 @@ export const legalMs: Record<string, LegalDoc> = {
       {
         title: '4. Perjanjian perkhidmatan individu anda mengawal',
         body: [
-          'Prinsip di atas mencerminkan pendekatan umum kami. Terma bayaran balik khusus anda — termasuk jumlah deposit, item boleh dikembalikan dan tidak boleh dikembalikan, garis masa, dan syarat yang berkenaan — dinyatakan secara terperinci dalam perjanjian perkhidmatan individu anda.',
+          'Prinsip di atas mencerminkan pendekatan umum kami. Terma bayaran balik khusus anda — termasuk jumlah bayaran pendahuluan, item boleh dikembalikan dan tidak boleh dikembalikan, garis masa, dan syarat yang berkenaan — dinyatakan secara terperinci dalam perjanjian perkhidmatan individu anda.',
           'Perjanjian ini:',
         ],
         items: [

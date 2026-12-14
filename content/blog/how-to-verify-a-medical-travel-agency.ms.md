@@ -95,7 +95,7 @@ KOS PERJALANAN MEDIKAL terbahagi kepada dua kategori: **yuran klinik/hospital** 
 **Bagaimana kami menguruskannya:**  
 - Yuran hospital dan klinik selalu **dibayar terus kepada hospital yang merawat** mengikut kadar hospital tersebut. Kami tidak mengumpul, menyimpan, atau menambah harga kepada yuran perubatan, dan kami tidak mendapatkan komisen daripada hospital.  
 - Yuran concierge kami disiarkan di halaman Harga kami — daripada perundingan awal percuma dalam talian melalui WhatsApp, hingga $50/jam untuk perkhidmatan pengiring hospital berdiri sendiri, hingga pakej concierge dari $500–$1,650 bergantung kepada keperluan anda. Tiada tambahan harga tersembunyi pada bil hospital.  
-- Sebelum anda membayar sebarang deposit, anda akan menerima **pelan perjalanan bertulis dan anggaran kos** yang memperincikan: yuran concierge, anggaran caj hospital, kos interpretasi, anggaran penginapan, dan sebarang kos tambahan yang diketahui.
+- Sebelum anda membayar sebarang deposit, anda akan menerima **pelan terperinci bertulis bagi perkhidmatan yang kami sediakan dalam perjalanan perubatan anda, berserta anggaran kos** yang memperincikan: yuran concierge, anggaran caj hospital, kos interpretasi, anggaran penginapan, dan sebarang kos tambahan yang diketahui.
 
 **Soalan-soalan untuk ditanya kepada mana-mana fasilitator:**  
 - Adakah anda menerbitkan yuran perkhidmatan anda dalam talian, atau hanya mendedahkannya selepas panggilan jualan?  

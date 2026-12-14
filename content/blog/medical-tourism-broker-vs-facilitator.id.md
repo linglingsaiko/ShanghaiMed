@@ -1,7 +1,7 @@
 ---
 title: "Broker Turisme Medis vs. Fasilitator: Apa Perbedaannya dan Mengapa Itu Penting?"
 slug: medical-tourism-broker-vs-facilitator
-excerpt: "Keduanya akan berjanji untuk 'menangani semuanya' untuk perjalanan medis Anda ke luar negeri. Hanya satu dari mereka yang secara struktural dibangun untuk berada di sisi Anda. Berikut cara membedakan mereka - sebelum Anda membayar deposit."
+excerpt: "Keduanya akan berjanji untuk 'menangani semuanya' untuk perjalanan medis Anda ke luar negeri. Hanya satu dari mereka yang secara struktural dibangun untuk berada di sisi Anda. Berikut cara membedakan mereka - sebelum Anda membayar apa pun."
 category: medical-tourism
 tags:
   - 'medical tourism facilitator'
@@ -116,7 +116,7 @@ Tak satu pun dari ini sendiri membuktikan niat buruk. Dua atau lebih bersama-sam
 3. **Mereka menghindari kontak langsung dengan rumah sakit.** "Kami akan menangani semua komunikasi" sering kali berarti "kami tidak ingin Anda membandingkan harga kami dengan rumah sakit."
 4. **Tidak ada satu pun anggota tim mereka yang memiliki latar belakang klinis.** Tanyakan siapa yang meninjau catatan medis Anda dan apa yang memenuhi syarat mereka untuk melakukannya.
 5. **Mereka tidak memiliki kehadiran fisik di negara tujuan.** Seorang operator yang mengoordinasikan rumah sakit Shanghai dari benua lain tidak dapat menemui Anda saat kedatangan atau duduk bersama Anda selama diskusi persetujuan.
-6. **Kualitas komunikasi menurun setelah deposit.** Uji mereka sebelum membayar: ajukan pertanyaan terperinci tentang tindak lanjut pasca-operasi dan lihat seberapa spesifik jawabannya.
+6. **Kualitas komunikasi menurun setelah pembayaran.** Uji mereka sebelum membayar: ajukan pertanyaan terperinci tentang tindak lanjut pasca-operasi dan lihat seberapa spesifik jawabannya.
 7. **Perjanjian layanan tidak mengatakan apa pun tentang dukungan pasca-perawatan.** Apa yang tidak tertulis tidak akan terjadi.
 
 ## Empat Pertanyaan yang Mengungkap Kebenaran.

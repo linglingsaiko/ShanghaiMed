@@ -177,7 +177,7 @@ Apa yang hospital caj, berapa yuran perkhidmatan, berapa kos terjemahan, berapa 
 
 Katakan MRI menemui lesi lain, atau semakan patologi mengubah keputusan reseptor — bagaimana jadual perjalanan disesuaikan, dan bagaimana kos diuruskan? Tanya sebelum berlepas, bukan selepas mendarat.
 
-## Bincang Pelan Penjagaan Shanghai Anda dengan ShanghaiMed
+## Bincang Perjalanan Shanghai Anda dengan ShanghaiMed
 
 Jika anda mempertimbangkan untuk datang ke Shanghai bagi mendapatkan pendapat kedua, ShanghaiMed akan menyusun rekod anda, menyediakan terjemahan perubatan, memadankan kes anda dengan subspesialisasi yang khusus, mengemukakan soalan anda kepada doktor berkenaan, dan menyampaikan jawapannya kembali kepada anda — sebelum anda membuat keputusan untuk melancong. Temujanji, sokongan bahasa dan perancangan itinerari dibina atas asas tersebut.
 

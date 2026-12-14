@@ -60,7 +60,10 @@ interface EngageExtra {
 }
 
 function sendEvent(eventName: string, target?: string, extra?: EngageExtra) {
-  if (typeof window === 'undefined' || navigator.doNotTrack === '1') return
+  if (typeof window === 'undefined') return
+  // Do Not Track 只关闭跨站来源记录，不再整体丢弃事件。之前直接 return 会让开着
+  // DNT 的访客（隐私插件、无痕模式很常见）连 WhatsApp 点击都不落库，转化静默归零。
+  const dnt = navigator.doNotTrack === '1'
   const path = window.location.pathname
   if (!path || path.startsWith('/admin')) return
 
@@ -69,7 +72,7 @@ function sendEvent(eventName: string, target?: string, extra?: EngageExtra) {
   const params = new URLSearchParams(window.location.search)
   let referrerHost: string | null = null
   try {
-    if (document.referrer) {
+    if (!dnt && document.referrer) {
       const referrer = new URL(document.referrer)
       if (referrer.hostname !== window.location.hostname) referrerHost = referrer.hostname
     }
@@ -96,6 +99,20 @@ function sendEvent(eventName: string, target?: string, extra?: EngageExtra) {
     scroll_depth: extra?.scroll_depth ?? null,
   }
 
+  const body = JSON.stringify(payload)
+
+  // 首选 sendBeacon 打同源 /api/track：点击 WhatsApp 会立刻唤起外部 App，
+  // 跨域请求在页面卸载时会被浏览器掐断；同源 beacon 有送达保证，服务端补
+  // apikey 头再转发。这是点击转化和停留时长能否落库的关键。
+  try {
+    if (typeof navigator.sendBeacon === 'function') {
+      const blob = new Blob([body], { type: 'application/json' })
+      if (navigator.sendBeacon('/api/track', blob)) return
+    }
+  } catch {
+    // 落到下面的兜底
+  }
+
   fetch(EVENTS_URL, {
     method: 'POST',
     keepalive: true,
@@ -105,7 +122,7 @@ function sendEvent(eventName: string, target?: string, extra?: EngageExtra) {
       'Content-Type': 'application/json',
       Prefer: 'return=minimal',
     },
-    body: JSON.stringify(payload),
+    body,
   }).catch(() => {
     // Analytics must never interrupt the patient journey.
   })
